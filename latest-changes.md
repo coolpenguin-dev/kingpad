@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/radixdlt">XRD - Radix</a></b> (🥉25 ·  ⭐ 450 · 📈) - GPU secured blockchain with privacy.
-- <b><a href="https://github.com/ensdomains/ensjs">ensjs</a></b> (🥇24 ·  ⭐ 140 · 📈) - Javascript bindings for the Ethereum Name Service. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code>
-- <b><a href="https://github.com/AleoHQ/snarkVM">snarkVM</a></b> (🥈23 ·  ⭐ 130 · 📈) - A Virtual Machine for Zero-Knowledge Executions. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/HorizenOfficial/ginger-lib">ginger-lib</a></b> (🥈16 ·  ⭐ 48 · 📈) - Ginger-lib is a general purpose zk-SNARK library that.. <code>Unlicensed</code>
-- <b><a href="https://github.com/handshake-org/hdns">hdns</a></b> (🥉15 ·  ⭐ 33 · 📈) - Handshake-capable DNS module for node.js. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/PirateNetwork">ARRR - Pirate Chain</a></b> (🥉20 ·  ⭐ 100 · 📈) - On 29 August 2018, several developers from the Komodo..
+- <b><a href="https://github.com/CityOfZion/neon-js">neon-js</a></b> (🥇28 ·  ⭐ 180 · 📈) - Javascript libraries that allow the applications to interact with NEO.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/PirateNetwork/pirate">pirate</a></b> (🥈20 ·  ⭐ 68 · 📈) - Pirate Chain (ARRR) - Untraceable, Anonymous, Private.. <code>Unlicensed</code>
+- <b><a href="https://github.com/klaytn/caver-java">caver-java</a></b> (🥈18 ·  ⭐ 51 · 📈) - Official caver-java repository. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/likecoin/likecoin-chain">likecoin-chain</a></b> (🥉15 ·  ⭐ 74 · 📈) - LikeCoin chain node. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/lbryio">LBC - LBRY Credits</a></b> (🥇34 ·  ⭐ 19K · 📉) - Meet LBRY, a content sharing and publishing platform that is..
-- <b><a href="https://github.com/cosmos/cosmos-sdk">cosmos-sdk</a></b> (🥇31 ·  ⭐ 3.4K · 📉) - A Framework for Building High Value Public Blockchains. <code>Unlicensed</code>
-- <b><a href="https://github.com/monacoinproject/monacoin">monacoin</a></b> (🥈21 ·  ⭐ 320 · 📉) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/bitshares/python-bitshares">python-bitshares</a></b> (🥈21 ·  ⭐ 160 · 💀) - Fully featured client-side library for the BitShares.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/bitcoinjs/bolt11">bolt11</a></b> (🥈21 ·  ⭐ 60 · 📉) - A library for encoding and decoding lightning network payment requests.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/persistenceOne">XPRT - Persistence</a></b> (🥉7 ·  ⭐ 39 · 📉) - Interoperable protocol that provides sovereign environments to..
+- <b><a href="https://github.com/hord">HORD - Hord</a></b> (🥉1 ·  ⭐ 6 · 💤) - Protocol to create and trade ETFs, also known are tokenized baskets... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/tonlabs/ever-sdk-js">ton-client-js</a></b> (🥈20 ·  ⭐ 55 · 📉) - Everscale Javascript SDK. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/mceme/imagecoin">ImageCoin</a></b> (🥉6 ·  ⭐ 11 · 💀) - ImageCoin create the blockchain to send privacy images in own.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/hord/smart-contracts">hord/smart-contracts</a></b> (🥉2 ·  ⭐ 6 · 💤) - Smart Contracts repository implementing Blockchain.. <code>Unlicensed</code>
 
