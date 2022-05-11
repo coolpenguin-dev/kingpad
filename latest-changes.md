@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/fibosio">FO - FIBOS</a></b> (🥉5 ·  ⭐ 150 · 💀) - Platform for creating and developing blockchain application ecosystems..
-- <b><a href="https://github.com/solana-labs/solana-web3.js">solana-web3.js</a></b> (🥇35 ·  ⭐ 1.1K · 📈) - Solana JavaScript SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/hummingbot/hummingbot">hummingbot/hummingbot</a></b> (🥇28 ·  ⭐ 4.1K · 📈) - Hummingbot is open source software that helps you.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/decentraland/land">land</a></b> (🥉13 ·  ⭐ 100 · 💤) - Contract for LAND. <code>Unlicensed</code>
-- <b><a href="https://github.com/Loopring/loopring-web-v2">loopring-web-v2</a></b> (🥉11 ·  ⭐ 2 · 📈) - Web application version 2, update new UI design. <code>Unlicensed</code>
+- <b><a href="https://github.com/decentraland">MANA - Decentraland</a></b> (🥇35 ·  ⭐ 2.3K · 📈) - Decentraland will be a virtual reality platform.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/gcash/bchd">bchd</a></b> (🥇25 ·  ⭐ 260 · 📈) - An alternative full node bitcoin cash implementation written in Go (golang). <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/fetchai/agents-aea">agents-aea</a></b> (🥇25 ·  ⭐ 120 · 📈) - A framework for autonomous economic agent (AEA) development. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/handshake-org/urkel">urkel</a></b> (🥈19 ·  ⭐ 120 · 📈) - Cryptographically provable database (i.e. an urkel tree). <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/JoinColony/colonySDK">colonyStarter</a></b> (🥈16 ·  ⭐ 57 · 📈) - Get started with Colony quickly. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/DeFiCh">DFI - Amun DeFi Index</a></b> (🥇29 ·  ⭐ 700 · 📉) - DeFi Blockchain - bringing DeFi to Bitcoin. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/BarnBridge">BOND - BarnBridge</a></b> (🥉10 ·  ⭐ 120 · 📉) - A Cross Platform Protocol for Tokenizing Risk. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/DeFiCh/jellyfish">jellyfish</a></b> (🥈20 ·  ⭐ 70 · 🐣) - DeFiChain Jellyfish SDK & Ecosystem for building modern lite DeFi.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/EOSIO/eosjs-keygen">eosjs-keygen</a></b> (🥈18 ·  ⭐ 70 · 💀) - Javascript keys generator for EOS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/BarnBridge/barnbridge-frontend">barnbridge-frontend</a></b> (🥉12 ·  ⭐ 46 · 📉) - BarnBridge is a risk tokenizing protocol. It allows.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/nemproject">LYL - LoyalCoin</a></b> (🥈19 ·  ⭐ 550 · 📉) - Customer loyalty-oriented digital asset that is replacing and..
+- <b><a href="https://github.com/Uniswap/interface">interface</a></b> (🥇27 ·  ⭐ 3.4K · 📉) - An open source interface for the Uniswap protocol. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/pancakeswap/pancake-swap-sdk">pancake-swap-sdk</a></b> (🥈19 ·  ⭐ 150 · 📉) - An SDK for building applications on top of Pancakeswap. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/NemProject/nem.core">nem.core</a></b> (🥉9 ·  ⭐ 270 · 💀) - org.nem.core package. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/vitelabs/vite-explorer">vite-explorer</a></b> (🥉6 ·  ⭐ 30 · 💀) - The Official Block Explorer of Vite. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
 
