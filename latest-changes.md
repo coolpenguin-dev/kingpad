@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/decentraland">MANA - Decentraland</a></b> (🥇35 ·  ⭐ 2.3K · 📈) - Decentraland will be a virtual reality platform.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/gcash/bchd">bchd</a></b> (🥇25 ·  ⭐ 260 · 📈) - An alternative full node bitcoin cash implementation written in Go (golang). <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
-- <b><a href="https://github.com/fetchai/agents-aea">agents-aea</a></b> (🥇25 ·  ⭐ 120 · 📈) - A framework for autonomous economic agent (AEA) development. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/handshake-org/urkel">urkel</a></b> (🥈19 ·  ⭐ 120 · 📈) - Cryptographically provable database (i.e. an urkel tree). <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/JoinColony/colonySDK">colonyStarter</a></b> (🥈16 ·  ⭐ 57 · 📈) - Get started with Colony quickly. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/lydell/js-tokens">js-tokens</a></b> (🥇33 ·  ⭐ 310 · 📈) - Tiny JavaScript tokenizer. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Synthetixio/synpress">synpress</a></b> (🥇25 ·  ⭐ 150 · 📈) - Synpress is an wrapper around Cypress.io with metamask support thanks.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/kleros/kleros">kleros</a></b> (🥈21 ·  ⭐ 190 · 📈) - Kleros smart contracts. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/klaytn/klaytn-contracts">klaytn-contracts</a></b> (🥈18 ·  ⭐ 71 · 📈) - Smart Contract library of Klaytn. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ton-blockchain/ton">ton-blockchain/ton</a></b> (🥈17 ·  ⭐ 1.5K · 📈) - Main TON monorepo. <code>Unlicensed</code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/nemproject">LYL - LoyalCoin</a></b> (🥈19 ·  ⭐ 550 · 📉) - Customer loyalty-oriented digital asset that is replacing and..
-- <b><a href="https://github.com/Uniswap/interface">interface</a></b> (🥇27 ·  ⭐ 3.4K · 📉) - An open source interface for the Uniswap protocol. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/pancakeswap/pancake-swap-sdk">pancake-swap-sdk</a></b> (🥈19 ·  ⭐ 150 · 📉) - An SDK for building applications on top of Pancakeswap. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/NemProject/nem.core">nem.core</a></b> (🥉9 ·  ⭐ 270 · 💀) - org.nem.core package. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/vitelabs/vite-explorer">vite-explorer</a></b> (🥉6 ·  ⭐ 30 · 💀) - The Official Block Explorer of Vite. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/symbol">XYM - Symbol</a></b> (🥇25 ·  ⭐ 430 · 📉) - Trusted and secure enterprise blockchain that smooths business..
+- <b><a href="https://github.com/polkadot-js/wasm">wasm</a></b> (🥇25 ·  ⭐ 100 · 📉) - A collection of WASM wrappers (mostly around Rust libraries) that are.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/symbol/symbol-sdk-typescript-javascript">symbol-sdk-typescript-javascript</a></b> (🥇24 ·  ⭐ 97 · 📉) - This SDK has been deprecated as of January 2022. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/novacoin-project/novacoin">novacoin</a></b> (🥉15 ·  ⭐ 110 · 📉) - Novacoin sources tree. <code>Unlicensed</code>
+- <b><a href="https://github.com/JoinColony/colonyStarter">colonyStarter</a></b> (🥉1 · 📉) - Colony Starter is back!. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
 
