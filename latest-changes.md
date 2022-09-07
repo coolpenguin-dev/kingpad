@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/radixdlt">XRD - Radix</a></b> (🥉26 ·  ⭐ 640 · 📈) - GPU secured blockchain with privacy.
-- <b><a href="https://github.com/GarlicoinOrg/Garlicoin">Garlicoin</a></b> (🥈23 ·  ⭐ 140 · 📈) - Garlicoin source tree. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/radixdlt/radixdlt-scrypto">radixdlt-scrypto</a></b> (🥈21 ·  ⭐ 280 · 📈) - Asset-oriented Programming for DeFi. <code>Unlicensed</code>
-- <b><a href="https://github.com/dfinity/awesome-dfinity">awesome-dfinity</a></b> (🥉12 ·  ⭐ 390 · 📈) - A curated list of awesome projects and resources.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/dfinity/linkedup">linkedup</a></b> (🥉12 ·  ⭐ 150 · 📈) - An open professional network. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/provable-things">PNT - pNetwork</a></b> (🥈23 ·  ⭐ 1.4K · 📈) - A Provable, portable, and pegged solution for the DeFi.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/openhive-network">HIVE - Hive</a></b> (🥉17 ·  ⭐ 340 · 📈) - The Blockchain for Web 3.0.
+- <b><a href="https://github.com/stacks-network/stacks-blockchain">stacks-blockchain</a></b> (🥇29 ·  ⭐ 2.7K · 📈) - The Stacks blockchain implementation. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/graphprotocol/contracts">graphprotocol/contracts</a></b> (🥇25 ·  ⭐ 250 · 📈) - The Graph Protocol. <code><a href="http://bit.ly/2KucAZR">GPL-2.0</a></code>
+- <b><a href="https://github.com/openhive-network/hive">openhive-network/hive</a></b> (🥈18 ·  ⭐ 290 · 📈) - Fast. Scalable. Powerful. The Blockchain for Web3. <code>Unlicensed</code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/iotaledger">MIOTA - IOTA</a></b> (🥇37 ·  ⭐ 8.3K · 📉) - Open-source distributed data logging technology, which aims to..
-- <b><a href="https://github.com/terra-money">LUNA - Terra</a></b> (🥇34 ·  ⭐ 1.5K · 📉) - A stable foundation for the future of decentralized finance.
-- <b><a href="https://github.com/ava-labs">AVAX - Avalanche</a></b> (🥈33 ·  ⭐ 3.1K · 📉) - Open-source platform for launching decentralized finance.. <code><img src="https://git.io/J9cOb" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/ava-labs/avalanchego">avalanchego</a></b> (🥇31 ·  ⭐ 1.7K · 📉) - Go implementation of an Avalanche node. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/MixinNetwork/bot-api-go-client">bot-api-go-client</a></b> (🥉15 ·  ⭐ 65 · 📉) - Mixin API for Go. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ontio">ONT - Ontology</a></b> (🥈26 ·  ⭐ 1.2K · 📉) - New high-performance public blockchain project & a distributed..
+- <b><a href="https://github.com/sentinel-official">DVPN - Sentinel</a></b> (🥈19 ·  ⭐ 480 · 📉) - A modern VPN backed by blockchain anonymity and security. Share..
+- <b><a href="https://github.com/Neufund">NEU - Neumark</a></b> (🥈18 ·  ⭐ 460 · 💤) - Neumarks (NEU) are Neufunds protocol tokens which participants.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ontio/ontology">ontology</a></b> (🥈24 ·  ⭐ 790 · 📉) - Official Go implementation of the Ontology protocol... <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/qtumproject/qtum-electrum">qtum-electrum</a></b> (🥈21 ·  ⭐ 66 · 📉) - Lightweight Qtum Wallet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 
