@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/tornadocash">TORN - Tornado Cash</a></b> (🥈16 ·  ⭐ 1.3K · 📈) - No description. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/stacks-network/gaia">blockstack/gaia</a></b> (🥇25 ·  ⭐ 750 · 📈) - A decentralized high-performance storage system. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/tornadocash/tornado-core">tornado-core</a></b> (🥈17 ·  ⭐ 940 · 📈) - Tornado cash. Non-custodial private transactions on Ethereum. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/tornadocash/tornado-relayer">tornado-relayer</a></b> (🥉12 ·  ⭐ 130 · 📈) - Relayer for Tornado cash. <code>Unlicensed</code>
-- <b><a href="https://github.com/tornadocash/tornado-nova">tornado-nova</a></b> (🥉9 ·  ⭐ 98 · 📈) - Tornado privacy pool with internal transactions. <code>Unlicensed</code>
+- <b><a href="https://github.com/Gulden">NLG - Gulden</a></b> (🥈22 ·  ⭐ 130 · 📈) - With Gulden you send money to each other.
+- <b><a href="https://github.com/graphprotocol/indexer">graphprotocol/indexer</a></b> (🥇25 ·  ⭐ 170 · 📈) - Graph Protocol indexer components and infrastructure. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/muntorg/munt-official">gulden-official</a></b> (🥈24 ·  ⭐ 130 · 📈) - Munt is a witness-secured decentralized network for.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ava-labs/subnet-evm">subnet-evm</a></b> (🥈22 ·  ⭐ 150 · 📈) - Launch your own EVM as an Avalanche Subnet. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/AmbireTech/wallet">wallet</a></b> (🥉13 ·  ⭐ 84 · 📈) - Ambire Wallet: A full featured non-custodial DeFi wallet that.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/mintme-com">MINTME - MintMe.com Coin</a></b> (🥈20 ·  ⭐ 220 · 📉) - Transparent web-mineable blockchain platform made to..
-- <b><a href="https://github.com/renproject/ren-js">ren-js</a></b> (🥈23 ·  ⭐ 130 · 📉) - RenJS - the official JavaScript library for interacting with RenVM. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/pancakeswap/pancake-swap-sdk">pancake-swap-sdk</a></b> (🥉13 ·  ⭐ 170 · 📉) - An SDK for building applications on top of Pancakeswap. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/makerdao/testchain">testchain</a></b> (🥉12 ·  ⭐ 35 · 📉) - Start a local test chain with the MakerDAO contracts deployed on it,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="{}">old-wallet</a></b> (📉) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/LiskHQ/lisk-desktop">lisk-desktop</a></b> (🥇26 ·  ⭐ 580 · 📉) - Lisk graphical user interface for desktop. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/cosmos/gaia">gaia</a></b> (🥇26 ·  ⭐ 220 · 📉) - Cosmos Hub. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/likecoin/likecoin-chain">likecoin-chain</a></b> (🥉15 ·  ⭐ 95 · 📉) - LikeCoin chain node. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/planetdecred/dcrandroid">dcrandroid</a></b> (🥉13 ·  ⭐ 43 · 📉) - Decred Mobile Wallet for Android. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/FindoraNetwork/zei">zei</a></b> (🥉5 · 📉) -  <code>Unlicensed</code>
 
