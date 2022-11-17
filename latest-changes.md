@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/numerai">NMR - Numeraire</a></b> (🥈22 ·  ⭐ 930 · 📈) - Numeraire: A Cryptographic Token for Coordinating Machine.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/near/near-sdk-rs">near-sdk-rs</a></b> (🥇30 ·  ⭐ 360 · 📈) - Rust library for writing NEAR smart contracts. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/CityOfZion/neon-js">neon-js</a></b> (🥇27 ·  ⭐ 180 · 📈) - Javascript libraries that allow the applications to interact with NEO.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/Chia-Network/bladebit">bladebit</a></b> (🥈21 ·  ⭐ 230 · 📈) - BladeBit - Fast Chia (XCH) RAM-only k32-only Plotter. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/firoorg/solidity-BigNumber">solidity-BigNumber</a></b> (🥉8 ·  ⭐ 68 · 📈) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/bitcoin-sv">BSV - Bitcoin SV</a></b> (🥈21 ·  ⭐ 560 · 📈) - New coin splitted of Bitcoin Cash blockchain on 15 November..
+- <b><a href="https://github.com/PirateNetwork">ARRR - Pirate Chain</a></b> (🥉21 ·  ⭐ 120 · 📈) - On 29 August 2018, several developers from the Komodo..
+- <b><a href="https://github.com/MainframeHQ">MFT - Hifi Finance</a></b> (🥉20 ·  ⭐ 190 · 📈) - Platform for decentralized applications. Resistant to.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/bitcoin-sv/bitcoin-sv">bitcoin-sv</a></b> (🥈23 ·  ⭐ 560 · 📈) - Bitcoin SV (Satoshi Vision) is the original Bitcoin. This.. <code>Unlicensed</code>
+- <b><a href="https://github.com/PirateNetwork/pirate">pirate</a></b> (🥈21 ·  ⭐ 89 · 📈) - Pirate Chain (ARRR) - Untraceable, Anonymous, Private.. <code>Unlicensed</code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/onflow">FLOW - Flow</a></b> (🥇37 ·  ⭐ 3.3K · 📉) - Fast, decentralized, and developer-friendly blockchain, designed as..
-- <b><a href="https://github.com/snowfork">BTRST - Braintrust</a></b> (🥉20 ·  ⭐ 220 · 📉) - First decentralized talent network that connects.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/stacks-network/gaia">blockstack/gaia</a></b> (🥈23 ·  ⭐ 750 · 📉) - A decentralized high-performance storage system. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/Snowfork/snowbridge">snowbridge</a></b> (🥈23 ·  ⭐ 220 · 📉) - A trustless bridge between Polkadot and Ethereum. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/bandprotocol/pylibra">pylibra</a></b> (🥉10 ·  ⭐ 63 · 💀) - A Python client for Libra network. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/bcnmy">BICO - Biconomy</a></b> (🥈18 ·  ⭐ 290 · 📉) - Biconomy provides plug-n-play APIs to make web3.0 user-.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/vechain/thor">thor</a></b> (🥈22 ·  ⭐ 760 · 📉) - A general purpose blockchain highly compatible with Ethereums.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/bandprotocol/bandchain">bandchain</a></b> (🥈21 ·  ⭐ 230 · 💀) - BandChain - Decentralized Data Delivery Network. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Uniswap/v3-core">v3-core</a></b> (🥈20 ·  ⭐ 3.1K · 📉) - Core smart contracts of Uniswap v3. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/bcnmy/mexa-sdk">mexa-sdk</a></b> (🥈19 ·  ⭐ 89 · 📉) - Repository contains mexa sdk code that can be plugged into your dapp.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 
