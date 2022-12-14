@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/AleoHQ">ALEO</a></b> (🥇36 ·  ⭐ 3.6K · 📈) - No description.
-- <b><a href="https://github.com/LiskHQ/lisk-desktop">lisk-desktop</a></b> (🥇27 ·  ⭐ 590 · 📈) - Lisk graphical user interface for desktop. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/bitshares/bitshares-core">bitshares-core</a></b> (🥇26 ·  ⭐ 1.2K · 📈) - BitShares Blockchain node and command-line wallet. <code>Unlicensed</code>
-- <b><a href="https://github.com/fetchai/agents-aea">agents-aea</a></b> (🥇25 ·  ⭐ 140 · 📈) - A framework for autonomous economic agent (AEA) development. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/thetatoken/theta-infrastructure-ledger-explorer">theta-infrastructure-ledger-explorer</a></b> (🥉15 ·  ⭐ 56 · 📈) - Explorer for the Theta Ledger. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/bitcoin/bitcoin">bitcoin</a></b> (🥇35 ·  ⭐ 67K · 📈) - Bitcoin Core integration/staging tree. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/PureStake/moonbeam">moonbeam</a></b> (🥇28 ·  ⭐ 760 · 📈) - An Ethereum-compatible smart contract parachain on Polkadot. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/OlympusDAO/olympus-frontend">olympus-frontend</a></b> (🥈22 ·  ⭐ 280 · 📈) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/dydxprotocol/dydx-python">dydx-python</a></b> (🥈18 ·  ⭐ 100 · 💀) - dYdX Python Client for Limit Orders. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ElrondNetwork/sc-dex-rs">sc-dex-rs</a></b> (🥈18 ·  ⭐ 70 · 📈) - Smart contracts for a decentralized exchange written in Rust. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/GarlicoinOrg/Garlicoin">Garlicoin</a></b> (🥈22 ·  ⭐ 140 · 📉) - Garlicoin source tree. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/dydxprotocol/solo">solo</a></b> (🥈20 ·  ⭐ 370 · 💀) - dYdX V2 Margin Trading Protocol. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/kleros/kleros-interaction">kleros-interaction</a></b> (🥈20 ·  ⭐ 85 · 📉) - Smart contracts able to interact with Kleros. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/dydxprotocol/perpetual">perpetual</a></b> (🥈19 ·  ⭐ 160 · 💀) - Ethereum Smart Contracts and TypeScript library used for the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/vegaprotocol/vegawallet">vegawallet</a></b> (🥈19 ·  ⭐ 67 · 📉) - Command-line tool to manage your Vega Protocol wallet, a protocol.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/nervosnetwork">CKB - Nervos Network</a></b> (🥇33 ·  ⭐ 2.3K · 📉) - Nervos CKByte (Common Knowledge Byte) is the native token..
+- <b><a href="https://github.com/input-output-hk">ADA - Cardano</a></b> (🥈31 ·  ⭐ 8.1K · 📉) - Token on a distributed computing platform that runs smart..
+- <b><a href="https://github.com/solana-labs/solana-web3.js">solana-web3.js</a></b> (🥇34 ·  ⭐ 1.3K · 📉) - Solana JavaScript SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Fantom-foundation/Fantom-PWA-Wallet">Fantom-PWA-Wallet</a></b> (🥉8 ·  ⭐ 82 · 📉) - JavaScript and Vue based Fantom PWA wallet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/compound-finance/compound-config">compound-config</a></b> (🥉6 ·  ⭐ 110 · 📉) - Compound Protocol Configuration for Developers. <code>Unlicensed</code>
 
