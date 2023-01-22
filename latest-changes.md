@@ -2,19 +2,1693 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/stratosnet">STOS - Stratos</a></b> (🥉12 ·  ⭐ 60 · 📈) - Next generation of decentralized Data Mesh that provides.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/celo-org/celo-blockchain">celo-blockchain</a></b> (🥇29 ·  ⭐ 440 · 📈) - Official repository for the golang Celo Blockchain. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
-- <b><a href="https://github.com/oasisprotocol/oasis-core">oasis-core</a></b> (🥇29 ·  ⭐ 280 · 📈) - Performant and Confidentiality-Preserving Smart Contracts +.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/peercoin/peercoin">peercoin</a></b> (🥇26 ·  ⭐ 550 · 📈) - Reference implementation of the Peercoin protocol. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/stratosnet/sds">sds</a></b> (🥉15 ·  ⭐ 60 · 📈) - Stratos Decentralized Storage. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/helium">HNT - Helium</a></b> (🥇35 ·  ⭐ 3.3K · 📈) - Decentralized machine network powered by a physical blockchain. The..
+- <b><a href="https://github.com/soramitsu">XOR - Sora</a></b> (🥉20 ·  ⭐ 350 · 📈) - Supranational world economic system and decentralized and.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/polkadot-js/apps">apps</a></b> (🥇32 ·  ⭐ 1.6K · 📈) - Basic Polkadot/Substrate UI for interacting with a Polkadot and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/hummingbot/hummingbot">hummingbot</a></b> (🥇28 ·  ⭐ 5.2K · 📈) - Hummingbot is open source software that helps you build.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/scripts">scripts</a></b> (🥈16 ·  ⭐ 35 · 📈) - Various helpful scripts. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/scrtlabs">SCRT - Secret</a></b> (🥇31 ·  ⭐ 3K · 📉) - Native coin of the Secret Network, the first blockchain that enables..
-- <b><a href="https://github.com/OmniLayer">OMNI - Omni</a></b> (🥉24 ·  ⭐ 1.6K · 📉) - Platform for creating and trading custom digital assets and..
-- <b><a href="https://github.com/mimblewimble/grin">grin</a></b> (🥇31 ·  ⭐ 5K · 📉) - Minimal implementation of the Mimblewimble protocol. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/OmniLayer/OmniJ">OmniJ</a></b> (🥈16 ·  ⭐ 130 · 📉) - OmniLayer for Java, JVM, and Android. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/SetProtocol/setprotocol.js">setprotocol.js</a></b> (🥉14 ·  ⭐ 55 · 💀) - Javascript library for a collateralized basket of ERC20.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/omgnetwork">OMG - OMG Network</a></b> (🥉15 ·  ⭐ 190 · 💤) - The value transfer layer for the Ethereum Network. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ovrclk">AKT - Akash Network</a></b> (🥉10 ·  ⭐ 61 · 💀) - Worlds first decentralized cloud computing marketplace, and..
+- <b><a href="https://github.com/ethereum/solc-js">solc-js</a></b> (🥈18 ·  ⭐ 1.2K · 📉) - Javascript bindings for the Solidity compiler. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/terra-money/assets">assets</a></b> (🥉14 ·  ⭐ 58 · 📉) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/ethash">ethash</a></b> (🥉12 ·  ⭐ 170 · 📉) -  <code>Unlicensed</code>
+
+## ➕ Added Projects
+
+_Projects that were recently added to this best-of list._
+
+- <b><a href="https://github.com/github">PAG - PREOS</a></b> (🥇54 ·  ⭐ 410K · ➕) - Publity AG brings digital twin of the PREOS share onto the.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/near">NEAR - NEAR Protocol</a></b> (🥇38 ·  ⭐ 6K · ➕) - Infrastructure for innovation. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/bnb-chain">BNB - BNB</a></b> (🥇36 ·  ⭐ 7.2K · ➕) - Cryptocurrency of the Binance platform. It is a trading platform..
+- <b><a href="https://github.com/urbit">WSRT</a></b> (🥇35 ·  ⭐ 4.4K · ➕) - No description.
+- <b><a href="https://github.com/metaplex-foundation">MPLX - Metaplex</a></b> (🥇34 ·  ⭐ 4.9K · ➕) - Decentralized protocol for the creation, commerce and use.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/AleoHQ">ALEO - aleo.org</a></b> (🥇34 ·  ⭐ 4.1K · ➕) - No description.
+- <b><a href="https://github.com/aptos-labs">APTOS - AptosLabs</a></b> (🥇33 ·  ⭐ 4.9K · ➕) - No description.
+- <b><a href="https://github.com/MixinNetwork">XIN - Mixin</a></b> (🥇32 ·  ⭐ 2.8K · ➕) - Free and lightning fast peer-to-peer transactional network for.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/matter-labs">ZKSYNC - zkSync</a></b> (🥇30 ·  ⭐ 6.8K · ➕) - Trustless Layer 2 protocol for scalable low-cost payments on..
+- <b><a href="https://github.com/ethereum-optimism">OP - Optimism</a></b> (🥇30 ·  ⭐ 3.7K · ➕) - Token for the Optimism Collective that governs the Optimism L2..
+- <b><a href="https://github.com/celestiaorg">CELESTIA - Celestia</a></b> (🥇29 ·  ⭐ 1.6K · ➕) - No description.
+- <b><a href="https://github.com/JoinColony">CLNY - Colony Network Token</a></b> (🥇29 ·  ⭐ 1.2K · ➕) - Hybrid token that contains attributes of government.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOK" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/DeFiCh">DFI - DeFiChain</a></b> (🥈29 ·  ⭐ 800 · ➕) - Decentralized blockchain platform dedicated to enable fast,.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/Conflux-Chain">CFX - Conflux Network</a></b> (🥈29 ·  ⭐ 740 · ➕) - What is Conflux Conflux is a permissionless Layer 1..
+- <b><a href="https://github.com/levelkdev">DXD - DXdao</a></b> (🥈28 ·  ⭐ 3.6K · ➕) - Collective that builds and governs decentralized products and.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/opencog">AGI - SingularityNET</a></b> (🥇27 ·  ⭐ 3.7K · ➕) - The creators of Singularity also created the citizen..
+- <b><a href="https://github.com/Synthetixio">SNX - Synthetix Network</a></b> (🥇27 ·  ⭐ 1.7K · ➕) - Cryptocurrency and operates on the Ethereum platform... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/republicprotocol">REN - Ren</a></b> (🥈27 ·  ⭐ 920 · ➕) - Open protocol that enables the movement of value between.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/blockstream">BMN - BlockStream Mining Notes</a></b> (🥇26 ·  ⭐ 2.5K · ➕) - BlockStream Mining Notes (BMN) is a cryptocurrency ...
+- <b><a href="https://github.com/TP-Lab">TPT - TokenPocket Token</a></b> (🥇26 ·  ⭐ 880 · ➕) - TPT stands for TokenPocket Token. It is a utility.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/starcoinorg">STC - Student Coin</a></b> (🥇25 ·  ⭐ 1.4K · ➕) - Starcoin is A Layered Smart Contract and Decentralized.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/cardano-foundation">CML - Camelcoin</a></b> (🥇25 ·  ⭐ 1K · ➕) - Crypto currency created with the aim of developing economic..
+- <b><a href="https://github.com/rsksmart">RBTC - RSK Smart Bitcoin</a></b> (🥇25 ·  ⭐ 930 · ➕) - First open-source smart contract platform with a..
+- <b><a href="https://github.com/spacemeshos">SMH - SMH</a></b> (🥇25 ·  ⭐ 750 · ➕) - No description.
+- <b><a href="https://github.com/crypto-org-chain">CRO - Cronos</a></b> (🥈25 ·  ⭐ 730 · ➕) - We propose Crypto.com Chain, the next generation decentralized.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/dusk-network">DUSK - Dusk Network</a></b> (🥈25 ·  ⭐ 700 · ➕) - High throughput permissionless blockchain aimed at.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/agoric">IST - Inter Stable Token</a></b> (🥇25 ·  ⭐ 590 · ➕) - Inter Protocol (https://inter.trade/) is a community..
+- <b><a href="https://github.com/vitelabs">VITE - VITE</a></b> (🥉25 ·  ⭐ 560 · ➕) - Vite has built the worlds first DAG (Directed Acyclic Graph).. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/nymtech">NYM - NYM</a></b> (🥉24 ·  ⭐ 730 · ➕) - Existing internet protocols leak sensitive data that can be used.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/onearmy">OAC - ONE ARMY COIN</a></b> (🥇23 ·  ⭐ 730 · ➕) - One Army Coin (OAC) is set up to empower green projects and..
+- <b><a href="https://github.com/PlatONnetwork">LAT - PlatON</a></b> (🥇23 ·  ⭐ 590 · ➕) - Cryptocurrency launched in 2021. PlatON has a current supply of..
+- <b><a href="https://github.com/connext">CNXT</a></b> (🥇23 ·  ⭐ 500 · ➕) - No description.
+- <b><a href="https://github.com/CosmosContracts">JUNO - JUNO</a></b> (🥉23 ·  ⭐ 480 · ➕) - Global, open source, permission-less network for decentralized..
+- <b><a href="https://github.com/kaspanet">KAS - Kaspa</a></b> (🥇23 ·  ⭐ 220 · ➕) - Proof-of-work cryptocurrency which implements the GHOSTDAG protocol...
+- <b><a href="https://github.com/manta-network">MANTA - Manta Network</a></b> (🥇23 ·  ⭐ 200 · ➕) - Plug-and-play privacy-preservation protocol built to..
+- <b><a href="https://github.com/forta-network">FORT - Forta</a></b> (🥇23 ·  ⭐ 200 · ➕) - Real-time detection network for security & operational.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/cowprotocol">COW - CoW Protocol</a></b> (🥇23 ·  ⭐ 170 · ➕) - Earn by just holding!. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/developer-dao">CODE - Developer DAO</a></b> (🥈22 ·  ⭐ 2K · ➕) - Cryptocurrency and operates on the Ethereum platform... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/simpleledger">HONK - Honk Honk</a></b> (🥈22 ·  ⭐ 130 · 💀) - The Clown World meme has been used to state the situation we..
+- <b><a href="https://github.com/hop-protocol">HOP - Hop Protocol</a></b> (🥈21 ·  ⭐ 2.4K · ➕) - Protocol for sending tokens across rollups and their.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/sunflower-land">SFL - Sunflower Land</a></b> (🥈21 ·  ⭐ 1.5K · ➕) - First meme token with real life utilities Audited.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/bancorprotocol">BNT - Bancor</a></b> (🥈21 ·  ⭐ 1K · ➕) - What Is Bancor (BNT)? Bancor is the only decentralized staking.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/kucoin">KCS - KuCoin Token</a></b> (🥈21 ·  ⭐ 780 · ➕) - International cryptocurrency exchange based out of.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/dappnode">NODE - Whole Network</a></b> (🥈21 ·  ⭐ 520 · ➕) - The DAppNode DAO will be an inclusive hub in which.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/concordium">CCD - Concordium</a></b> (🥈21 ·  ⭐ 500 · ➕) - Concordium offers a trustable state-of-the-science solution..
+- <b><a href="https://github.com/axelarnetwork">AXL - Axelar</a></b> (🥈21 ·  ⭐ 240 · ➕) - Axelar delivers secure cross-chain communication. That means.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/incognitochain">PRV - Incognito</a></b> (🥈21 ·  ⭐ 220 · ➕) - Incognito mode for your crypto. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/identity-com">CVC - Civic</a></b> (🥈21 ·  ⭐ 210 · ➕) - Leading provider of identity management tools for Web3,.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/gravity-bridge">G-WETH - Gravity Bridge WETH</a></b> (🥈21 ·  ⭐ 170 · ➕) - No description.
+- <b><a href="https://github.com/composablefi">PICA - PICA</a></b> (🥈21 ·  ⭐ 130 · ➕) - PICA Price Live Data Composable Finance aspires to build an.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ibax-io">IBXC - IBAX Network</a></b> (🥈20 ·  ⭐ 8.1K · ➕) - ## What is IBAX Network(IBAX)? IBAX Network is a public..
+- <b><a href="https://github.com/neptune-mutual-blue">NPM - Neptune Mutual</a></b> (🥈20 ·  ⭐ 1.4K · ➕) - Neptune mutual follows a parametric insurance model,..
+- <b><a href="https://github.com/pooltogether">POOL - PoolTogether</a></b> (🥈20 ·  ⭐ 670 · ➕) - Cryptocurrency and operates on the Ethereum platform... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/immutable">IMX - Immutable X</a></b> (🥈20 ·  ⭐ 390 · ➕) - Native token for the Immutable X network, the first zk-.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/shard-labs">STMATIC - Lido Staked Matic</a></b> (🥈20 ·  ⭐ 380 · ➕) - Liquid staking solution for MATIC backed by industry-.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/shapeshift">FOX - Shapeshift FOX Token</a></b> (🥈20 ·  ⭐ 360 · ➕) - ERC-20 token created by ShapeShift which serves as.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/nos">NOS - Nosana</a></b> (🥈20 ·  ⭐ 310 · ➕) - The Nosana Network will be the leading provider of.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/pontem-network">PONT - Pontem Network</a></b> (🥈20 ·  ⭐ 290 · ➕) - Pontem is building the #1 wallet and asset swap on Aptos...
+- <b><a href="https://github.com/notional-labs">DIG - Dig Chain</a></b> (🥈20 ·  ⭐ 280 · ➕) - Real estate tokenization, fractionalization, and governance.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/thematters">SPACE - Space Token</a></b> (🥈20 ·  ⭐ 270 · ➕) - Worlds first NFT pixel art co-creation canvas where.. <code><img src="https://git.io/J9cOx" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/jbx-protocol">JBX - Juicebox</a></b> (🥈20 ·  ⭐ 250 · ➕) - Build a community around a project, fund it, and program its.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/peggyjv">SOMM - Sommelier</a></b> (🥈20 ·  ⭐ 150 · ➕) - Sommelier consists of the Cosmos Stargate SDK, its Tendermint-..
+- <b><a href="https://github.com/gridplus">GRID - Grid+</a></b> (🥈20 ·  ⭐ 93 · ➕) - Grid+ leverages the Ethereum blockchain to give consumers direct.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/provenance-io">HASH - Provenance Blockchain</a></b> (🥈20 ·  ⭐ 65 · ➕) - Public, open source, decentralized proof of stake.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/cybercongress">BOOT - Bostrom</a></b> (🥈19 ·  ⭐ 780 · ➕) - The knowledge graph of the Great Web.
+- <b><a href="https://github.com/rchain">RHOC - RChain</a></b> (🥈19 ·  ⭐ 730 · ➕) - Blockchain platform which enables smart contracts. It differs from..
+- <b><a href="https://github.com/functionland">FULA - Functionland</a></b> (🥈19 ·  ⭐ 690 · ➕) - **Functionland** vision is to enable the public to preside..
+- <b><a href="https://github.com/portto">BLT - Bloom</a></b> (🥈19 ·  ⭐ 520 · ➕) - End-to-end protocol for identity attestation, risk assessment and.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/reddcoin-project">RDD - ReddCoin</a></b> (🥈19 ·  ⭐ 280 · 💀) - Launched in 2014 as a fork of Litecoin, Reddcoin (RDD) is a..
+- <b><a href="https://github.com/darwinia-network">RING - Darwinia Network</a></b> (🥈19 ·  ⭐ 260 · ➕) - Native token of Darwinia Network. Its used to pay for.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/lukso-network">LYXE - LUKSO</a></b> (🥈19 ·  ⭐ 160 · ➕) - Blockchain platform specifically created for the lifestyle.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/stride-labs">STRD - Stride</a></b> (🥈19 ·  ⭐ 150 · ➕) - Multichain liquid staking zone (appchain) on the Cosmos Blockchain...
+- <b><a href="https://github.com/archethic-foundation">UCO - Archethic</a></b> (🥈19 ·  ⭐ 91 · ➕) - Layer 1 aiming to create a new Decentralized Internet. Its.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/0chain">ZCN - Zus</a></b> (🥉19 ·  ⭐ 89 · ➕) - High performance storage network that powers limitless applications... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/comdex-official">CMDX - Comdex</a></b> (🥈19 ·  ⭐ 57 · ➕) - Comdex - DeFi Infrastructure Layer for Cosmos.
+- <b><a href="https://github.com/kybernetwork">KNC - Kyber Network</a></b> (🥉18 ·  ⭐ 800 · 💀) - What Is Kyber Network (KNC)? Kyber Network is a hub of.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/uniquenetwork">QTZ - Quartz</a></b> (🥈18 ·  ⭐ 420 · ➕) - New user-friendly platform to test extreme innovation in NFTs and..
+- <b><a href="https://github.com/MinterTeam">BIP - Minter Network</a></b> (🥉18 ·  ⭐ 390 · ➕) - What is Minter Network (BIP)? Minter is a DeFi.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/monacoinproject">MONA - MonaCoin</a></b> (🥈18 ·  ⭐ 320 · 💤) - Native ERC-20 token for the DIGITALAX platform. It is the.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/btcz">BTCZ - BitcoinZ</a></b> (🥉18 ·  ⭐ 120 · ➕) - BitcoinZ is based on Bitcoin + zkSNARKs and is a.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/litentry">LIT - Litentry</a></b> (🥈18 ·  ⭐ 120 · ➕) - Network that supports DID aggregation protocol and a.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/xinfinorg">XDC - XDC Network</a></b> (🥈18 ·  ⭐ 100 · ➕) - Enterprise-ready hybrid Blockchain technology company.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ingenuity-build">QCK - Quicksilver</a></b> (🥈18 ·  ⭐ 91 · ➕) - Permissionless, sovereign Cosmos SDK zone providing liquid..
+- <b><a href="https://github.com/desmos-labs">DSM - Desmos</a></b> (🥈18 ·  ⭐ 88 · ➕) - Native token on the Desmos blockchain. Built with Cosmos SDK, Desmos..
+- <b><a href="https://github.com/InjectiveLabs">INJ - Injective Protocol</a></b> (🥈18 ·  ⭐ 77 · ➕) - Cryptocurrency and operates on the Ethereum platform... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/cheqd">CHEQ - CHEQD Network</a></b> (🥈18 ·  ⭐ 51 · ➕) - CHEQD NETWORK are building the trusted/authentic data.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/aviannetwork">AVN - AVIAN</a></b> (🥈18 ·  ⭐ 47 · ➕) - Avian Network (AVN) is driven by the community, which is fully.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/overview">WRT - WingRiders</a></b> (🥈17 ·  ⭐ 300 · ➕) - Automated market maker (AMM) decentralized exchange (DEX) on..
+- <b><a href="https://github.com/axieinfinity">AXS - Axie Infinity</a></b> (🥈17 ·  ⭐ 230 · ➕) - Governance token for the Axie Infinity game. Token.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/gemhq">GEM - Gems</a></b> (🥈17 ·  ⭐ 180 · ➕) - Protocol for contracting workers to perform micro tasks. Workers.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/hicommonwealth">EDG - Edgeless</a></b> (🥈17 ·  ⭐ 180 · ➕) - Utility token used in Edgeless casino. It is the branded.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/depayfi">DEPAY - DePay</a></b> (🥈17 ·  ⭐ 150 · ➕) - DePay pioneers Web3 Payments with the power of DeFi. Driving.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/NAVCoin">NAV - NavCoin</a></b> (🥉17 ·  ⭐ 120 · ➕) - What is Navcoin (NAV)? Navcoin, launched in 2014, is an open-.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/kwenta">KWENTA - Kwenta</a></b> (🥈17 ·  ⭐ 63 · ➕) - Decentralized derivatives trading platform, live on Optimism,..
+- <b><a href="https://github.com/velas">VLX - Velas</a></b> (🥉17 ·  ⭐ 59 · ➕) - Velas AG, headquartered in Switzerland, is a new AI-operated dPoS.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/qortal">QORT - Qortal</a></b> (🥈17 ·  ⭐ 53 · ➕) - Qortal is infrastructure that utilizes blockchain technology with a..
+- <b><a href="https://github.com/haven-protocol-org">XHV - Haven Protocol</a></b> (🥉17 ·  ⭐ 31 · ➕) - Untraceable cryptocurrency with a mix of standard market..
+- <b><a href="https://github.com/naturalselectionlabs">RSS3 - RSS3</a></b> (🥈16 ·  ⭐ 710 · ➕) - Next-generation feed protocol that powers decentralized social,.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/bonfida">FIDA - Bonfida</a></b> (🥉16 ·  ⭐ 450 · ➕) - Full product suite that bridges the gap between Serum,.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/opynfinance">OSQTH - Opyn Squeeth</a></b> (🥈16 ·  ⭐ 410 · ➕) - Opyn is building DeFi-native derivatives and options.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/DAVFoundation">DAV - DAV Coin</a></b> (🥈16 ·  ⭐ 330 · 💀) - Open source software platform that allows anyone to buy or.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/hypersign-protocol">HID - Hypersign identity</a></b> (🥈16 ·  ⭐ 240 · ➕) - Decentralised Identity & Access Management Security.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/apeswapfinance">BANANA - ApeSwap</a></b> (🥉16 ·  ⭐ 160 · ➕) - Decentralized finance (DeFi) platform offering a full.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/emercoin">EMC - Emercoin</a></b> (🥈16 ·  ⭐ 120 · ➕) - Open-source cryptocurrency which originated from Bitcoin, Peercoin..
+- <b><a href="https://github.com/viacoin">VIA - Viacoin</a></b> (🥈16 ·  ⭐ 80 · ➕) - Script-based cryptocurrency derived from Bitcoin. Similar to Bitcoin..
+- <b><a href="https://github.com/graft-project">GRFT - Graft</a></b> (🥈16 ·  ⭐ 79 · 💀) - GRAFT Blockchain aims to bring a lasting solution to most of the..
+- <b><a href="https://github.com/pkt-cash">WPKT - Wrapped PKT</a></b> (🥈16 ·  ⭐ 34 · ➕) - New blockchain powered by PacketCrypt, the worlds first.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/TokenMarketNet">AMLT - AMLT</a></b> (🥈15 ·  ⭐ 1.4K · 💀) - Created by the recognized Blockchain Regtech leader Coinfirm,.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/NodleCode">NODL - Nodle</a></b> (🥉15 ·  ⭐ 360 · ➕) - Nodle Network connects the physical world to Web3 by using..
+- <b><a href="https://github.com/zigzagexchange">ZZ - ZigZag</a></b> (🥈15 ·  ⭐ 260 · ➕) - Native, easy-to-use, reliable, fully secure and low fee.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/jet-lab">JET - Jetcoin</a></b> (🥈15 ·  ⭐ 250 · ➕) - Jet Protocol is highly capital efficient DeFi borrowing.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/thesandboxgame">SAND - The Sandbox</a></b> (🥉15 ·  ⭐ 200 · ➕) - Community-driven platform where creators can monetize.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/everfinance">WAR - WeStarter</a></b> (🥈15 ·  ⭐ 160 · ➕) - Wrapped AR introduces a new storage-based paradigm to.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/bit-country">NUUM - Metaverse.Network</a></b> (🥈15 ·  ⭐ 140 · ➕) - Metaverse.Network Continuum & Bit.Country is a..
+- <b><a href="https://github.com/zeitgeistpm">ZTG - Zeitgeist</a></b> (🥈15 ·  ⭐ 140 · ➕) - Decentralized prediction market protocol. Built in Substrate, it..
+- <b><a href="https://github.com/QuickSwap">QUICK - QuickSwap</a></b> (🥉15 ·  ⭐ 130 · ➕) - Decentralized exchange (DEX) on the Polygon Network. It.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/metafam">SEED - MetaGame</a></b> (🥈15 ·  ⭐ 110 · ➕) - Community currency for MetaGame. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/boggedfinance">BOG - Bogged Finance</a></b> (🥈15 ·  ⭐ 110 · ➕) - Bogged Finance: Limit Orders, Stop Losses, Sniper,.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/liqwid-labs">LQ - Liqwid Finance</a></b> (🥈15 ·  ⭐ 100 · ➕) - Algorithmic and non-custodial liquidity protocol for..
+- <b><a href="https://github.com/ApolloFoundation">APL - Apollo Currency</a></b> (🥉15 ·  ⭐ 94 · 💤) - Utilizing a community of world-class developers, managers,..
+- <b><a href="https://github.com/Medibloc">MED - MediBloc</a></b> (🥈15 ·  ⭐ 92 · ➕) - MediBlocs healthcare information platform is a personal data.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/jito-foundation">JITOSOL - Jito Staked SOL</a></b> (🥈15 ·  ⭐ 78 · ➕) - The first liquid staking derivative on Solana to.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/crescent-network">BCRE - Liquid Staking Crescent</a></b> (🥈15 ·  ⭐ 57 · ➕) - No description.
+- <b><a href="https://github.com/muteio">MUTE - Mute</a></b> (🥈15 ·  ⭐ 40 · 💀) - Mute Switch: Coming Soon. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/blckchnd">GPH - GraphCoin</a></b> (🥈15 ·  ⭐ 39 · ➕) - Cryptocurrency . GraphCoin has a current supply of 0. The last..
+- <b><a href="https://github.com/hodlcoin">HODL - HOdlcoin</a></b> (🥇15 ·  ⭐ 38 · 💀) - Passive Income Made Easy. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/solidproof">CRYP - CrypticCoin</a></b> (🥉14 ·  ⭐ 350 · ➕) - Cryptocurrency . Users are able to generate CRYP through the..
+- <b><a href="https://github.com/looksrare">LOOKS - LooksRare</a></b> (🥉14 ·  ⭐ 140 · ➕) - Community-first NFT marketplace that actively rewards.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/NexusMutual">NXM - NXM</a></b> (🥉14 ·  ⭐ 120 · ➕) - Decentralized insurance protocol built on Ethereum that currently.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/minima-global">MINIMA - Minima</a></b> (🥉14 ·  ⭐ 92 · ➕) - **What is Minima? ** Founded in 2018 and based in Switzerland and..
+- <b><a href="https://github.com/confio">TGD - Tgrade</a></b> (🥉14 ·  ⭐ 88 · ➕) - Tgrade is built using revolutionary blockchain technology, smart..
+- <b><a href="https://github.com/risevision">RISE - EverRise</a></b> (🥉14 ·  ⭐ 75 · 💀) - Blockchain technology company focused on increasing.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/projectpai">PAI - Parrot USD</a></b> (🥉14 ·  ⭐ 64 · 💀) - DeFi network built on Solana that will include the.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/SINOVATEblockchain">SIN - SINOVATE</a></b> (🥉14 ·  ⭐ 62 · 💤) - Metaverse multi-player game built on Blockchain Technology,.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/mangata-finance">MGX - MetaGalaxy</a></b> (🥉14 ·  ⭐ 48 · ➕) - DEX parachain in the Polkadot ecosystem with the goal to.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/kcc-community">WKCS - Wrapped KCS</a></b> (🥉14 ·  ⭐ 42 · ➕) - KRC-20 wrapped version of the Kucoin Token (KCS) used in..
+- <b><a href="https://github.com/tokelplatform">TKL - Tokel</a></b> (🥉14 ·  ⭐ 38 · ➕) - The future of tokenization.
+- <b><a href="https://github.com/kryptokrona">XKR - Kryptokrona</a></b> (🥉14 ·  ⭐ 37 · ➕) - Decentralized blockchain based on CryptoNote, which forms the..
+- <b><a href="https://github.com/kardiachain">KAI - KardiaChain</a></b> (🥉14 ·  ⭐ 31 · ➕) - We believe Blockchain can create equal opportunities for.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/shenanigandapp">PRTCLE - Particle</a></b> (🥉13 ·  ⭐ 820 · ➕) - Shenanigan embraces the hard work and dedication it takes to..
+- <b><a href="https://github.com/crypto-expert">HBN - HoboNickels</a></b> (🥉13 ·  ⭐ 350 · 💀) - Digital cryptocurrency that was cloned from the.. <code><img src="https://git.io/J9cOx" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/dappradar">RADAR - DappRadar</a></b> (🥉13 ·  ⭐ 240 · ➕) - The Worlds Dapp Store - tracking and ranking all.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/mailchain">MAILCHAIN - Mailchain</a></b> (🥉13 ·  ⭐ 170 · 💤) - Mailchain claims to be a Multi-Blockchain Messaging..
+- <b><a href="https://github.com/sero-cash">SERO - Super Zero</a></b> (🥉13 ·  ⭐ 140 · 💤) - Worlds first privacy protection platform for decentralised..
+- <b><a href="https://github.com/subsquid">SQD - Subsquid</a></b> (🥉13 ·  ⭐ 140 · ➕) - Motivation Decentralized applications require complex and..
+- <b><a href="https://github.com/vision-consensus">VS - Vision Metaverse</a></b> (🥉13 ·  ⭐ 120 · ➕) - Vision has a complete incentive and promotion.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/virtualeconomy">VSYS - V Systems</a></b> (🥉13 ·  ⭐ 110 · 💤) - Blockchain infrastructure provider with a focus on database and..
+- <b><a href="https://github.com/fundrequest">FND - Rare FND</a></b> (🥉13 ·  ⭐ 110 · 💀) - The first end-to-end crowdfunding platform in blockchain... <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/reserve-protocol">RSR - Reserve Rights</a></b> (🥉13 ·  ⭐ 87 · ➕) - Reserve aims to build a stable, decentralized, asset-.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/PalletOne">PTN - PalletOne</a></b> (🥉13 ·  ⭐ 86 · 💤) - Cross-chain project which is also the widely discussed area.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/qitmeer">PMEER - Qitmeer</a></b> (🥉13 ·  ⭐ 52 · ➕) - Cryptocurrency launched in 2019. Qitmeer has a current supply of..
+- <b><a href="https://github.com/vcashorg">VCASH - void.cash</a></b> (🥉13 ·  ⭐ 48 · 💀) - VoidCash provides transaction privacy on the blockchain by.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ldoge">LDOGE - LiteDoge</a></b> (🥉13 ·  ⭐ 37 · ➕) - What Is LiteDoge? LiteDoge (LDOGE) is an open-source peer to..
+- <b><a href="https://github.com/adshares">ADS - Adshares</a></b> (🥉13 ·  ⭐ 35 · ➕) - Web3 protocol for monetization space in the Metaverse... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/safex">SFT - Safex Token</a></b> (🥉13 ·  ⭐ 31 · 💀) - New digital asset for sport lovers, designed to be used.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/prepo-io">PPO - prePO</a></b> (🥉12 ·  ⭐ 1.1K · ➕) - Decentralized trading platform allowing anyone to gain synthetic.. <code><img src="https://git.io/J9cOh" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/quillhash">AMPT - Amplify</a></b> (🥉12 ·  ⭐ 630 · ➕) - Amplify Mission is to provide SMEs with a sustainable.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/mstable">MTA - Meta Finance</a></b> (🥉12 ·  ⭐ 280 · ➕) - Subsidiary of a mother company that has been operating.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/CREDITSCOM">CS - Credits</a></b> (🥉12 ·  ⭐ 150 · 💀) - CREDITS platform offers a new and unique technical implementation of..
+- <b><a href="https://github.com/webdollar">WEBD - WebDollar</a></b> (🥉12 ·  ⭐ 120 · 💀) - Cryptocurrency fully native to the World Wide Web, entirely..
+- <b><a href="https://github.com/goldfinch-eng">FIDU - Fidu</a></b> (🥉12 ·  ⭐ 89 · ➕) - No description. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/beanstalkfarms">BEAN - Bean</a></b> (🥉12 ·  ⭐ 86 · ➕) - The practicality of using Decentralized Finance is limited by the.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/dadi">DADI - DADI</a></b> (🥉12 ·  ⭐ 63 · 💀) - DADI decentralized web services: a new era of cloud computing services,..
+- <b><a href="https://github.com/windingtree">LIF - Winding Tree</a></b> (🥉12 ·  ⭐ 58 · 💀) - Blockchain-based decentralized open-source travel.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/aphtoken">APH - Aphroditecoin</a></b> (🥉12 ·  ⭐ 55 · 💀) - Launched on 15/01/2019 by Currency.com team based in..
+- <b><a href="https://github.com/bityuan">BTY - Bityuan</a></b> (🥉12 ·  ⭐ 46 · ➕) - Cryptocurrency . Bityuan has a current supply of 0. The last known..
+- <b><a href="https://github.com/blur-network">BLUR - Blur</a></b> (🥉12 ·  ⭐ 41 · ➕) - The NFT marketplace for pro traders.
+- <b><a href="https://github.com/hddcoin-network">HDD - HDDcoin</a></b> (🥉12 ·  ⭐ 40 · 💤) - Cryptocurrency launched in 2021. HDDcoin has a current supply of..
+- <b><a href="https://github.com/across-protocol">ACX - AccessLauncher</a></b> (🥉12 ·  ⭐ 38 · ➕) - Optimistic cross-chain bridge secured by UMAs.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/credmark">CMK - Credmark</a></b> (🥉12 ·  ⭐ 31 · ➕) - Cryptocurrency launched in 2021and operates on the Ethereum.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/artgobblers">GOO - Gooeys</a></b> (🥉11 ·  ⭐ 400 · ➕) - Primary token used in the game Gooeys! Gooeys is a Play-.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOx" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/euler-xyz">EUL - Euler</a></b> (🥉11 ·  ⭐ 260 · ➕) - The ability to lend and borrow assets efficiently is a crucial.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ookitrade">OOKI - Ooki</a></b> (🥉11 ·  ⭐ 190 · ➕) - Cryptocurrency launched in 2021and operates on the Ethereum.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/aleph-zero-foundation">AZERO - Aleph Zero</a></b> (🥉11 ·  ⭐ 140 · ➕) - Enterprise-ready, high-performance blockchain platform with a..
+- <b><a href="https://github.com/arbprotocol">ARB - ARbit</a></b> (🥉11 ·  ⭐ 120 · ➕) - Decentralized arbitrage protocol. It is designed to conduct.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/astroport-fi">ASTRO - AstroSwap</a></b> (🥉11 ·  ⭐ 110 · ➕) - First interstellar DEX, built for the most loyal.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/max-coin">MAX - Maxcoin</a></b> (🥉11 ·  ⭐ 77 · 💀) - One of the most important things for MaxCoin was to achieve a.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/securesecrets">SHD - ShardingDAO</a></b> (🥉11 ·  ⭐ 58 · ➕) - Array of connected privacy-preserving DeFi applications built..
+- <b><a href="https://github.com/oak-foundation">TUR - Turex</a></b> (🥉11 ·  ⭐ 40 · ➕) - Decentralized digital currency based on the Binance Smart Chain.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/boxfoundation">BOX - ContentBox</a></b> (🥉11 ·  ⭐ 38 · 💀) - Enterprise Token Safe Box Enterprise-grade management.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/marscoin">MARS - Marscoin</a></b> (🥉11 ·  ⭐ 37 · 💀) - The protocol consists of pBTC35A tokens and MARS tokens... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/tryvium-travels">TRYV - Tryvium</a></b> (🥉11 ·  ⭐ 37 · ➕) - Modern booking platform that offers 1.5M accommodations in.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/razor-network">RAZOR - Razor Network</a></b> (🥉11 ·  ⭐ 34 · ➕) - Decentralized oracle network, which connects smart.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/arufa-research">BJUNO - StakeEasy bJuno</a></b> (🥉11 ·  ⭐ 33 · ➕) - Liquid Staking Solution for Juno Network. StakeEasy..
+- <b><a href="https://github.com/FUSIONFoundation">FSN - Fusion</a></b> (🥉11 ·  ⭐ 32 · ➕) - Project which consists of an all-inclusive blockchain-based.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/templedao">TEMPLE - TempleDAO</a></b> (🥉11 ·  ⭐ 31 · ➕) - TempleDAO is designed on strong principles: building the.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/Aircoin-official">AIR - Altair</a></b> (🥉10 ·  ⭐ 2.8K · 💤) - Altair combines the industry-leading infrastructure built by..
+- <b><a href="https://github.com/digixglobal">DGD - DigixDAO</a></b> (🥉10 ·  ⭐ 210 · 💀) - Digix makes it possible to buy gold in an efficient manner.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/HashEx">TIKI - Tiki Token</a></b> (🥉10 ·  ⭐ 150 · ➕) - Next evolution of a yield-generating contract on the.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/reef-defi">REEF - Reef</a></b> (🥉10 ·  ⭐ 150 · ➕) - Reef aims to be the future blockchain for DeFi, NFTs, and gaming... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/xdaichain">STAKE - xDAI Stake</a></b> (🥉10 ·  ⭐ 110 · 💀) - New ERC20-type (implemented as an ERC677) token designed.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/uinb">TAO - Fusotao</a></b> (🥉10 ·  ⭐ 110 · ➕) - Cryptocurrency launched in 2021and operates on the Near platform...
+- <b><a href="https://github.com/cennznet">CENNZ - Centrality</a></b> (🥉10 ·  ⭐ 69 · ➕) - What is CENNZnet? CENNZnet is a New Zealand built public.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/Idle-Labs">IDLE - IDLE</a></b> (🥉10 ·  ⭐ 67 · ➕) - Governance Token of Idle Protocol. It allows community.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/fractalplatform">FT - Fabric Token</a></b> (🥉10 ·  ⭐ 67 · 💀) - Cryptocurrency launched in 2022and operates on the.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/synapsecns">SYN - Synapse</a></b> (🥉10 ·  ⭐ 66 · ➕) - Cross-chain layer protocol powering frictionless.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/shardeum">SHM - Shardeum</a></b> (🥉10 ·  ⭐ 60 · ➕) - EVM-based, linearly scalable smart contract platform that provides..
+- <b><a href="https://github.com/Scorum">SCR - Scorum Coins</a></b> (🥉10 ·  ⭐ 57 · 💤) - Blockchain powered sports media that rewards its active users...
+- <b><a href="https://github.com/premian-labs">PREMIA - Premia</a></b> (🥉10 ·  ⭐ 50 · ➕) - Next-generation options and meta-vaults. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/pixiechain">PIX - Lampix</a></b> (🥉10 ·  ⭐ 49 · 💤) - Welcome to Privi Pix, the new home for your digital art. Privi.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/mithraiclabs">PSY - PsyOptions</a></b> (🥉10 ·  ⭐ 45 · ➕) - American style options protocol built on the Solana.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/assetmantle">MNTL - AssetMantle</a></b> (🥉10 ·  ⭐ 44 · ➕) - Multi-tenant NFT marketplace framework that enables creators..
+- <b><a href="https://github.com/dopex-io">DPX - Dopex</a></b> (🥉10 ·  ⭐ 39 · ➕) - Dopex (Decentralized Options Exchange) is a decentralized options.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/Ankr-network">ANKR - Ankr</a></b> (🥉10 ·  ⭐ 38 · ➕) - Ankr is building the future of decentralized infrastructure and.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/thales-markets">THALES - Thales</a></b> (🥉10 ·  ⭐ 38 · ➕) - Ethereum protocol that allows the creation of peer-to-peer.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/octofi">OCTO - OctoFi</a></b> (🥉10 ·  ⭐ 36 · 💀) - All-in-one DeFi and NFT with cashbacks. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/hector-network">HEC - HeroesChained</a></b> (🥉10 ·  ⭐ 32 · ➕) - Cryptocurrency launched in 2022and operates on the.. <code><img src="https://git.io/J9cOb" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOi" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ubeswap">UBE - Ubeswap</a></b> (🥉10 ·  ⭐ 31 · ➕) - Automated market maker on the Celo blockchain.
+- <b><a href="https://github.com/wonderland-money">WMEMO - Wonderful Memories</a></b> (🥉9 ·  ⭐ 340 · ➕) - Wonderful Memories (WMEMO) is a cryptocurrency and.. <code><img src="https://git.io/J9cOb" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ddnlink">DDN - Den Domains</a></b> (🥉9 ·  ⭐ 190 · ➕) - Den Domains lets you register the domain of your choice.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/defis-net">DFS - Defis Network</a></b> (🥉9 ·  ⭐ 95 · 💀) - DeFis Networks mission is to build an open financial network..
+- <b><a href="https://github.com/XYOracleNetwork">XYO - XYO</a></b> (🥉9 ·  ⭐ 94 · 💀) - Our project is called the XY Oracle Network (XYO Network). The XYO.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/thundercore">TT - ThunderCore</a></b> (🥉9 ·  ⭐ 91 · ➕) - Secure, high-performance, EVM-compatible public blockchain.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/rtoken-project">RDAI - rDAI</a></b> (🥉9 ·  ⭐ 87 · 💤) - No description. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/laminar-protocol">LAMINAR - Laminar</a></b> (🥉9 ·  ⭐ 87 · 💀) - ## What Is Laminar (Laminar)? Laminar is an open financial..
+- <b><a href="https://github.com/web3gamesofficial">W3G</a></b> (🥉9 ·  ⭐ 82 · ➕) - No description.
+- <b><a href="https://github.com/blocklords">CWS - Crowns</a></b> (🥉9 ·  ⭐ 80 · ➕) - Cryptocurrency launched in 2021and operates on the Ethereum.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/citycoins">NYC - NewYorkCoin</a></b> (🥉9 ·  ⭐ 70 · ➕) - Support, improve and program the city that never sleeps.
+- <b><a href="https://github.com/verynifty">MUSE - Muse</a></b> (🥉9 ·  ⭐ 66 · 🐣) - Cryptocurrency and operates on the Ethereum platform. Muse has a.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/lightstreams-network">PHT - Phoneum</a></b> (🥉9 ·  ⭐ 54 · 💀) - Decentralized network for building a new generation of applications...
+- <b><a href="https://github.com/rigelprotocol">RGP - Rigel Protocol</a></b> (🥉9 ·  ⭐ 43 · ➕) - The Rigel Protocol will be built on both Binance.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/Sharders">SS - Sharder</a></b> (🥉9 ·  ⭐ 42 · 💤) - Cross-chain distributed storage protocol based on blockchain 3.0.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/tetu-io">TETU - TETU</a></b> (🥉9 ·  ⭐ 41 · ➕) - DeFi application built on Polygon that implements automated yield.. <code><img src="https://git.io/J9cOx" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/joinseeds">SEEDS - Seeds</a></b> (🥉9 ·  ⭐ 40 · ➕) - SEEDS isnt just a better way to pay. Its a solution to the greatest..
+- <b><a href="https://github.com/koinos">KOIN - Koinos</a></b> (🥉9 ·  ⭐ 32 · ➕) - KOIN will be the cryptocurrency that powers Koinos; a high.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/nation3">NATION - Nation3</a></b> (🥉9 ·  ⭐ 32 · ➕) - Community movement towards creating a sovereign nation on.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/tezos">XTZ - Tezos</a></b> (🥉8 ·  ⭐ 1.5K · 💤) - Coin created by a former Morgan Stanley analyst, Arthur Breitman... <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/dodoex">DODO - DODO</a></b> (🥉8 ·  ⭐ 270 · ➕) - Decentralized Exchange (DEX) running on Ethereum and Binance Smart.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/allartprotocol">AART - ALL.ART protocol</a></b> (🥉8 ·  ⭐ 260 · 💤) - ALL.ART Protocol brings better NFT standards, proper.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/alchemistcoin">MIST - Mist</a></b> (🥉8 ·  ⭐ 260 · 💀) - S one and only purpose is to find the philosophers stone and.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/sudoswap">SUDO - sudoswap</a></b> (🥉8 ·  ⭐ 250 · ➕) - Governance token of the sudoAMM protocol, a concentrated liquidity..
+- <b><a href="https://github.com/ipilabs">IPISTR - IPI Shorter</a></b> (🥉8 ·  ⭐ 200 · ➕) - 100% on-chain infrastructure from IPI Labs. It.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/CreamFi">CREAM - Cream</a></b> (🥉8 ·  ⭐ 110 · 💤) - Cryptocurrency launched in 2020and operates on the Ethereum.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/sukhavati-labs">SKT - Sukhavati Network</a></b> (🥉8 ·  ⭐ 97 · ➕) - Decentralized cloud service network focused on.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/polkafoundry">PKF - Firebird</a></b> (🥉8 ·  ⭐ 92 · 💀) - What Is PolkaFoundry (PKF)? PolkaFoundry is a platform for.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/Synthetify">SNY - Synthetify</a></b> (🥉8 ·  ⭐ 83 · 💤) - Upcoming synthetic assets platform, fully built on top of.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/benddao">BEND - Bend DAO</a></b> (🥉8 ·  ⭐ 74 · ➕) - NFT liquidity and lending protocol with reactive interest.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/openleveragedev">OLE - OpenLeverage</a></b> (🥉8 ·  ⭐ 68 · ➕) - Permissionless margin trading protocol currently deployed.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/internet-of-people">HYD - Hydraledger</a></b> (🥉8 ·  ⭐ 57 · 💀) - Cryptocurrency . Users are able to generate HYD through the.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/guardaco">GETH - Guarded Ether</a></b> (🥉8 ·  ⭐ 53 · 💀) - Guarded Ethers ($GETH) are ERC20 tokens issued by.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/railgun-privacy">RAIL - Railgun</a></b> (🥉8 ·  ⭐ 51 · ➕) - RAILGUN secures privacy for DEX trading and lending. Built.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/stakecube">SCC - StakeCubeCoin</a></b> (🥉8 ·  ⭐ 45 · ➕) - All-purpose coin when it comes to staking, masternode..
+- <b><a href="https://github.com/fair-exchange">SAFE - SafeCoin</a></b> (🥉8 ·  ⭐ 44 · 💤) - SafeCoin leverages the most advanced safety and privacy based..
+- <b><a href="https://github.com/tempus-finance">TEMP - Tempus</a></b> (🥉8 ·  ⭐ 44 · ➕) - Tempus is building the most important blocks of DeFi and Web3 in.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/simplechain-org">SIMPLE - SimpleChain</a></b> (🥉8 ·  ⭐ 38 · 💀) - Cryptocurrency launched in 2019. SimpleChain has a current..
+- <b><a href="https://github.com/decentr-net">DEC - Decentr</a></b> (🥉8 ·  ⭐ 32 · ➕) - Decentr is allows users to generate, reuse and exchange high.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/Arianee">ARIA20 - Arianee</a></b> (🥉8 ·  ⭐ 31 · ➕) - Consumption behaviors are changing, new generations have a.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/xtblock">XTT-B20 - XTblock</a></b> (🥉7 ·  ⭐ 940 · 💀) - A hyper-capable network, XTblock aims to deliver not only.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/faircrypto">XEN - XEN Crypto</a></b> (🥉7 ·  ⭐ 170 · 🐣) - Cryptocurrency and operates on the Ethereum platform. XEN.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/NFTX-project">NFTX - NFTX</a></b> (🥉7 ·  ⭐ 120 · ➕) - NFT-backed index funds on Ethereum. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/step-finance">STEP - Step Finance</a></b> (🥉7 ·  ⭐ 120 · ➕) - Front page of Solana. Visualise, Analyse, Execute and.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/0xmons">XMON - XMON</a></b> (🥉7 ·  ⭐ 110 · ➕) - NFT platform for summoning neural net generated pixel monsters. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/abyssfinance">ABYSS - Abyss</a></b> (🥉7 ·  ⭐ 100 · 💀) - Abyss.Finance provides Decentralized (DeFi) and Centralized.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/charged-particles">IONX - Charged Particles</a></b> (🥉7 ·  ⭐ 94 · ➕) - Charged Particles are non-custodial NFTs that can be.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/sealchain-project">SEAL - Seal Network</a></b> (🥉7 ·  ⭐ 92 · 💀) - Cryptocurrency and operates on the Ethereum platform... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/risedle">$ETHRISE - ETHRISE</a></b> (🥉7 ·  ⭐ 75 · ➕) - THRISE is ERC20 tokens that represent 1.7x-2.5x long.. <code><img src="https://git.io/J9cOh" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/kyvenetwork">KYVE - Kyve Network</a></b> (🥉7 ·  ⭐ 68 · 💀) - KYVE, the Web3 data lake solution, is a protocol that enables..
+- <b><a href="https://github.com/notional-finance">NOTE - DNotes</a></b> (🥉7 ·  ⭐ 57 · ➕) - First decentralized, Ethereum-based protocol for borrowing and.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/team-exor">EXOR - EXOR</a></b> (🥉7 ·  ⭐ 49 · ➕) - Cryptocurrency . EXOR has a current supply of 0. The last known price of..
+- <b><a href="https://github.com/unitprotocol">DUCK - Unit Protocol</a></b> (🥉7 ·  ⭐ 47 · ➕) - Decentralized borrowing protocol that allows using a.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/sirin-labs">SRN - SIRIN LABS Token</a></b> (🥉7 ·  ⭐ 45 · 💀) - Crypto token developed by blockchain development.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ethereum-push-notification-service">PUSH - Push Protocol</a></b> (🥉7 ·  ⭐ 40 · ➕) - Cryptocurrency and operates on the Ethereum platform... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/raid-guild">RAID - Ancient Raid</a></b> (🥉7 ·  ⭐ 37 · 💤) - Virtual universe of fantasy heroes for Play-To-Earn.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ajuna-network">BAJU - Bajun Network</a></b> (🥉7 ·  ⭐ 36 · 💀) - The Bajun Network, which will operate on a Kusama parachain,..
+- <b><a href="https://github.com/pantos-io">PAN - Pantos</a></b> (🥉7 ·  ⭐ 34 · 💤) - Cryptocurrency launched in 2018and operates on the Ethereum.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/ProtonProtocol">XPR - Proton</a></b> (🥉7 ·  ⭐ 31 · ➕) - Launched in San Francisco, Proton (XPR) is a new public.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/scryptachain">LYRA - Scrypta</a></b> (🥉6 ·  ⭐ 85 · ➕) - Open protocol for trading options built on Ethereum. Lyra.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/automata-network">ATA - Automata Network</a></b> (🥉6 ·  ⭐ 81 · ➕) - Decentralized service protocol that provides.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/l2labs">ZKS - ZKSpace</a></b> (🥉6 ·  ⭐ 76 · 💀) - Based on ZK-Rollups technology, L2 Labs has launched ZKSpace, a.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/coinfi">COFI - CoinFi</a></b> (🥉6 ·  ⭐ 69 · ➕) - Cryptocurrency and operates on the Ethereum platform. CoinFi has.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/coinscope-co">XID - Sphere Identity</a></b> (🥉6 ·  ⭐ 44 · ➕) - International Diamond (XID) is a cryptocurrency . Users are..
+- <b><a href="https://github.com/narwallets">STNEAR - Staked NEAR</a></b> (🥉6 ·  ⭐ 41 · ➕) - Cryptocurrency and operates on the Aurora platform. Staked..
+- <b><a href="https://github.com/spectrumprotocol">SPEC - Spectrum Token</a></b> (🥉6 ·  ⭐ 38 · ➕) - The first and innovative yield optimizer on Terra.. <code><img src="https://git.io/J9cOg" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/SpookySwap">BOO - Spookyswap</a></b> (🥉6 ·  ⭐ 34 · 💤) - Token for an automated market-making (AMM) decentalized.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOi" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/bohrweb">BR - Bull Run Finance</a></b> (🥉6 ·  ⭐ 34 · 💤) - Cryptocurrency launched in 2020and operates on the BNB.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/apex-protocol">APEX - ApeX Protocol</a></b> (🥉6 ·  ⭐ 34 · 💤) - ApeX Protocol (APEX) Decentralized Derivatives Protocol.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/etherorcsofficial">ZUG - ZUG</a></b> (🥉6 ·  ⭐ 34 · ➕) - Cryptocurrency launched in 2021and operates on the Ethereum platform... <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/0xguard-com">TROLLER - The Troller Coin</a></b> (🥉6 ·  ⭐ 34 · ➕) - First competition NFT Marketplace , Tournament gaming.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/zeta-chain">ZETA - ZetaChain</a></b> (🥉6 ·  ⭐ 34 · ➕) - What Is ZetaChain (ZETA)? ZetaChain is a novel L1 that has chain-..
+- <b><a href="https://github.com/cryptodemonz-github">LLTH - Lilith Swap</a></b> (🥉6 ·  ⭐ 34 · 💤) - Baseline ecosystem for a bridge between L1 Ethereum.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/mcdexio">MCB - MCDex</a></b> (🥉6 ·  ⭐ 33 · 💀) - Decentralized leveraged trading protocol allowing zero price impact.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/dawn-protocol">DAWN - Dawn Protocol</a></b> (🥉6 ·  ⭐ 33 · 💀) - Open-source protocol for gaming and competitions. Its.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/vesperfi">VSP - Vesper Finance</a></b> (🥉6 ·  ⭐ 31 · 💤) - Cryptocurrency launched in 2021and operates on the.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/banksea-finance">KSE - Banksea</a></b> (🥉6 ·  ⭐ 31 · 💀) - Banksea works to address issues in NFT collateral lending, such as a..
+- <b><a href="https://github.com/team-kujira">KUJI - Kujira</a></b> (🥉6 ·  ⭐ 31 · ➕) - Kujira is committed to levelling the playing field in decentralized..
+- <b><a href="https://github.com/nexofinance">NEXO - Nexo</a></b> (🥉5 ·  ⭐ 95 · 💀) - Asset-backed token and is backed by the underlying assets of Nexos.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/VideoCoin">VID - Vivid Labs</a></b> (🥉5 ·  ⭐ 51 · 💀) - The VID token powers VIVID (formerly VideoCoin Network), the.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/MetisProtocol">METIS - Metis Token</a></b> (🥉5 ·  ⭐ 49 · 💤) - Based on the spirit of Optimistic Rollup, Metis is.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/potcoin">POT - PotCoin</a></b> (🥉5 ·  ⭐ 47 · 💀) - Digital cryptocurrency aimed to empower, secure, and facilitate.. <code><img src="https://git.io/J9cOx" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/marinade-finance">MNDE - Marinade</a></b> (🥉5 ·  ⭐ 42 · ➕) - Governance token for Marinade. Marinade helps you to stake.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/mtpelerin">MPS - Mt Pelerin Shares</a></b> (🥉5 ·  ⭐ 40 · ➕) - MPS tokens are the tokenized shares of Mt Pelerin.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/xdao-app">XDAO - XDAO</a></b> (🥉5 ·  ⭐ 32 · ➕) - Cryptocurrency launched in 2021and operates on the Ethereum.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/coinversation">CTO - Crypto</a></b> (🥉4 ·  ⭐ 310 · 💤) - Cryptocurrency . Crypto has a current supply of 13,742,738.4040553...
+- <b><a href="https://github.com/oilernetwork">OIL - Oiler</a></b> (🥉4 ·  ⭐ 89 · 💤) - Cryptocurrency and operates on the Arbitrum platform. Petroleum OIL.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/cre8rdao">CRE8R - CRE8R DAO</a></b> (🥉4 ·  ⭐ 84 · ➕) - CRE8R DAO was founded in June 2021 by a group of DeFi.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/covalenthq">CQT - Covalent</a></b> (🥉4 ·  ⭐ 82 · ➕) - Covalentleverages big-data technologies to create meaning from.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/naboxwallet">NABOX - Nabox</a></b> (🥉4 ·  ⭐ 47 · ➕) - Cross-Chain DeFi Wallet with Decentralized Identifier built for.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/0xcap">CAP - Cap</a></b> (🥉4 ·  ⭐ 35 · 💀) - Protocol to trade the markets with stablecoins. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/sol-farm">TULIP - Tulip Protocol</a></b> (🥉4 ·  ⭐ 33 · 💀) - First yield aggregator on Solana, averaging around.. <code><img src="https://git.io/J9cOa" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/daoventures">DVD - DAOventures</a></b> (🥉4 ·  ⭐ 33 · 💀) - DeFi robo-advisor and automated money manager. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/titano-finance">TITANO - Titano</a></b> (🥉4 ·  ⭐ 31 · 💀) - Titano is launching the new frontier of staking tokens which.. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/getprotocol">GET - GET Protocol</a></b> (🥉3 ·  ⭐ 31 · 💤) - The future of ticketing. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/neardefi">BRRR - Burrow</a></b> (🥉3 ·  ⭐ 31 · ➕) - Cryptocurrency launched in 2022. Burrow has a current supply of..
+- <b><a href="https://github.com/metacartel">METACARTEL - Metacartel Ventures</a></b> (🥉2 ·  ⭐ 64 · 💀) - Permissioned, for-profit investment DAO coupled with..
+- <b><a href="https://github.com/dexkit">KIT - DexKit</a></b> (🥉2 ·  ⭐ 38 · 🐣) - Next generation DEX. It uses technology based on ZRX protocol,.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/github/linguist">linguist</a></b> (🥇37 ·  ⭐ 11K · ➕) - Language Savant. If your repositorys language is being reported.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/aptos-labs/aptos-core">aptos-core</a></b> (🥇36 ·  ⭐ 4.8K · ➕) - Aptos is a layer 1 blockchain built to support the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/hub">github/hub</a></b> (🥇33 ·  ⭐ 22K · ➕) - A command-line tool that makes git easier to use with GitHub. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/substrate">substrate</a></b> (🥇33 ·  ⭐ 7.8K · ➕) - Substrate: The platform for blockchain innovators. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ethereum/ethereum-org-website">ethereum-org-website</a></b> (🥇32 ·  ⭐ 3.7K · ➕) - Ethereum.org is a primary online resource for the.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/urbit/urbit">urbit</a></b> (🥇32 ·  ⭐ 3.3K · ➕) - An operating function. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/docs">github/docs</a></b> (🥇31 ·  ⭐ 13K · ➕) - The open-source repo for docs.github.com. <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">CC-BY-4.0</a></code>
+- <b><a href="https://github.com/github/gemoji">gemoji</a></b> (🥇31 ·  ⭐ 4.2K · ➕) - Emoji images and names. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/VisualStudio">VisualStudio</a></b> (🥇30 ·  ⭐ 2.3K · 💤) - GitHub Extension for Visual Studio. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/remix-project">remix-project</a></b> (🥇30 ·  ⭐ 1.8K · ➕) - Remix is a browser-based compiler and IDE that enables users.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/pages-gem">pages-gem</a></b> (🥇30 ·  ⭐ 1.7K · ➕) - A simple Ruby Gem to bootstrap dependencies for setting up and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/licensed">licensed</a></b> (🥇30 ·  ⭐ 920 · ➕) - A Ruby gem to cache and verify the licenses of dependencies. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/gh-ost">gh-ost</a></b> (🥇29 ·  ⭐ 11K · ➕) - GitHubs Online Schema-migration Tool for MySQL. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/status-im/status-mobile">status-mobile</a></b> (🥇29 ·  ⭐ 3.6K · ➕) - a free (libre) open source, mobile OS for Ethereum. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/iotaledger/wasp">wasp</a></b> (🥇29 ·  ⭐ 260 · ➕) - Node for IOTA Smart Contracts. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/fetch">fetch</a></b> (🥇28 ·  ⭐ 26K · 💀) - A window.fetch JavaScript polyfill. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/markup">markup</a></b> (🥇28 ·  ⭐ 5.6K · 💤) - Determines which markup library to use to render a content file (e.g... <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/wasmi">wasmi</a></b> (🥇28 ·  ⭐ 1K · ➕) - WebAssembly (Wasm) interpreter. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/codeql-action">codeql-action</a></b> (🥇28 ·  ⭐ 760 · ➕) - Actions for running CodeQL analysis. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/cumulus">cumulus</a></b> (🥇28 ·  ⭐ 550 · ➕) - Write Parachains on Substrate. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/github/super-linter">super-linter</a></b> (🥇27 ·  ⭐ 8.5K · ➕) - Combination of multiple linters to install as a GitHub Action. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/codeql">codeql</a></b> (🥇27 ·  ⭐ 5.6K · ➕) - CodeQL: the libraries and queries that power security researchers.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/trustwallet/assets">trustwallet/assets</a></b> (🥇27 ·  ⭐ 3.6K · ➕) - A comprehensive, up-to-date collection of information.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/consensus-specs">consensus-specs</a></b> (🥇27 ·  ⭐ 3K · ➕) - Ethereum Proof-of-Stake Consensus Specifications. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/github/relative-time-element">relative-time-element</a></b> (🥇27 ·  ⭐ 2.6K · ➕) - Web component extensions to the standard time element. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/nymtech/nym">nym</a></b> (🥇27 ·  ⭐ 660 · ➕) - Nym provides strong network-level privacy against sophisticated end-.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Agoric/agoric-sdk">agoric-sdk</a></b> (🥇27 ·  ⭐ 270 · ➕) - monorepo for the Agoric Javascript smart contract platform. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/secure_headers">secure_headers</a></b> (🥇26 ·  ⭐ 3K · ➕) - Manages application of security headers with many safe defaults. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/ink">ink</a></b> (🥇26 ·  ⭐ 1.1K · ➕) - Paritys ink! to write smart contracts. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/backup-utils">backup-utils</a></b> (🥇26 ·  ⭐ 1.1K · ➕) - GitHub Enterprise Backup Utilities. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/protofire/solhint">solhint</a></b> (🥇26 ·  ⭐ 840 · ➕) - Solhint is an open source project created by https://protofire.io. Its.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-wallet">cardano-wallet</a></b> (🥇26 ·  ⭐ 700 · ➕) - HTTP server & command-line for managing UTxOs and HD.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/graphprotocol/graph-tooling">graph-tooling</a></b> (🥇26 ·  ⭐ 300 · ➕) - Monorepo for various tools used by subgraph developers. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/gitignore">gitignore</a></b> (🥇25 ·  ⭐ 140K · ➕) - A collection of useful .gitignore templates. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/github/training-kit">training-kit</a></b> (🥇25 ·  ⭐ 3.8K · ➕) - Open source courseware for Git and GitHub. <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">CC-BY-4.0</a></code>
+- <b><a href="https://github.com/ethereum-optimism/optimism">optimism</a></b> (🥇25 ·  ⭐ 2.4K · ➕) - Optimism is Ethereum, scaled. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/rubocop-github">rubocop-github</a></b> (🥇25 ·  ⭐ 610 · ➕) - Code style checking for GitHubs Ruby projects. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/aave/aave-v3-core">aave-v3-core</a></b> (🥇25 ·  ⭐ 460 · ➕) - This repository contains the core smart contracts of.. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/jsonrpsee">jsonrpsee</a></b> (🥇25 ·  ⭐ 350 · ➕) - Rust JSON-RPC library on top of async/await. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/vscode-codeql">vscode-codeql</a></b> (🥇25 ·  ⭐ 330 · ➕) - An extension for Visual Studio Code that adds rich language.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/plutus-apps">plutus-apps</a></b> (🥇25 ·  ⭐ 290 · ➕) - The Plutus application platform. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/status-im/status-desktop">status-desktop</a></b> (🥇25 ·  ⭐ 190 · ➕) - Status Desktop client made in Nim & QML. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/ava-labs/avalanche-network-runner">avalanche-network-runner</a></b> (🥇25 ·  ⭐ 63 · ➕) - Tool to run and interact with an Avalanche network.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/github/graphql-client">graphql-client</a></b> (🥇24 ·  ⭐ 1.1K · 💤) - A Ruby library for declaring, composing and executing.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/rest-api-description">rest-api-description</a></b> (🥇24 ·  ⭐ 1.1K · ➕) - An OpenAPI description for GitHubs REST API. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/sourcify">sourcify</a></b> (🥇24 ·  ⭐ 520 · ➕) - Decentralized Solidity contract source code verification service. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/subxt">subxt</a></b> (🥇24 ·  ⭐ 280 · ➕) - Submit extrinsics (transactions) to a substrate node via RPC. <code>Unlicensed</code>
+- <b><a href="https://github.com/celestiaorg/celestia-core">celestia-core</a></b> (🥇24 ·  ⭐ 280 · ➕) - Celestia node software based on Tendermint. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/connext/monorepo">monorepo</a></b> (🥇24 ·  ⭐ 220 · ➕) - Connext is a modular stack for trust-minimized, generalized.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/iotaledger/wallet.rs">wallet.rs</a></b> (🥇24 ·  ⭐ 160 · ➕) - Build wallets and other applications involving IOTA value.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/filecoin-project/bacalhau">bacalhau</a></b> (🥇24 ·  ⭐ 150 · ➕) - Compute over Data framework for public, transparent, and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/near/wallet-selector">wallet-selector</a></b> (🥇24 ·  ⭐ 77 · ➕) - This is a wallet selector modal that allows users to.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/provenance-io/provenance">provenance</a></b> (🥇24 ·  ⭐ 65 · ➕) - A distributed, proof of stake blockchain designed for the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/opensource.guide">opensource.guide</a></b> (🥇23 ·  ⭐ 12K · ➕) - Community guides for open source creators. <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">CC-BY-4.0</a></code>
+- <b><a href="https://github.com/Uniswap/web3-react">web3-react</a></b> (🥇23 ·  ⭐ 4.7K · ➕) - A simple, maximally extensible, dependency minimized.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/github/explore">explore</a></b> (🥇23 ·  ⭐ 3.6K · ➕) - Community-curated topic and collection pages on GitHub. <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">CC-BY-4.0</a></code>
+- <b><a href="https://github.com/github/catalyst">github/catalyst</a></b> (🥇23 ·  ⭐ 1.1K · ➕) - Catalyst is a set of patterns and techniques for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/remix-desktop">remix-desktop</a></b> (🥇23 ·  ⭐ 800 · ➕) - Remix IDE desktop. <code>Unlicensed</code>
+- <b><a href="https://github.com/holochain/holochain">holochain</a></b> (🥇23 ·  ⭐ 750 · ➕) - The current, performant, & industrial strength version of.. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/webauthn-json">webauthn-json</a></b> (🥇23 ·  ⭐ 580 · ➕) - A small WebAuthn API wrapper that translates to/from pure JSON.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/celestiaorg/celestia-node">celestia-node</a></b> (🥇23 ·  ⭐ 430 · ➕) - Celestia Data Availability Nodes. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/status-im/nimbus-eth2">nimbus-eth2</a></b> (🥇23 ·  ⭐ 380 · ➕) - Nim implementation of the Ethereum Beacon Chain. <code>Unlicensed</code>
+- <b><a href="https://github.com/CosmosContracts/juno">CosmosContracts/juno</a></b> (🥇23 ·  ⭐ 260 · ➕) - Open Source Platform for Interoperable Smart Contracts. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/iotaledger/identity.rs">identity.rs</a></b> (🥇23 ·  ⭐ 250 · ➕) - Implementation of the Decentralized Identity standards such.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ConsenSys/gnark-crypto">gnark-crypto</a></b> (🥇23 ·  ⭐ 250 · ➕) - gnark-crypto provides elliptic curve and pairing-based.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/smartcontractkit/external-adapters-js">external-adapters-js</a></b> (🥇23 ·  ⭐ 220 · ➕) - Monorepo containing JavaScript implementation of.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/helium/gateway-rs">gateway-rs</a></b> (🥇23 ·  ⭐ 220 · ➕) - The Helium Light Gateway. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/TP-Lab/tokens">TP-Lab/tokens</a></b> (🥇23 ·  ⭐ 220 · ➕) - Token assets for TokenPocket. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/parity-scale-codec">parity-scale-codec</a></b> (🥇23 ·  ⭐ 190 · ➕) - Lightweight, efficient, binary serialization and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/helium/denylist">denylist</a></b> (🥇23 ·  ⭐ 160 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/near/near-sdk-js">near-sdk-js</a></b> (🥇23 ·  ⭐ 160 · ➕) - Tools for building NEAR smart contracts in JavaScript. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/kaspanet/kaspad">kaspad</a></b> (🥇23 ·  ⭐ 160 · ➕) - Kaspad is the reference full node Kaspa implementation written in Go.. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/Groestlcoin/electrum-grs">electrum-grs</a></b> (🥇23 ·  ⭐ 59 · ➕) - Electrum-GRS Groestlcoin Wallet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/filecoin-project/builtin-actors">builtin-actors</a></b> (🥇23 ·  ⭐ 48 · ➕) - The Filecoin built-in actors. <code>Unlicensed</code>
+- <b><a href="https://github.com/GridPlus/gridplus-sdk">gridplus-sdk</a></b> (🥇23 ·  ⭐ 45 · ➕) - SDK for communicating with the agents remote signing.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/livepeer/studio">studio</a></b> (🥇23 ·  ⭐ 37 · ➕) - Livepeer Studio is your launch pad for building creator-owned, live and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/semantic">semantic</a></b> (🥈22 ·  ⭐ 8.6K · ➕) - Parsing, analyzing, and comparing source code across many languages. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/dmca">dmca</a></b> (🥈22 ·  ⭐ 5K · ➕) - Repository with text of DMCA takedown notices as received. GitHub.. <code>Unlicensed</code>
+- <b><a href="https://github.com/metaplex-foundation/metaplex">metaplex</a></b> (🥈22 ·  ⭐ 3.2K · ➕) - A directory of what the Metaplex Foundation works on!. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/hop-protocol/hop">hop</a></b> (🥈22 ·  ⭐ 2.1K · ➕) - Hop Protocol v1 monorepo. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/sunflower-land/sunflower-land">sunflower-land</a></b> (🥈22 ·  ⭐ 1.4K · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/github/advisory-database">advisory-database</a></b> (🥈22 ·  ⭐ 1.3K · ➕) - Security vulnerability database inclusive of CVEs and.. <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">CC-BY-4.0</a></code>
+- <b><a href="https://github.com/opencog/atomspace">atomspace</a></b> (🥈22 ·  ⭐ 660 · ➕) - The OpenCog (hyper-)graph database and graph rewriting system. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/ethereum/evmone">evmone</a></b> (🥈22 ·  ⭐ 570 · ➕) - Fast Ethereum Virtual Machine implementation. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ethereum/js-ethereum-cryptography">js-ethereum-cryptography</a></b> (🥈22 ·  ⭐ 430 · ➕) - Every cryptographic primitive needed to work on.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/metaplex-foundation/js">js</a></b> (🥈22 ·  ⭐ 270 · ➕) - The new Metaplex JavaScript SDK. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/cardano-ledger">cardano-ledger</a></b> (🥈22 ·  ⭐ 200 · ➕) - The ledger implementation and specifications of the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/decentraland/ui">decentraland/ui</a></b> (🥈22 ·  ⭐ 180 · ➕) - Decentraland UI. <code>Unlicensed</code>
+- <b><a href="https://github.com/urbit/port">port</a></b> (🥈22 ·  ⭐ 180 · ➕) - A ship runner and manager for Urbit OS. <code>Unlicensed</code>
+- <b><a href="https://github.com/metaplex-foundation/sugar">sugar</a></b> (🥈22 ·  ⭐ 160 · ➕) - Candy Machine Rust CLI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-addresses">cardano-addresses</a></b> (🥈22 ·  ⭐ 120 · ➕) - Addresses and mnemonic manipulation & derivations. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Gravity-Bridge/Gravity-Bridge">Gravity-Bridge/Gravity-Bridge</a></b> (🥈22 ·  ⭐ 120 · ➕) - The official repository of the Gravity Bridge.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/polkadot-staking-dashboard">polkadot-staking-dashboard</a></b> (🥈22 ·  ⭐ 95 · ➕) - Polkadot Staking Dashboard. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/urbit/urbit.org">urbit.org</a></b> (🥈22 ·  ⭐ 89 · ➕) - The source for urbit.org. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ComposableFi/composable">composable</a></b> (🥈22 ·  ⭐ 79 · ➕) - Infrastructure for cross-chain applications. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/axelarnetwork/axelar-core">axelar-core</a></b> (🥈22 ·  ⭐ 68 · ➕) - Axelar : A Decentralized Blockchain Interoperability Network. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cheqd/cheqd-node">cheqd-node</a></b> (🥈22 ·  ⭐ 51 · ➕) - Ledger/node software for cheqds decentralised identity.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ava-labs/avalanche-cli">avalanche-cli</a></b> (🥈22 ·  ⭐ 48 · ➕) -  <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/AvianNetwork/Avian">Avian</a></b> (🥈22 ·  ⭐ 47 · ➕) - Avian Network is a proof-of-work secured blockchain designed for efficient.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/golemfactory/yapapi">yapapi</a></b> (🥈22 ·  ⭐ 39 · ➕) - Python high-level API for Golem. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/github/choosealicense.com">choosealicense.com</a></b> (🥈21 ·  ⭐ 3.1K · ➕) - A site to provide non-judgmental guidance on choosing a.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/janky">janky</a></b> (🥈21 ·  ⭐ 2.8K · 💤) - Continuous integration server built on top of Jenkins and Hubot. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/matter-labs/zksync">zksync</a></b> (🥈21 ·  ⭐ 2.3K · ➕) - zkSync: trustless scaling and privacy engine for Ethereum. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/DemocracyEarth/wallet">DemocracyEarth/wallet</a></b> (🥈21 ·  ⭐ 1.5K · 💤) - Censorship resistant democracies. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/terra-money/classic-core">classic-core</a></b> (🥈21 ·  ⭐ 990 · ➕) - GO implementation of the Terra Protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/gnark">gnark</a></b> (🥈21 ·  ⭐ 640 · ➕) - gnark is a fast zk-SNARK library that offers a high-level API to.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/include-fragment-element">include-fragment-element</a></b> (🥈21 ·  ⭐ 500 · ➕) - A client-side includes tag. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/metaplex-foundation/metaplex-program-library">metaplex-program-library</a></b> (🥈21 ·  ⭐ 490 · ➕) - Smart contracts maintained by the Metaplex team. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/jormungandr">jormungandr</a></b> (🥈21 ·  ⭐ 360 · ➕) - privacy voting blockchain node. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/clipboard-copy-element">clipboard-copy-element</a></b> (🥈21 ·  ⭐ 360 · ➕) - Copy element text content or input values to the.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/opencog/link-grammar">link-grammar</a></b> (🥈21 ·  ⭐ 360 · ➕) - The CMU Link Grammar natural language parser. <code><a href="https://tldrlegal.com/search?q=LGPL-2.1">LGPL-2.1</a></code>
+- <b><a href="https://github.com/AleoHQ/aleo">aleo</a></b> (🥈21 ·  ⭐ 280 · ➕) - A Software Development Kit (SDK) for Zero-Knowledge Transactions. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ethereum/eth-tester">eth-tester</a></b> (🥈21 ·  ⭐ 280 · ➕) - Tool suite for testing ethereum applications. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-db-sync">cardano-db-sync</a></b> (🥈21 ·  ⭐ 240 · ➕) - A component that follows the Cardano chain and stores.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/aave/interface">aave/interface</a></b> (🥈21 ·  ⭐ 200 · ➕) - An open source interface for the decentralized.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Fantom-foundation/go-opera">go-opera</a></b> (🥈21 ·  ⭐ 190 · ➕) - Opera blockchain protocol secured by the Lachesis consensus.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/substrate-api-sidecar">substrate-api-sidecar</a></b> (🥈21 ·  ⭐ 190 · ➕) - REST service that makes it easy to interact with.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/bnb-chain/go-sdk">bnb-chain/go-sdk</a></b> (🥈21 ·  ⭐ 180 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/cargo-contract">cargo-contract</a></b> (🥈21 ·  ⭐ 180 · ➕) - Setup and deployment tool for developing Wasm based smart.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/parity-db">parity-db</a></b> (🥈21 ·  ⭐ 170 · ➕) - Experimental blockchain database. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-js-sdk">cardano-js-sdk</a></b> (🥈21 ·  ⭐ 160 · ➕) - Work in progress: JavaScript SDK for interacting with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/rollkit/rollkit">rollmint</a></b> (🥈21 ·  ⭐ 150 · ➕) - ABCI-client implementation for rollups. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/celestiaorg/celestia-app">celestia-app</a></b> (🥈21 ·  ⭐ 140 · ➕) - PoS chain powered by celestia-core (fork of tendermint).. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/bittorrent/go-btfs">go-btfs</a></b> (🥈21 ·  ⭐ 140 · ➕) - BTFS - The First Scalable Decentralized Storage System - A.. <code>Unlicensed</code>
+- <b><a href="https://github.com/iotexproject/iotex-desktop-wallet">iotex-desktop-wallet</a></b> (🥈21 ·  ⭐ 140 · ➕) - IoTeX Desktop Wallet. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Manta-Network/Manta">Manta</a></b> (🥈21 ·  ⭐ 100 · ➕) - The main repo for manta blockchain nodes. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/urbit/bridge">bridge</a></b> (🥈21 ·  ⭐ 92 · ➕) - An application for interacting with Azimuth. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/AntelopeIO/leap">leap</a></b> (🥈21 ·  ⭐ 71 · 🐣) - C++ implementation of the Antelope protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/thematters/matters-web">matters-web</a></b> (🥈21 ·  ⭐ 69 · ➕) - Website of Matters.News, built with Next.js. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/scale-info">scale-info</a></b> (🥈21 ·  ⭐ 66 · ➕) - Info about SCALE encodable Rust types. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Kwenta/kwenta">kwenta</a></b> (🥈21 ·  ⭐ 63 · ➕) - A dApp enabling derivatives trading. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/comdex-official/comdex">comdex</a></b> (🥈21 ·  ⭐ 57 · ➕) - Comdex: A DeFi infrastructure layer for the Cosmos ecosystem. <code>Unlicensed</code>
+- <b><a href="https://github.com/alephium/desktop-wallet">alephium/desktop-wallet</a></b> (🥈21 ·  ⭐ 57 · ➕) - The official Alephium wallet for desktop. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/celo-org/react-celo">react-celo</a></b> (🥈21 ·  ⭐ 49 · ➕) - Connect your react dApp to Celo. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/cowprotocol/cowswap">cowprotocol/cowswap</a></b> (🥈21 ·  ⭐ 48 · ➕) - CowSwap: First CoW Protocol UI. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/cowprotocol/services">services</a></b> (🥈21 ·  ⭐ 44 · ➕) - Off-chain services for Gnosis Protocol v2. <code>Unlicensed</code>
+- <b><a href="https://github.com/cosmos/ibc-rs">ibc-rs</a></b> (🥈21 ·  ⭐ 38 · 🐣) - Rust implementation of the Inter-Blockchain Communication (IBC).. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/aeternity/superhero-wallet">superhero-wallet</a></b> (🥈21 ·  ⭐ 38 · ➕) - Superhero wallet. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/ensdomains/ensjs-v3">ensjs-v3</a></b> (🥈21 ·  ⭐ 37 · ➕) - ENS javascript library for contract interaction. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/scientist">scientist</a></b> (🥈20 ·  ⭐ 6.9K · ➕) - A Ruby library for carefully refactoring critical paths. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/git-sizer">git-sizer</a></b> (🥈20 ·  ⭐ 2.8K · ➕) - Compute various size metrics for a Git repository, flagging those.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/opencog/opencog">opencog</a></b> (🥈20 ·  ⭐ 2.2K · ➕) - A framework for integrated Artificial Intelligence & Artificial.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/ethereum/ethereumj">ethereumj</a></b> (🥈20 ·  ⭐ 2.1K · 💀) - DEPRECATED! Java implementation of the Ethereum yellowpaper... <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/github/covid19-dashboard">covid19-dashboard</a></b> (🥈20 ·  ⭐ 1.6K · ➕) - A site that displays up to date COVID-19 stats,.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/government.github.com">government.github.com</a></b> (🥈20 ·  ⭐ 1.5K · ➕) - Gather, curate, and feature stories of public.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/pm">pm</a></b> (🥈20 ·  ⭐ 1.2K · ➕) - Project Management: Meeting notes and agenda items. <code>Unlicensed</code>
+- <b><a href="https://github.com/solana-labs/solana-pay">solana-pay</a></b> (🥈20 ·  ⭐ 1.1K · ➕) - A new standard for decentralized payments. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/securitylab">securitylab</a></b> (🥈20 ·  ⭐ 1K · ➕) - Resources related to GitHub Security Lab. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/smimesign">smimesign</a></b> (🥈20 ·  ⭐ 500 · 💀) - An S/MIME signing utility for use with Git. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/stack-graphs">stack-graphs</a></b> (🥈20 ·  ⭐ 410 · ➕) - Rust implementation of stack graphs. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/XRPLF/xrpl-dev-portal">xrpl-dev-portal</a></b> (🥈20 ·  ⭐ 400 · ➕) - Source code for xrpl.org including developer.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/staking-deposit-cli">staking-deposit-cli</a></b> (🥈20 ·  ⭐ 380 · ➕) - Secure key generation for deposits. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/cybercongress/go-cyber">go-cyber</a></b> (🥈20 ·  ⭐ 330 · ➕) - Your Superintelligence. <code>Unlicensed</code>
+- <b><a href="https://github.com/cardano-foundation/developer-portal">developer-portal</a></b> (🥈20 ·  ⭐ 290 · ➕) - The Cardano Developer Portal. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/eth-utils">eth-utils</a></b> (🥈20 ·  ⭐ 270 · ➕) - Utility functions for working with ethereum related codebases. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/0xProject/protocol">0xProject/protocol</a></b> (🥈20 ·  ⭐ 260 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/filecoin-project/ref-fvm">ref-fvm</a></b> (🥈20 ·  ⭐ 250 · ➕) - Reference implementation of the Filecoin Virtual Machine. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/beacon-APIs">beacon-APIs</a></b> (🥈20 ·  ⭐ 230 · ➕) - Collection of RESTful APIs provided by Ethereum Beacon nodes. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/helium/helium-wallet-rs">helium-wallet-rs</a></b> (🥈20 ·  ⭐ 220 · ➕) - Rust implementation of a helium wallet CLI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/GemHQ/money-tree">money-tree</a></b> (🥈20 ·  ⭐ 180 · ➕) - A Ruby implementation of Bitcoin HD Wallets (Hierarchical.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/trie">trie</a></b> (🥈20 ·  ⭐ 180 · ➕) - Base-16 Modified Patricia Merkle Tree (aka Trie). <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/substrate-connect">substrate-connect</a></b> (🥈20 ·  ⭐ 170 · ➕) - Run Wasm Light Clients of any Substrate based chain.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/libsecp256k1">libsecp256k1</a></b> (🥈20 ·  ⭐ 140 · ➕) - Pure Rust Implementation of secp256k1. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/XRPLF/xrpl-py">xrpl-py</a></b> (🥈20 ·  ⭐ 110 · ➕) - A Python library to interact with the XRP Ledger (XRPL) blockchain. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/Stride-Labs/stride">stride</a></b> (🥈20 ·  ⭐ 96 · ➕) - Stride: Multichain Liquid Staking. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/desmos-labs/desmos">desmos</a></b> (🥈20 ·  ⭐ 88 · ➕) - Improving the well-being of users on social networks through.. <code>Unlicensed</code>
+- <b><a href="https://github.com/viacoin/viacoin">viacoin</a></b> (🥈20 ·  ⭐ 80 · ➕) - Viacoin Core integration/staging tree. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/mithril">mithril</a></b> (🥈20 ·  ⭐ 72 · ➕) - Stake-based threshold multi-signatures protocol. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Uniswap/widgets">widgets</a></b> (🥈20 ·  ⭐ 64 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/soramitsu/fearless-Android">fearless-Android</a></b> (🥈20 ·  ⭐ 64 · ➕) - Fearless Wallet is a mobile wallet designed for the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/tonlabs/ever-sdk-js">ever-sdk-js</a></b> (🥈20 ·  ⭐ 62 · ➕) - Everscale Javascript SDK. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/traderjoe-xyz/joe-tokenlists">joe-tokenlists</a></b> (🥈20 ·  ⭐ 57 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/txwrapper-core">txwrapper-core</a></b> (🥈20 ·  ⭐ 56 · ➕) - Tools for FRAME chain builders to publish chain specific.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/archethic-foundation/archethic-node">archethic-node</a></b> (🥈20 ·  ⭐ 52 · ➕) - Official Archethic Blockchain node, written in Elixir. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/OpenZeppelin/solidity-ast">solidity-ast</a></b> (🥈20 ·  ⭐ 49 · ➕) - TypeScript types and a JSON Schema for the Solidity AST. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/stellar/rs-soroban-sdk">rs-soroban-sdk</a></b> (🥈20 ·  ⭐ 44 · ➕) - Rust SDK for Soroban Contracts. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/PeggyJV/gravity-bridge">PeggyJV/gravity-bridge</a></b> (🥈20 ·  ⭐ 43 · ➕) - A CosmosSDK application for moving assets on and off.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/ss58-registry">ss58-registry</a></b> (🥈20 ·  ⭐ 41 · ➕) - Registry for SS58 account types. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/github/hotkey">hotkey</a></b> (🥈19 ·  ⭐ 2.8K · ➕) - Trigger an action on an element with a keyboard shortcut. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/pyethereum">pyethereum</a></b> (🥈19 ·  ⭐ 2.7K · 💀) - Next generation cryptocurrency network. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/platform-samples">platform-samples</a></b> (🥈19 ·  ⭐ 1.7K · ➕) - A public place for all platform sample projects. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/github/site-policy">site-policy</a></b> (🥈19 ·  ⭐ 1.5K · ➕) - Collaborative development on GitHubs site policies,.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/ethereum/fe">fe</a></b> (🥈19 ·  ⭐ 1.4K · ➕) - Emerging smart contract language for the Ethereum blockchain. <code>Unlicensed</code>
+- <b><a href="https://github.com/iov-one/weave">weave</a></b> (🥈19 ·  ⭐ 1.1K · 💀) - Easy-to-use SDK to build Tendermint ABCI applications. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Developer-DAO/web3-ui">web3-ui</a></b> (🥈19 ·  ⭐ 750 · ➕) - A React UI library for Web3. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/details-dialog-element">details-dialog-element</a></b> (🥈19 ·  ⭐ 740 · ➕) - A modal dialog thats opened with details. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/vulcanizer">vulcanizer</a></b> (🥈19 ·  ⭐ 650 · ➕) - GitHubs ops focused Elasticsearch library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/email_reply_parser">email_reply_parser</a></b> (🥈19 ·  ⭐ 640 · 💀) - Small library to parse plain text email content. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/maven-plugins">maven-plugins</a></b> (🥈19 ·  ⭐ 570 · 💀) - Official GitHub Maven Plugins. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/details-menu-element">details-menu-element</a></b> (🥈19 ·  ⭐ 550 · ➕) - A menu opened with details. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/gh-valet">gh-valet</a></b> (🥈19 ·  ⭐ 500 · ➕) - Valet helps facilitate the migration of Azure DevOps, CircleCI,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/codeql-go">codeql-go</a></b> (🥈19 ·  ⭐ 460 · ➕) - The CodeQL extractor and libraries for Go. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/dfinity/examples">dfinity/examples</a></b> (🥈19 ·  ⭐ 380 · ➕) - Example applications, microservices, and code samples.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-graphql">cardano-graphql</a></b> (🥈19 ·  ⭐ 240 · ➕) - GraphQL API for Cardano. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/gnosis/ethcontract-rs">ethcontract-rs</a></b> (🥈19 ·  ⭐ 230 · ➕) - Generate type-safe bindings for interacting with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/parity-bridges-common">parity-bridges-common</a></b> (🥈19 ·  ⭐ 220 · ➕) - Collection of Useful Bridge Building Tools. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/parity-common">parity-common</a></b> (🥈19 ·  ⭐ 220 · ➕) - Collection of crates used in Parity projects. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/liquity/dev">liquity/dev</a></b> (🥈19 ·  ⭐ 200 · ➕) - Liquity monorepo containing the contracts, SDK and Dev UI.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/cardano-foundation/cardano-token-registry">cardano-token-registry</a></b> (🥈19 ·  ⭐ 190 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/eth-account">eth-account</a></b> (🥈19 ·  ⭐ 190 · ➕) - Account abstraction library for web3.py. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/notional-labs/dig">dig</a></b> (🥈19 ·  ⭐ 180 · ➕) - Dig: Governance. <code>Unlicensed</code>
+- <b><a href="https://github.com/MixinNetwork/flutter-app">flutter-app</a></b> (🥈19 ·  ⭐ 170 · ➕) - Mixin Messenger desktop app for macOS, iPadOS, Linux, and.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/cachepot">cachepot</a></b> (🥈19 ·  ⭐ 170 · ➕) - cachepot is `sccache` with extra sec, which in turn is `ccache`.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/finality-grandpa">finality-grandpa</a></b> (🥈19 ·  ⭐ 140 · ➕) - finality gadget for blockchains using common prefix.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/metaplex-foundation/js-deprecated">js-deprecated</a></b> (🥈19 ·  ⭐ 130 · 💤) - Deprecated Metaplex JavaScript SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/tonlabs/ever-sdk">ever-sdk</a></b> (🥈19 ·  ⭐ 120 · ➕) - Core Everscale Client library - develop decentralized.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/soramitsu/kagome">kagome</a></b> (🥈19 ·  ⭐ 120 · ➕) - Kagome - C++17 implementation of Polkadot Host. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/shapeshift/web">shapeshift/web</a></b> (🥈19 ·  ⭐ 110 · ➕) - ShapeShift Web. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/decentraland/unity-renderer">unity-renderer</a></b> (🥈19 ·  ⭐ 110 · ➕) - Unity implementation of Decentraland Client. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/zombienet">zombienet</a></b> (🥈19 ·  ⭐ 93 · ➕) - A cli tool to easily spawn ephemeral Polkadot/Substrate.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/web3signer">web3signer</a></b> (🥈19 ·  ⭐ 84 · ➕) - Web3Signer is an open-source signing service capable of.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cosmos/ics23">ics23</a></b> (🥈19 ·  ⭐ 69 · ➕) - Building generic merkle proof format for IBC. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/thematters/matters-server">matters-server</a></b> (🥈19 ·  ⭐ 69 · ➕) - Server code for Matters.News. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/soketto">soketto</a></b> (🥈19 ·  ⭐ 62 · ➕) - A websocket protocol implementation. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/simpleledger/Electron-Cash-SLP">Electron-Cash-SLP</a></b> (🥈19 ·  ⭐ 60 · 💀) - Electron Cash for SLP Tokens. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/crescent-network/crescent">crescent</a></b> (🥈19 ·  ⭐ 57 · ➕) - Crescent Network, Expanding DeFi capabilities through.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/iotaledger/explorer">iotaledger/explorer</a></b> (🥈19 ·  ⭐ 55 · ➕) - Explore the IOTA Tangle. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/galacticcouncil/Basilisk-node">Basilisk-node</a></b> (🥈19 ·  ⭐ 53 · ➕) - Basilisk - cross-chain liquidity protocol on Kusama. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/stellar/freighter">freighter</a></b> (🥈19 ·  ⭐ 50 · ➕) - Stellar chrome extension. <code>Unlicensed</code>
+- <b><a href="https://github.com/iotaledger/hive.go">hive.go</a></b> (🥈19 ·  ⭐ 47 · ➕) - A Go library containing data structures, various utils and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/brave-intl/bat-go">bat-go</a></b> (🥈19 ·  ⭐ 37 · ➕) - Pass go, collect 200 BAT. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/identity-com/sol-did">sol-did</a></b> (🥈19 ·  ⭐ 37 · ➕) - Specification for the did:sol method. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/onflow/atree">atree</a></b> (🥈19 ·  ⭐ 35 · ➕) - Atree provides scalable arrays and scalable ordered maps. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/near/near-jsonrpc-client-rs">near-jsonrpc-client-rs</a></b> (🥈19 ·  ⭐ 34 · ➕) - Lower-level API for interfacing with the NEAR.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/pkt-cash/pktd">pktd</a></b> (🥈19 ·  ⭐ 34 · ➕) - The PKT full node and wallet. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/status-im/keycard-go">keycard-go</a></b> (🥈19 ·  ⭐ 33 · ➕) - Go pkg to interact with the Status Keycard. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/CityOfZion/neo3-boa">neo3-boa</a></b> (🥈19 ·  ⭐ 31 · ➕) - write smart contracts for Neo3 in python. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/smartcontractkit/chainlink-testing-framework">chainlink-testing-framework</a></b> (🥈19 ·  ⭐ 31 · ➕) - A testing framework for smart contracts and Chainlink.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/storj/gateway-mt">gateway-mt</a></b> (🥈19 ·  ⭐ 31 · ➕) - Storj edge services (including multi-tenant, S3 compatible.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/bnb-chain/node">bnb-chain/node</a></b> (🥈19 ·  ⭐ 31 · ➕) -  <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/smartcontractkit/full-blockchain-solidity-course-py">full-blockchain-solidity-course-py</a></b> (🥈18 ·  ⭐ 9.5K · ➕) - Ultimate Solidity, Blockchain, and Smart Contract -.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/functionland/fx-fotos">fx-fotos</a></b> (🥈18 ·  ⭐ 610 · ➕) - Fx Fotos is an opensource gallery app in react native with the same.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/codeql-cli-binaries">codeql-cli-binaries</a></b> (🥈18 ·  ⭐ 480 · ➕) - Binaries for the CodeQL CLI. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/execution-specs">execution-specs</a></b> (🥈18 ·  ⭐ 460 · ➕) - Specification for the Execution Layer. Tracking network.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/paritytech/polkadot-launch">polkadot-launch</a></b> (🥈18 ·  ⭐ 450 · ➕) - Simple CLI tool to launch a local Polkadot test network. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/frontier">frontier</a></b> (🥈18 ·  ⭐ 400 · ➕) - Ethereum compatibility layer for Substrate. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/gnosis/zodiac">zodiac</a></b> (🥈18 ·  ⭐ 360 · ➕) - A library for composable DAO tooling built on top of programmable.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/terra-money/core">terra-money/core</a></b> (🥈18 ·  ⭐ 330 · ➕) - GO implementation of the Terra Protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/smoldot">smoldot</a></b> (🥈18 ·  ⭐ 280 · ➕) - Alternative client for Substrate-based chains. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/protofire/eth-cli">eth-cli</a></b> (🥈18 ·  ⭐ 230 · 💀) - CLI swiss army knife for Ethereum developers. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/bnb-chain/zkbnb">zkbnb</a></b> (🥈18 ·  ⭐ 140 · ➕) - A trustless and scaling solution for BNB Smart Chain. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/celestiaorg/smt">smt</a></b> (🥈18 ·  ⭐ 130 · 💤) - A Go library that implements a Sparse Merkle tree for a key-value map. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Blockstream/gdk">gdk</a></b> (🥈18 ·  ⭐ 120 · ➕) - Blockstream Green Development Kit. <code>Unlicensed</code>
+- <b><a href="https://github.com/Blockstream/green_qt">green_qt</a></b> (🥈18 ·  ⭐ 110 · ➕) - Blockstream Green App. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/graphprotocol/graph-client">graph-client</a></b> (🥈18 ·  ⭐ 110 · ➕) - The Graph library for building GraphQL-based dapps in a.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/osmosis-labs/telescope">telescope</a></b> (🥈18 ·  ⭐ 90 · ➕) - A TypeScript Transpiler for Cosmos Protobufs. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/eosnetworkfoundation/mandel">mandel</a></b> (🥈18 ·  ⭐ 88 · ➕) - Obsolete. Use https://github.com/AntelopeIO/leap instead. <code>Unlicensed</code>
+- <b><a href="https://github.com/confio/ts-relayer">ts-relayer</a></b> (🥈18 ·  ⭐ 88 · ➕) - IBC Relayer in TypeScript. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/celestiaorg/rsmt2d">rsmt2d</a></b> (🥈18 ·  ⭐ 83 · ➕) - Go implementation of two dimensional Reed-Solomon merkle tree data.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/0xProject/tools">0xProject/tools</a></b> (🥈18 ·  ⭐ 78 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/KILTprotocol/kilt-node">kilt-node</a></b> (🥈18 ·  ⭐ 73 · ➕) - KILT blockchain node. <code>Unlicensed</code>
+- <b><a href="https://github.com/terra-money/station">station</a></b> (🥈18 ·  ⭐ 69 · ➕) - Station wallet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/solc-typed-ast">solc-typed-ast</a></b> (🥈18 ·  ⭐ 65 · ➕) - A TypeScript package providing a normalized typed.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/hashgraph/guardian">guardian</a></b> (🥈18 ·  ⭐ 59 · ➕) - The Guardian is an open-source tool that leverages the Hedera.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/velas/velas-chain">velas-chain</a></b> (🥈18 ·  ⭐ 59 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/forta-network/forta-bot-sdk">forta-bot-sdk</a></b> (🥈18 ·  ⭐ 59 · ➕) - Forta Detection Bot SDK and CLI tool. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/XRPLF/xrpl4j">xrpl4j</a></b> (🥈18 ·  ⭐ 58 · ➕) - A 100% Java implementation to interact with the XRP Ledger. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/helium/blockchain-node">blockchain-node</a></b> (🥈18 ·  ⭐ 57 · ➕) - A Heilum Blockchain Node. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/fetchai/cosmpy">cosmpy</a></b> (🥈18 ·  ⭐ 57 · ➕) - A Python client library for interacting with blockchains based on.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/lukso-network/lsp-smart-contracts">lsp-smart-contracts</a></b> (🥈18 ·  ⭐ 52 · ➕) - The reference implementation for universal profiles.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/mangata-finance/mangata-node">mangata-node</a></b> (🥈18 ·  ⭐ 48 · ➕) - Mangata Substrate & Polkadot. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/nervosnetwork/capsule">capsule</a></b> (🥈18 ·  ⭐ 46 · ➕) - Capsule is a development framework for creating smart contract scripts.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/onflow/fcl-dev-wallet">fcl-dev-wallet</a></b> (🥈18 ·  ⭐ 43 · ➕) - A Flow wallet for development purposes. To be used with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ingenuity-build/quicksilver">quicksilver</a></b> (🥈18 ·  ⭐ 41 · ➕) - Quicksilver. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/archethic-foundation/archethic-wallet">archethic-wallet</a></b> (🥈18 ·  ⭐ 39 · ➕) - Archethic Wallet. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/blckchnd/rudex-ui">rudex-ui</a></b> (🥈18 ·  ⭐ 39 · ➕) - Graphical User Interface for Graphene RuDEX. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/nervosnetwork/tentacle">tentacle</a></b> (🥈18 ·  ⭐ 38 · ➕) - A multiplexed p2p network framework that supports custom protocols. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/HOdlcoin/HOdlcoin">HOdlcoin</a></b> (🥈18 ·  ⭐ 38 · 💀) - HODL!. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/TokelPlatform/tokel_dapp">tokel_dapp</a></b> (🥈18 ·  ⭐ 38 · ➕) - Tokels All-In-One application. Featuring a coin wallet, token.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/simpleledger/slpjs">slpjs</a></b> (🥈18 ·  ⭐ 38 · 💀) - JavaScript library for Simple Ledger Protocol. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/interlay/interbtc-clients">interbtc-clients</a></b> (🥈18 ·  ⭐ 37 · ➕) - interBTC Clients | Vault, Oracle, Faucet. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Concordium/concordium-rust-smart-contracts">concordium-rust-smart-contracts</a></b> (🥈18 ·  ⭐ 36 · ➕) - Standard library for writing smart contracts for the.. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/balancer-labs/balancer-sdk">balancer-sdk</a></b> (🥈18 ·  ⭐ 35 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/irisnet/irismod">irismod</a></b> (🥈18 ·  ⭐ 32 · ➕) - Reusable modules contributed or optimized by the IRISnet project. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/raiden-network/light-client">light-client</a></b> (🥈18 ·  ⭐ 31 · ➕) - The Raiden Light Client. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/persistenceOne/persistenceCore">persistenceCore</a></b> (🥈18 ·  ⭐ 31 · ➕) - Project implementing an application for the Persistence.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/haven-protocol-org/haven-main">haven-main</a></b> (🥈18 ·  ⭐ 31 · ➕) - Haven is an untraceable cryptocurrency with a mix of.. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/personal-website">personal-website</a></b> (🥈17 ·  ⭐ 7.2K · 💀) - Code thatll help you kickstart a personal website that.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/Tokens">Tokens</a></b> (🥈17 ·  ⭐ 1.8K · 💀) - Ethereum Token Contracts. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/smartcontractkit/hardhat-starter-kit">hardhat-starter-kit</a></b> (🥈17 ·  ⭐ 890 · ➕) - A repo for boilerplate code for testing, deploying,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/cmark-gfm">cmark-gfm</a></b> (🥈17 ·  ⭐ 740 · ➕) - GitHubs fork of cmark, a CommonMark parsing and rendering.. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/essential-cardano">essential-cardano</a></b> (🥈17 ·  ⭐ 740 · ➕) - Repository for the Essential Cardano list. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Blockstream/esplora">esplora</a></b> (🥈17 ·  ⭐ 720 · ➕) - Explorer for Bitcoin and Liquid. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/github-ds">github-ds</a></b> (🥈17 ·  ⭐ 660 · 💀) - A collection of Ruby libraries for working with SQL on top of.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/execution-apis">execution-apis</a></b> (🥈17 ·  ⭐ 570 · ➕) - Collection of APIs provided by Ethereum execution layer.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/github/freno">freno</a></b> (🥈17 ·  ⭐ 510 · ➕) - freno: cooperative, highly available throttler service. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/UniversalToken">UniversalToken</a></b> (🥈17 ·  ⭐ 300 · ➕) - Implementation of Universal Token for Assets and Payments. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/perlin-network/wavelet">wavelet</a></b> (🥈17 ·  ⭐ 250 · 💀) - Write once, run forever. Deploy robust, scalable, decentralized.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/scribble">scribble</a></b> (🥈17 ·  ⭐ 240 · ➕) - Scribble instrumentation tool. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/gitcoinco/passport">passport</a></b> (🥈17 ·  ⭐ 210 · ➕) - Passport allows users to prove their identity through a.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Uniswap/universal-router">universal-router</a></b> (🥈17 ·  ⭐ 200 · 🐣) - Uniswaps Universal Router for NFT and ERC20 swapping. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/status-im/nim-libp2p">nim-libp2p</a></b> (🥈17 ·  ⭐ 200 · ➕) - libp2p implementation in Nim. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/pooltogether/v4-core">v4-core</a></b> (🥈17 ·  ⭐ 170 · ➕) - Core contracts for PoolTogether v4. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/helium/hotspot-app">hotspot-app</a></b> (🥈17 ·  ⭐ 160 · ➕) - Helium hotspot app for iOS and Android. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/thesandboxgame/sandbox-smart-contracts">sandbox-smart-contracts</a></b> (🥈17 ·  ⭐ 160 · ➕) - The Sandbox is a user-generated content (UGC) gaming.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Shard-Labs/starknet-devnet">starknet-devnet</a></b> (🥈17 ·  ⭐ 160 · ➕) - A local testnet for StarkNet. <code>Unlicensed</code>
+- <b><a href="https://github.com/Shard-Labs/starknet-hardhat-plugin">starknet-hardhat-plugin</a></b> (🥈17 ·  ⭐ 160 · ➕) - A plugin for integrating StarkNet tools into Hardhat.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/eth-keys">eth-keys</a></b> (🥈17 ·  ⭐ 140 · ➕) - A common API for Ethereum key operations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/openethereum/fether">fether</a></b> (🥈17 ·  ⭐ 120 · 💀) - Decentralized and light Ethereum Wallet. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/matter-labs/zksync-wallet-vue">zksync-wallet-vue</a></b> (🥈17 ·  ⭐ 120 · ➕) - zkSync web wallet. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/helium/helium-js">helium-js</a></b> (🥈17 ·  ⭐ 110 · ➕) - Official TypeScript packages for interacting with the Helium.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/LooksRare/looksrare-sdk">looksrare-sdk</a></b> (🥈17 ·  ⭐ 95 · ➕) - LooksRare TypeScript SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/minima-global/Minima">Minima</a></b> (🥈17 ·  ⭐ 92 · ➕) - The Minima protocol Java libraries and application. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ethereum/py-trie">py-trie</a></b> (🥈17 ·  ⭐ 90 · ➕) - Python library which implements the Ethereum Trie structure. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/eth-hash">eth-hash</a></b> (🥈17 ·  ⭐ 86 · ➕) - The Ethereum hashing function, keccak256, sometimes (erroneously).. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-rosetta">cardano-rosetta</a></b> (🥈17 ·  ⭐ 84 · ➕) - An implementation of Rosetta for Cardano. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/helium/docs">helium/docs</a></b> (🥈17 ·  ⭐ 84 · ➕) - Helium Documentation. <code>Unlicensed</code>
+- <b><a href="https://github.com/ava-labs/spacesvm">spacesvm</a></b> (🥈17 ·  ⭐ 83 · ➕) -  <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/jito-foundation/jito-solana">jito-solana</a></b> (🥈17 ·  ⭐ 78 · ➕) - Jito Foundation MEV Solana Client. <code>Unlicensed</code>
+- <b><a href="https://github.com/RiseVision/rise-node">rise-node</a></b> (🥈17 ·  ⭐ 75 · 💀) - RISE blockchain node. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ethereum-optimism/community-hub">community-hub</a></b> (🥈17 ·  ⭐ 74 · ➕) - Optimism Community Hub and documentation. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/PeggyJV/sommelier">sommelier</a></b> (🥈17 ·  ⭐ 73 · ➕) - Sommelier Chain. <code>Unlicensed</code>
+- <b><a href="https://github.com/soramitsu/fearless-iOS">fearless-iOS</a></b> (🥈17 ·  ⭐ 68 · ➕) - Fearless Wallet is a mobile wallet designed for the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/marlowe-cardano">marlowe-cardano</a></b> (🥈17 ·  ⭐ 67 · ➕) - Marlowe smart contract language Cardano implementation. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/JoinColony/colonySDK">colonySDK</a></b> (🥈17 ·  ⭐ 62 · ➕) - Get started with Colony quickly. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/makerdao/mips">mips</a></b> (🥈17 ·  ⭐ 61 · ➕) - Maker Improvement Proposals (MIPs). <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Manta-Network/manta-signer">manta-signer</a></b> (🥈17 ·  ⭐ 61 · ➕) - Manta Client to turbo-charge ZKP Generation. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/aave/aave-v3-periphery">aave-v3-periphery</a></b> (🥈17 ·  ⭐ 60 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/scrtlabs/secret-toolkit">secret-toolkit</a></b> (🥈17 ·  ⭐ 58 · ➕) - A collection of Rust packages that contain common tools.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/trustwallet/go-libs">go-libs</a></b> (🥈17 ·  ⭐ 58 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/celestiaorg/docs">celestiaorg/docs</a></b> (🥈17 ·  ⭐ 58 · ➕) - Celestia Documentation Page. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/aave/aave-utilities">aave-utilities</a></b> (🥈17 ·  ⭐ 57 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/graphprotocol/docs">graphprotocol/docs</a></b> (🥈17 ·  ⭐ 57 · ➕) - Documentation for The Graph. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/holochain/holochain-client-js">holochain-client-js</a></b> (🥈17 ·  ⭐ 57 · ➕) - A JavaScript client for the Holochain Conductor API. <code>Unlicensed</code>
+- <b><a href="https://github.com/forta-network/forta-node">forta-node</a></b> (🥈17 ·  ⭐ 57 · ➕) - Scan Node software for the Forta Network. <code>Unlicensed</code>
+- <b><a href="https://github.com/DePayFi/widgets">DePayFi/widgets</a></b> (🥈17 ·  ⭐ 53 · ➕) - Payments directly into your wallet. DePay simplifies and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/matter-labs/zksync-web-v2-docs">zksync-web-v2-docs</a></b> (🥈17 ·  ⭐ 53 · ➕) - zkSync v2.0 Documentation. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/smartcontractkit/chainlink-solana">chainlink-solana</a></b> (🥈17 ·  ⭐ 51 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/celestiaorg/nmt">nmt</a></b> (🥈17 ·  ⭐ 48 · ➕) - Namespaced Merkle Tree. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/witnet/witnet-solidity-bridge">witnet-solidity-bridge</a></b> (🥈17 ·  ⭐ 46 · ➕) - Witnet Bridge for EVM-compatible blockchains. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/near/near-cli-rs">near-cli-rs</a></b> (🥈17 ·  ⭐ 43 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/onflow/vscode-cadence">vscode-cadence</a></b> (🥈17 ·  ⭐ 43 · ➕) - The Visual Studio Code extension for Cadence. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/litentry/litentry-parachain">litentry-parachain</a></b> (🥈17 ·  ⭐ 43 · ➕) - The Litentry parachain. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/InjectiveLabs/sdk-go">sdk-go</a></b> (🥈17 ·  ⭐ 42 · ➕) - Tools to work with the Injective Chain, Injective EVM and EIP712. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Manta-Network/manta-rs">manta-rs</a></b> (🥈17 ·  ⭐ 42 · ➕) - Rust Crates for the Manta Network Ecosystem. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/XinFinOrg/XDPoSChain">XDPoSChain</a></b> (🥈17 ·  ⭐ 40 · ➕) - Customer centric, Hybrid & Interoperable XinFin Network. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/planetarium/9c-launcher">9c-launcher</a></b> (🥈17 ·  ⭐ 40 · ➕) - Nine Chronicles Launcher. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/terra-money/terrain">terrain</a></b> (🥈17 ·  ⭐ 37 · ➕) - A Terra development environment for seamless smart contract.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/vechain/sync2">sync2</a></b> (🥈17 ·  ⭐ 36 · ➕) - The next-generation VeChain wallet for all platforms. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/XRPLF/clio">clio</a></b> (🥈17 ·  ⭐ 35 · ➕) - An XRP Ledger API Server. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/Zilliqa/gozilliqa-sdk">gozilliqa-sdk</a></b> (🥈17 ·  ⭐ 33 · ➕) - Zilliqa golang sdk. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/wasm-instrument">wasm-instrument</a></b> (🥈17 ·  ⭐ 32 · ➕) - Instrument and transform wasm modules. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/filecoin-project/go-data-transfer">go-data-transfer</a></b> (🥈17 ·  ⭐ 31 · ➕) - Data Transfer Shared Component for go-filecoin & go-.. <code>Unlicensed</code>
+- <b><a href="https://github.com/syscoin/pali-wallet">pali-wallet</a></b> (🥈17 ·  ⭐ 31 · ➕) - The Official Syscoin browser wallet. Open source, easy to use &.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/glb-director">glb-director</a></b> (🥈16 ·  ⭐ 2.2K · ➕) - GitHub Load Balancer Director and supporting tooling. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/CodeSearchNet">CodeSearchNet</a></b> (🥈16 ·  ⭐ 1.8K · 💤) - Datasets, tools, and benchmarks for representation learning.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/opensourcefriday">opensourcefriday</a></b> (🥈16 ·  ⭐ 1.1K · ➕) - Contribute to the open source community every Friday. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/neptune-mutual-blue/app.neptunemutual.com">app.neptunemutual.com</a></b> (🥈16 ·  ⭐ 630 · ➕) - An open source interface for the Neptune Mutual App. <code>Unlicensed</code>
+- <b><a href="https://github.com/tronprotocol/documentation">tronprotocol/documentation</a></b> (🥈16 ·  ⭐ 430 · 💤) - Documentations of project TRON. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/github/vscode-codeql-starter">vscode-codeql-starter</a></b> (🥈16 ·  ⭐ 330 · ➕) - Starter workspace to use with the CodeQL extension.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/trusttoken/contracts-pre22">contracts-pre22</a></b> (🥈16 ·  ⭐ 300 · ➕) - TrustToken smart contracts written pre 2022. Includes.. <code>Unlicensed</code>
+- <b><a href="https://github.com/overview/overview-server">overview-server</a></b> (🥈16 ·  ⭐ 270 · 💀) - Open source large document set visualization platform. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/status-im/nim-chronos">nim-chronos</a></b> (🥈16 ·  ⭐ 260 · ➕) - Chronos - An efficient library for asynchronous programming. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-documentation">cardano-documentation</a></b> (🥈16 ·  ⭐ 230 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/hypersign-protocol/hid-node">hid-node</a></b> (🥈16 ·  ⭐ 200 · ➕) - A permissionless blockchain network to manage digital identity.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/shapeshift/hdwallet">hdwallet</a></b> (🥈16 ·  ⭐ 190 · ➕) - A library for interacting with hardware wallets from JS/TS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/cybercongress/cyb">cyb</a></b> (🥈16 ·  ⭐ 160 · ➕) - Immortal robot for the Great Web. <code>Unlicensed</code>
+- <b><a href="https://github.com/metaplex-foundation/Solana.Swift">Solana.Swift</a></b> (🥈16 ·  ⭐ 140 · ➕) - This is a open source library on pure swift for Solana protocol. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/mailchain/mailchain-legacy">mailchain-legacy</a></b> (🥈16 ·  ⭐ 140 · 💤) - Using Mailchain, blockchain users can now send and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Zilliqa/zilliqa-js">zilliqa-js</a></b> (🥈16 ·  ⭐ 130 · ➕) - JavaScript SDK for Zilliqa blockchain. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/worldwide-asset-exchange/wax-blockchain-legacy">wax-blockchain-legacy</a></b> (🥈16 ·  ⭐ 120 · 💤) - Worldwide Asset eXchange (WAX/wax.io) is an eos.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/UniqueNetwork/unique-chain">unique-chain</a></b> (🥈16 ·  ⭐ 120 · ➕) - Substrate node of Unique Network. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/MetaFam/TheGame">TheGame</a></b> (🥈16 ·  ⭐ 110 · ➕) - The platform that MetaGame will be played on aka MetaOS - an.. <code>Unlicensed</code>
+- <b><a href="https://github.com/connext/vector">vector</a></b> (🥈16 ·  ⭐ 110 · 💀) - Vector is an ultra-minimal state channel network implementation. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/BoggedFinance/Bogged-Token-List">Bogged-Token-List</a></b> (🥈16 ·  ⭐ 110 · ➕) - Multichain token lists by Bogged Finance. <code>Unlicensed</code>
+- <b><a href="https://github.com/everFinance/goar">goar</a></b> (🥈16 ·  ⭐ 110 · ➕) - Arweave http client and wallet implemented in go, Arweave SDK. <code>Unlicensed</code>
+- <b><a href="https://github.com/terra-money/docs">terra-money/docs</a></b> (🥈16 ·  ⭐ 100 · ➕) - The official documentation for the Terra blockchain. <code>Unlicensed</code>
+- <b><a href="https://github.com/matter-labs/zksync-docs">zksync-docs</a></b> (🥈16 ·  ⭐ 100 · ➕) - zkSync documentation. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/cosmos/interchain-security">interchain-security</a></b> (🥈16 ·  ⭐ 96 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/ethsigner">ethsigner</a></b> (🥈16 ·  ⭐ 91 · ➕) - A transaction signing application to be used with a web3.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/BeanstalkFarms/Beanstalk">Beanstalk</a></b> (🥈16 ·  ⭐ 86 · ➕) - A monorepo for the Beanstalk protocol, SDK, subgraphs and UI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Kucoin/kucoin-go-sdk">kucoin-go-sdk</a></b> (🥈16 ·  ⭐ 85 · 💤) - Go SDK for KuCoin API. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ripple/ripple-rest">ripple-rest</a></b> (🥈16 ·  ⭐ 84 · 💀) - A RESTful API for submitting payments and monitoring accounts on.. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/ethereum/hevm">hevm</a></b> (🥈16 ·  ⭐ 78 · 🐣) - symbolic EVM evaluator. https://hevm.dev. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/substrate-contracts-node">substrate-contracts-node</a></b> (🥈16 ·  ⭐ 75 · ➕) - Minimal Substrate node configured for smart contracts.. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/shapeshift/unchained">unchained</a></b> (🥈16 ·  ⭐ 69 · ➕) - Unchained is a multi-blockchain backend interface. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/filecoin-project/boost">boost</a></b> (🥈16 ·  ⭐ 68 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/celestiaorg/quantum-gravity-bridge">quantum-gravity-bridge</a></b> (🥈16 ·  ⭐ 66 · ➕) - Celestia - EVM bridge. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/helium/blockchain-etl">blockchain-etl</a></b> (🥈16 ·  ⭐ 64 · ➕) - Blockchain follower that follows and stores the Helium.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/txwrapper">txwrapper</a></b> (🥈16 ·  ⭐ 59 · 💀) - Helper funtions for offline transaction generation. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/scrtlabs/secret.js">secret.js</a></b> (🥈16 ·  ⭐ 56 · ➕) - The JavaScript SDK for Secret Network. <code>Unlicensed</code>
+- <b><a href="https://github.com/DePayFi/web3-mock">web3-mock</a></b> (🥈16 ·  ⭐ 54 · ➕) - JavaScript library to mock web3 responses either by emulating web3.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/celo-org/celo-composer">celo-composer</a></b> (🥈16 ·  ⭐ 53 · ➕) - celo-composer is a starter project with all code needed to.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Synthetixio/synthetix-v3">synthetix-v3</a></b> (🥈16 ·  ⭐ 53 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/nknorg/nkn-sdk-go">nkn-sdk-go</a></b> (🥈16 ·  ⭐ 50 · ➕) - Go implementation of NKN client and wallet. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-node-tests">cardano-node-tests</a></b> (🥈16 ·  ⭐ 47 · ➕) - Functional tests for cardano-node. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/terra-money/oracle-feeder">oracle-feeder</a></b> (🥈16 ·  ⭐ 46 · ➕) - Oracle Feeder Daemon. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/onflow/flow-js-testing">flow-js-testing</a></b> (🥈16 ·  ⭐ 46 · ➕) - Testing framework to enable Cadence testing via a set of.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/aeternity/aesophia">aesophia</a></b> (🥈16 ·  ⭐ 45 · ➕) - Stand alone compiler for the Sophia smart contract language. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/filecoin-project/lily">lily</a></b> (🥈16 ·  ⭐ 44 · ➕) - capturing on-chain state for the filecoin network. <code>Unlicensed</code>
+- <b><a href="https://github.com/integritee-network/integritee-node">integritee-node</a></b> (🥈16 ·  ⭐ 44 · ➕) - substraTEE node with TEE registry validating remote.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/decentraland/governance">decentraland/governance</a></b> (🥈16 ·  ⭐ 43 · ➕) - Frontend for governance of the Decentraland DAO. <code>Unlicensed</code>
+- <b><a href="https://github.com/gitcoinco/grants-round">grants-round</a></b> (🥈16 ·  ⭐ 43 · ➕) - Round Manager & Grant Explorer of the Grants Protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/EveripediaNetwork/wagmi-magic-connector">wagmi-magic-connector</a></b> (🥈16 ·  ⭐ 43 · ➕) - wagmi connector to connect with Magic SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/bloxapp/blox-live">blox-live</a></b> (🥈16 ·  ⭐ 43 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/starcoinorg/starcoin-framework">starcoin-framework</a></b> (🥈16 ·  ⭐ 43 · ➕) - The Starcoin Move framework. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/sushiswap/assets">sushiswap/assets</a></b> (🥈16 ·  ⭐ 42 · ➕) - A comprehensive, up-to-date collection of information about.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/kcc-community/kcc">kcc</a></b> (🥈16 ·  ⭐ 42 · ➕) - Official KCC Golang Client based on the go-ethereum. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/curvefi/curve-js">curve-js</a></b> (🥈16 ·  ⭐ 40 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/notional-labs/cosmosia">cosmosia</a></b> (🥈16 ·  ⭐ 40 · ➕) - Cosmos Infrastructure Automation. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/HDDcoin-Network/hddcoin-blockchain">hddcoin-blockchain</a></b> (🥈16 ·  ⭐ 40 · 💤) - Blockchain implementation in python based on Chia.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/zcash/orchard">orchard</a></b> (🥈16 ·  ⭐ 39 · ➕) - TBD. <code>Unlicensed</code>
+- <b><a href="https://github.com/Chia-Network/chia-dev-tools">chia-dev-tools</a></b> (🥈16 ·  ⭐ 39 · ➕) - A utility for developing in the Chia ecosystem: Chialisp.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ava-labs/avalanche-wallet-sdk">avalanche-wallet-sdk</a></b> (🥈16 ·  ⭐ 37 · ➕) - A Typescript library to create and manage wallets on.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/ergoplatform/ergo-appkit">ergo-appkit</a></b> (🥈16 ·  ⭐ 37 · ➕) - Appkit: A Library for Java/Scala/Kotlin Development of Ergo.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Constellation-Labs/tessellation">tessellation</a></b> (🥈16 ·  ⭐ 36 · ➕) - Monadic execution contexts for topology organization. <code>Unlicensed</code>
+- <b><a href="https://github.com/tonlabs/evernode-se">evernode-se</a></b> (🥈16 ·  ⭐ 35 · ➕) - Local Node for TVM DApp development and testing. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/adshares/adserver">adserver</a></b> (🥈16 ·  ⭐ 35 · ➕) - Adshares. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ConsenSys/web3js-eea">web3js-eea</a></b> (🥈16 ·  ⭐ 34 · 💀) - EEA JavaScript libraries. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/decentraland/explorer-desktop">explorer-desktop</a></b> (🥈16 ·  ⭐ 34 · ➕) - Desktop client for Decentraland, coming soon. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/skalenetwork/IMA">IMA</a></b> (🥈16 ·  ⭐ 34 · ➕) - SKALE Interchain Messaging Agent. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/axieinfinity/ronin">ronin</a></b> (🥈16 ·  ⭐ 34 · ➕) - A DPoS blockchain with checkpoints committed to Ethereum. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/input-output-hk/iohk-monitoring-framework">iohk-monitoring-framework</a></b> (🥈16 ·  ⭐ 33 · ➕) - This framework provides logging, benchmarking and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cosmos/ledger-cosmos">ledger-cosmos</a></b> (🥈16 ·  ⭐ 33 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/filecoin-project/dagstore">dagstore</a></b> (🥈16 ·  ⭐ 33 · ➕) - a sharded store to hold large IPLD graphs efficiently,.. <code>Unlicensed</code>
+- <b><a href="https://github.com/near/workspaces-js">workspaces-js</a></b> (🥈16 ·  ⭐ 32 · ➕) - Write tests once, run them both on NEAR TestNet and a.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/makerdao/governance-portal-v2">governance-portal-v2</a></b> (🥈16 ·  ⭐ 32 · ➕) - Governance Portal V2. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/streamr-dev/core-frontend">core-frontend</a></b> (🥈16 ·  ⭐ 32 · ➕) - Streamr Core frontend. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-launcher">cardano-launcher</a></b> (🥈16 ·  ⭐ 31 · 💤) - Shelley cardano-node and cardano-wallet launcher for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/zcash/ZcashLightClientKit">ZcashLightClientKit</a></b> (🥈16 ·  ⭐ 31 · ➕) - iOS light client Framework proof-of-concept. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/vechain/thor-devkit.js">thor-devkit.js</a></b> (🥈16 ·  ⭐ 31 · ➕) - Typescript library to aid DApp development on VeChain Thor. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/github/copilot-docs">copilot-docs</a></b> (🥈15 ·  ⭐ 21K · ➕) - Documentation for GitHub Copilot. <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">CC-BY-4.0</a></code>
+- <b><a href="https://github.com/smartcontractkit/full-blockchain-solidity-course-js">full-blockchain-solidity-course-js</a></b> (🥈15 ·  ⭐ 7.3K · ➕) - Learn Blockchain, Solidity, and Full Stack Web3.. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/roadmap">roadmap</a></b> (🥈15 ·  ⭐ 7.1K · ➕) - GitHub public roadmap. <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">CC-BY-4.0</a></code>
+- <b><a href="https://github.com/github/archive-program">archive-program</a></b> (🥈15 ·  ⭐ 2.9K · ➕) - The GitHub Archive Program & Arctic Code Vault. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/mona-sans">mona-sans</a></b> (🥈15 ·  ⭐ 2.7K · 🐣) - Mona Sans, a variable font from GitHub. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/balanced-employee-ip-agreement">balanced-employee-ip-agreement</a></b> (🥈15 ·  ⭐ 1.9K · 💀) - GitHubs employee intellectual property agreement,.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/github/india">india</a></b> (🥈15 ·  ⭐ 1.7K · ➕) - GitHub resources and information for the developer community in India. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/monero-project/kovri">kovri</a></b> (🥈15 ·  ⭐ 560 · 💀) - The Kovri I2P Router Project. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/trilogy">trilogy</a></b> (🥈15 ·  ⭐ 480 · ➕) - Trilogy is a client library for MySQL-compatible database servers,.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/smartcontractkit/chainlink-mix">chainlink-mix</a></b> (🥈15 ·  ⭐ 440 · ➕) - Working with smart contracts with eth-brownie, python, and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/cardano-foundation/CIPs">CIPs</a></b> (🥈15 ·  ⭐ 380 · ➕) -  <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">CC-BY-4.0</a></code>
+- <b><a href="https://github.com/pooltogether/pooltogether-pool-contracts">pooltogether-pool-contracts</a></b> (🥈15 ·  ⭐ 360 · ➕) - PoolTogether prize-linked savings game Solidity smart.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/matter-labs/zinc">zinc</a></b> (🥈15 ·  ⭐ 310 · 💀) - The Zinc language public repository. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/rust-byron-cardano">rust-byron-cardano</a></b> (🥈15 ·  ⭐ 280 · 💤) - rust client libraries to deal with the current cardano.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/opynfinance/GammaProtocol">GammaProtocol</a></b> (🥈15 ·  ⭐ 210 · ➕) - The most powerful, capital efficient DeFi options.. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/ethereum/staking-launchpad">staking-launchpad</a></b> (🥈15 ·  ⭐ 210 · ➕) - The deposit launchpad for staking on Ethereum. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/paritytech/substrate-archive">substrate-archive</a></b> (🥈15 ·  ⭐ 190 · ➕) - Blockchain Indexing Engine. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/livepeer/livepeer-monorepo">livepeer-monorepo</a></b> (🥈15 ·  ⭐ 170 · 💤) - JavaScript tools and applications that interact with.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/opynfinance/squeeth-monorepo">squeeth-monorepo</a></b> (🥈15 ·  ⭐ 160 · ➕) - Squeeth is a new financial primitive in DeFi that.. <code>Unlicensed</code>
+- <b><a href="https://github.com/aragon/govern">govern</a></b> (🥈15 ·  ⭐ 150 · ➕) - Optimistic DAOs. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/subsquid/squid-sdk">squid-sdk</a></b> (🥈15 ·  ⭐ 140 · ➕) - The main repo of the squid SDK. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Blockstream/green_android">green_android</a></b> (🥈15 ·  ⭐ 120 · ➕) - Blockstream Green Wallet for Android. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/helium/explorer">helium/explorer</a></b> (🥈15 ·  ⭐ 120 · ➕) - A Helium Blockchain Explorer. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ARBProtocol/solana-jupiter-bot">solana-jupiter-bot</a></b> (🥈15 ·  ⭐ 120 · ➕) - ARB Protocol | Automated arbitrage bot using Jupiter. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/gnosis/cowswap">cowswap</a></b> (🥈15 ·  ⭐ 110 · 💤) - CowSwap: First Gnosis Protocol v2 UI. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/letheanVPN/blockchain-iz">blockchain-iz</a></b> (🥈15 ·  ⭐ 110 · ➕) - Lethean/IntenseCoin(ITNS) fork of the original.. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/cardano-explorer-app">cardano-explorer-app</a></b> (🥈15 ·  ⭐ 96 · ➕) - Cardano Explorer App. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ava-labs/avalanche-faucet">avalanche-faucet</a></b> (🥈15 ·  ⭐ 95 · ➕) - Avalanche Faucet for Fuji Network and Subnets. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/metaplex-foundation/solita">solita</a></b> (🥈15 ·  ⭐ 86 · ➕) - Genrates an SDK API from solana contract IDL. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Kucoin/kucoin-node-sdk">kucoin-node-sdk</a></b> (🥈15 ·  ⭐ 85 · 💤) - KuCoin API SDK for Node.js language. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ConsenSys/quorum-dev-quickstart">quorum-dev-quickstart</a></b> (🥈15 ·  ⭐ 84 · ➕) - The Quorum Developer Quickstart utility can be used.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-base">cardano-base</a></b> (🥈15 ·  ⭐ 78 · ➕) - Code used throughout the Cardano eco-system. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/turtlecoin/violetminer">violetminer</a></b> (🥈15 ·  ⭐ 77 · 💀) - An argon2id miner. Supports TurtleCoin and WrkzCoin, among.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/substrate-playground">substrate-playground</a></b> (🥈15 ·  ⭐ 74 · ➕) - Start hacking your substrate runtime in a web based.. <code>Unlicensed</code>
+- <b><a href="https://github.com/opencog/docker">docker</a></b> (🥈15 ·  ⭐ 74 · ➕) - Docker containers for OpenCog - Robot Operating System (ROS). <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/pontem-network/pontem">pontem</a></b> (🥈15 ·  ⭐ 72 · ➕) - Pontem Parachain node with Move VM onboard. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/rmrk-team/rmrk-substrate">rmrk-substrate</a></b> (🥈15 ·  ⭐ 67 · ➕) - [WIP] RMRK Substrate pallets. <code>Unlicensed</code>
+- <b><a href="https://github.com/iotaledger/crypto.rs">crypto.rs</a></b> (🥈15 ·  ⭐ 66 · ➕) - The canonical source of cryptographic ground-truth for IOTA.. <code>Unlicensed</code>
+- <b><a href="https://github.com/osmosis-labs/beaker">beaker</a></b> (🥈15 ·  ⭐ 63 · ➕) - Beaker helps simplify CosmWasm development workflow. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/solana-labs/move">move</a></b> (🥈15 ·  ⭐ 61 · 🐣) - Move fork for providing llvm ir support. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-ops">cardano-ops</a></b> (🥈15 ·  ⭐ 60 · ➕) - NixOps deployment configuration for IOHK/Cardano devops. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/holochain/launcher">launcher</a></b> (🥈15 ·  ⭐ 59 · ➕) - Desktop launcher to install and use Holochain apps locally. <code>Unlicensed</code>
+- <b><a href="https://github.com/turtlecoin/turtle-wallet-proton">turtle-wallet-proton</a></b> (🥈15 ·  ⭐ 59 · 💀) - a TurtleCoin wallet inspired by Electrums QT Client. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/cardano-foundation/testnets-cardano-org">testnets-cardano-org</a></b> (🥈15 ·  ⭐ 57 · ➕) - Official Cardano Testnets website repository. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/aurora-is-near/hardhat-storage-layout">hardhat-storage-layout</a></b> (🥈15 ·  ⭐ 51 · ➕) - Generate Ethereum smart contract storage layout with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/AstarNetwork/astar-apps">astar-apps</a></b> (🥈15 ·  ⭐ 49 · ➕) - The official Astar Network portal for accessing your.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ripple/explorer">ripple/explorer</a></b> (🥈15 ·  ⭐ 47 · ➕) - Open Source XRP Ledger Explorer. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/iotaledger/node-dashboard">node-dashboard</a></b> (🥈15 ·  ⭐ 46 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/livepeer/livepeer.js">livepeer.js</a></b> (🥈15 ·  ⭐ 44 · 🐣) - Livepeer for JS. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/gnosis/util-contracts">util-contracts</a></b> (🥈15 ·  ⭐ 44 · 💤) - Utility contracts for Gnosis. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/maticnetwork/matic-cli">matic-cli</a></b> (🥈15 ·  ⭐ 42 · ➕) - A CLI to setup Matic network. <code>Unlicensed</code>
+- <b><a href="https://github.com/ensdomains/thorin">thorin</a></b> (🥈15 ·  ⭐ 42 · ➕) - A web3 native design system. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/dappnode/DAppNodeSDK">DAppNodeSDK</a></b> (🥈15 ·  ⭐ 40 · ➕) - dappnodesdk is a tool to mantain dappnode packages. It helps.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/AcalaNetwork/chopsticks">chopsticks</a></b> (🥈15 ·  ⭐ 39 · 🐣) - Create parallel reality of your Substrate network. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/harmony-one/docs-home">docs-home</a></b> (🥈15 ·  ⭐ 38 · ➕) - Harmony Documentation. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/BOXFoundation/boxd">boxd</a></b> (🥈15 ·  ⭐ 38 · 💀) - Blockchain for BOX Payout. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/goldfinch-eng/mono">mono</a></b> (🥈15 ·  ⭐ 38 · ➕) - The main Goldfinch monorepo, including contracts, front-ends, etc. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/iotaledger/mam.js">mam.js</a></b> (🥈15 ·  ⭐ 37 · 💤) - Pure JavaScript implementation of MAMv0. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/tryvium-travels/memongo">memongo</a></b> (🥈15 ·  ⭐ 37 · ➕) - Easily run an in-memory MongoDB server for your Go unit tests. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/kryptokrona/kryptokrona">kryptokrona</a></b> (🥈15 ·  ⭐ 37 · ➕) - A private, fast and secure cryptocurrency from the nordic.. <code>Unlicensed</code>
+- <b><a href="https://github.com/terra-money/faucet">faucet</a></b> (🥈15 ·  ⭐ 35 · ➕) - Faucet to get free coins for the Terra testnet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/radixdlt/scrypto-challenges">scrypto-challenges</a></b> (🥈15 ·  ⭐ 35 · ➕) - Compete with other Scrypto devs and claim your place.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ethersphere/bee-docs">bee-docs</a></b> (🥈15 ·  ⭐ 35 · ➕) - Documentation for the Swarm Bee Client. View at.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ZigZagExchange/frontend">ZigZagExchange/frontend</a></b> (🥈15 ·  ⭐ 35 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/nervosnetwork/force-bridge">force-bridge</a></b> (🥈15 ·  ⭐ 34 · ➕) - General Force Bridge components. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/PureStake/moonbeam-docs">moonbeam-docs</a></b> (🥈15 ·  ⭐ 33 · ➕) - Documentation for the Moonbeam project. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/QuickSwap/interface-v2">interface-v2</a></b> (🥈15 ·  ⭐ 33 · ➕) - New front-end interface of quickswap.exchange. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/opencog/cogutil">cogutil</a></b> (🥈15 ·  ⭐ 33 · ➕) - Very low-level C++ programming utilities used by several.. <code>Unlicensed</code>
+- <b><a href="https://github.com/arufa-research/polar">polar</a></b> (🥈15 ·  ⭐ 33 · ➕) - Polar is a development environment to compile, deploy, test, run scrt.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/filecoin-project/merkletree">merkletree</a></b> (🥈15 ·  ⭐ 32 · ➕) - _merkle_ is a lightweight Rust implementation of a Merkle tree,.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/decentraland/js-sdk-toolchain">js-sdk-toolchain</a></b> (🥈15 ·  ⭐ 32 · ➕) - Toolchain to build JS & TS scenes for Decentraland. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/celo-org/governance">celo-org/governance</a></b> (🥈15 ·  ⭐ 32 · ➕) - Governance Repository for Celo. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/darwinia-network/darwinia-common">darwinia-common</a></b> (🥈15 ·  ⭐ 32 · ➕) - Darwinia Runtime Pallet Library and Pangolin/Pangoro.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/kardiachain/go-kardia">go-kardia</a></b> (🥈15 ·  ⭐ 31 · ➕) - Golang implementation of KardiaChain Decentralize Network. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/credmark/credmark-models-py">credmark-models-py</a></b> (🥈15 ·  ⭐ 31 · ➕) - The Credmark Models Repository. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/matter-labs/awesome-zero-knowledge-proofs">awesome-zero-knowledge-proofs</a></b> (🥉14 ·  ⭐ 3.4K · ➕) - A curated list of awesome things related to learning.. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/scripts-to-rule-them-all">scripts-to-rule-them-all</a></b> (🥉14 ·  ⭐ 2.7K · 💀) - Set of boilerplate scripts describing the normalized.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/github/lightcrawler">lightcrawler</a></b> (🥉14 ·  ⭐ 1.5K · 💀) - Crawl a website and run it through Google lighthouse. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/prepo-io/prepo-monorepo">prepo-monorepo</a></b> (🥉14 ·  ⭐ 1.1K · ➕) - The monorepo for all prePO applications. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/Blockstream/satellite">satellite</a></b> (🥉14 ·  ⭐ 910 · 💤) - Blockstream Satellite. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/github/go-fault">go-fault</a></b> (🥉14 ·  ⭐ 470 · ➕) - Fault injection library in Go using standard http middleware. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/streamr-dev/network">network</a></b> (🥉14 ·  ⭐ 470 · ➕) - Monorepo containing all the main components of Streamr Network. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum-optimism/cannon">cannon</a></b> (🥉14 ·  ⭐ 460 · ➕) - On chain interactive fault prover for Ethereum. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/artgobblers/art-gobblers">art-gobblers</a></b> (🥉14 ·  ⭐ 400 · ➕) - An experimental decentralized art factory by Justin Roiland and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Uniswap/permit2">permit2</a></b> (🥉14 ·  ⭐ 400 · 🐣) - next generation token approvals mechanism. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Crypto-Expert/stratum-mining">stratum-mining</a></b> (🥉14 ·  ⭐ 350 · 💀) - AIO Stratum mining server for various coins. <code>Unlicensed</code>
+- <b><a href="https://github.com/Concordium/Testnet3-Challenges">Testnet3-Challenges</a></b> (🥉14 ·  ⭐ 340 · 💀) - This repo is dedicated to Concordium Incentivized.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cosmos/awesome-cosmos">awesome-cosmos</a></b> (🥉14 ·  ⭐ 300 · ➕) - Collection of Cosmos related resources. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/NaturalSelectionLabs/Unidata">Unidata</a></b> (🥉14 ·  ⭐ 270 · ➕) - Providing easy access to human-friendly Web3 data. <code>Unlicensed</code>
+- <b><a href="https://github.com/dappradar/nft-sales-adapters">nft-sales-adapters</a></b> (🥉14 ·  ⭐ 240 · ➕) - Repository hosts the adapters for integrating NFT.. <code>Unlicensed</code>
+- <b><a href="https://github.com/neptune-mutual-blue/sdk">neptune-mutual-blue/sdk</a></b> (🥉14 ·  ⭐ 220 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Kucoin/kucoin-api-docs">kucoin-api-docs</a></b> (🥉14 ·  ⭐ 220 · ➕) - KuCoin API Docs. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/substrate-telemetry">substrate-telemetry</a></b> (🥉14 ·  ⭐ 210 · ➕) - Polkadot Telemetry service. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/cybercongress/cybercongress">cybercongress</a></b> (🥉14 ·  ⭐ 200 · ➕) - Helping humanity evolve. <code>Unlicensed</code>
+- <b><a href="https://github.com/OpenZeppelin/merkle-tree">merkle-tree</a></b> (🥉14 ·  ⭐ 200 · 🐣) - A JavaScript library to generate merkle trees and merkle.. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/haskell-course">haskell-course</a></b> (🥉14 ·  ⭐ 200 · ➕) - This course is designed to teach students Haskell from.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ethereum/portal-network-specs">portal-network-specs</a></b> (🥉14 ·  ⭐ 180 · ➕) - Specifications for the Stateless Ethereum research.. <code>Unlicensed</code>
+- <b><a href="https://github.com/FIBOSIO/fibos.js">fibos.js</a></b> (🥉14 ·  ⭐ 160 · ➕) - General purpose library for FIBOS and EOSIO blockchains. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum-optimism/optimistic-specs">optimistic-specs</a></b> (🥉14 ·  ⭐ 150 · 💤) - Optimistic: Bedrock, is a protocol that strives to be an.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/evmjit">evmjit</a></b> (🥉14 ·  ⭐ 150 · 💀) - The Ethereum EVM JIT. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/status-im/nim-chronicles">nim-chronicles</a></b> (🥉14 ·  ⭐ 130 · ➕) - A crafty implementation of structured logging for Nim. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/centrehq/verite">verite</a></b> (🥉14 ·  ⭐ 110 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/maidsafe/rfcs">maidsafe/rfcs</a></b> (🥉14 ·  ⭐ 97 · 💀) - Request for Comment (RFC) papers and discussions on Project.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/orca-so/whirlpools">whirlpools</a></b> (🥉14 ·  ⭐ 95 · ➕) - Open source concentrated liquidity AMM contract on Solana. <code>Unlicensed</code>
+- <b><a href="https://github.com/gnosis/zodiac-module-reality">zodiac-module-reality</a></b> (🥉14 ·  ⭐ 93 · ➕) - A Zodiac module that uses Reality.eth as an oracle.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/aptos-labs/move">aptos-labs/move</a></b> (🥉14 ·  ⭐ 88 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-byron-cli">cardano-byron-cli</a></b> (🥉14 ·  ⭐ 86 · 💤) - Cardano Command Line Interface (CLI) (Deprecated). <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/opencog/relex">relex</a></b> (🥉14 ·  ⭐ 83 · 💀) - English Dependency Relationship Extractor. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/filecoin-project/filecoin-plus-client-onboarding">filecoin-plus-client-onboarding</a></b> (🥉14 ·  ⭐ 77 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Max-Coin/maxcoin">maxcoin</a></b> (🥉14 ·  ⭐ 77 · 💀) - The main source tree for the Max Coin cryptocurrency. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/functionland/fx-files">fx-files</a></b> (🥉14 ·  ⭐ 77 · 🐣) - You want to literally own your files? This is something wont.. <code>Unlicensed</code>
+- <b><a href="https://github.com/radicle-dev/radicle-cli">radicle-cli</a></b> (🥉14 ·  ⭐ 75 · ➕) - Radicle CLI. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/capi">capi</a></b> (🥉14 ·  ⭐ 73 · ➕) - [WIP] A TypeScript toolkit for crafting interactions with Substrate-.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/FindoraNetwork/noah">noah</a></b> (🥉14 ·  ⭐ 71 · ➕) - Noah is a library that provide tools to create and verify public.. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/substrate-light-ui">substrate-light-ui</a></b> (🥉14 ·  ⭐ 70 · 💀) - Minimal, WASM-light-client-bundled Substrate wallet.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/opencog/learn">learn</a></b> (🥉14 ·  ⭐ 70 · ➕) - Neuro-symbolic interpretation learning (mostly just language-.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/internxt/drive-mobile">drive-mobile</a></b> (🥉14 ·  ⭐ 69 · ➕) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/Kucoin/kucoin-php-sdk">kucoin-php-sdk</a></b> (🥉14 ·  ⭐ 68 · 💤) - PHP SDK for KuCoin API. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/status-im/nim-eth">nim-eth</a></b> (🥉14 ·  ⭐ 66 · ➕) - Common utilities for Ethereum. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/near/workspaces-rs">workspaces-rs</a></b> (🥉14 ·  ⭐ 63 · ➕) - Write tests once, run them both on NEAR TestNet and a.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ElementsProject/peerswap">peerswap</a></b> (🥉14 ·  ⭐ 60 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/fetchai/fetchd">fetchd</a></b> (🥉14 ·  ⭐ 59 · ➕) - Source code for Fetch.ai blockchain nodes. <code>Unlicensed</code>
+- <b><a href="https://github.com/securesecrets/shade">shade</a></b> (🥉14 ·  ⭐ 58 · ➕) - Shade Protocol is an array of connected privacy-preserving dApps.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/notional-labs/notional">notional</a></b> (🥉14 ·  ⭐ 58 · ➕) - Full Documentation of Notionals systems. <code>Unlicensed</code>
+- <b><a href="https://github.com/BananoCoin/boompow-legacy">boompow-legacy</a></b> (🥉14 ·  ⭐ 53 · ➕) - (Legacy) BANANOs super official Proof of Work system (BoomPoW). <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/hashgraph/hedera-docs">hedera-docs</a></b> (🥉14 ·  ⭐ 51 · ➕) - Welcome to the official Hedera documentation repository. <code>Unlicensed</code>
+- <b><a href="https://github.com/oasisprotocol/oasis-sdk">oasis-sdk</a></b> (🥉14 ·  ⭐ 51 · ➕) - Official SDK for the Oasis Network. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ensdomains/ens-app-v3">ens-app-v3</a></b> (🥉14 ·  ⭐ 51 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/immutable/imx-core-sdk">imx-core-sdk</a></b> (🥉14 ·  ⭐ 51 · ➕) - The Immutable Core SDK provides convenient access to the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/zcash/pasta_curves">pasta_curves</a></b> (🥉14 ·  ⭐ 50 · ➕) - Rust implementation for zcash/pasta. <code>Unlicensed</code>
+- <b><a href="https://github.com/ingenuity-build/testnets">ingenuity-build/testnets</a></b> (🥉14 ·  ⭐ 50 · ➕) - Quicksilver Testnet Instructions and Config. <code>Unlicensed</code>
+- <b><a href="https://github.com/everFinance/arseeding">arseeding</a></b> (🥉14 ·  ⭐ 49 · ➕) - Lightweight arweave data seed node. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/helium/blockchain-http">blockchain-http</a></b> (🥉14 ·  ⭐ 47 · ➕) - An http API for the helium blockchain database. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paraswap/paraswap-dex-lib">paraswap-dex-lib</a></b> (🥉14 ·  ⭐ 47 · ➕) - DexLib is a library used by ParaSwap backend to.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Liqwid-Labs/agora">agora</a></b> (🥉14 ·  ⭐ 46 · ➕) - Governance modules for Cardano protocols. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/holochain/elemental-chat">elemental-chat</a></b> (🥉14 ·  ⭐ 45 · ➕) - A chat DNA for Holochain RSM. <code>Unlicensed</code>
+- <b><a href="https://github.com/gnosis/gp-v2-services">gp-v2-services</a></b> (🥉14 ·  ⭐ 45 · 💤) - Off-chain services for Gnosis Protocol v2. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/mithraiclabs/psyoptions">psyoptions</a></b> (🥉14 ·  ⭐ 45 · ➕) - Options contracts built on Solana for use with Serum. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ConsenSys/evm-dafny">evm-dafny</a></b> (🥉14 ·  ⭐ 43 · ➕) - An EVM interpreter in Dafny. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/scrtlabs/snip20-reference-impl">snip20-reference-impl</a></b> (🥉14 ·  ⭐ 43 · ➕) - This is a reference implementation of the SNIP-20.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/marlinprotocol/mev-bor">mev-bor</a></b> (🥉14 ·  ⭐ 43 · ➕) -  <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/opencog/ure">ure</a></b> (🥉14 ·  ⭐ 41 · ➕) - Unified Rule Engine. Graph rewriting system for the AtomSpace. Used as.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/ConsenSys/permissioning-smart-contracts">permissioning-smart-contracts</a></b> (🥉14 ·  ⭐ 40 · ➕) - Smart contracts for the Besu permissioning system. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/consenlabs/tokenlon-contracts">tokenlon-contracts</a></b> (🥉14 ·  ⭐ 40 · ➕) - Tokenlon is a decentralized exchange and payment.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/omgnetwork/optimism-v2">optimism-v2</a></b> (🥉14 ·  ⭐ 39 · 💤) - ARCHIVE of monorepo implementing Boba, an L2 Compute solution.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/dopex-io/web3-multicall">web3-multicall</a></b> (🥉14 ·  ⭐ 39 · ➕) - A library to do multiple calls via a single eth_call using web3. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/rocket-pool/docs.rocketpool.net">docs.rocketpool.net</a></b> (🥉14 ·  ⭐ 38 · ➕) - Rocket Pool Documentation & Guide Hub. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/CortexFoundation/torrentfs">torrentfs</a></b> (🥉14 ·  ⭐ 38 · ➕) - A p2p file system for cortex with pure Golang. <code>Unlicensed</code>
+- <b><a href="https://github.com/across-protocol/contracts-v2">across-protocol/contracts-v2</a></b> (🥉14 ·  ⭐ 38 · ➕) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/lbryio/ytsync">ytsync</a></b> (🥉14 ·  ⭐ 37 · ➕) - An overly complex tool to mirror youtube content to LBRY. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/matter-labs/zksync-dapp-checkout">zksync-dapp-checkout</a></b> (🥉14 ·  ⭐ 37 · ➕) - zkCheckout trustable permissionless DeFi payment.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/near/near-contract-helper">near-contract-helper</a></b> (🥉14 ·  ⭐ 36 · ➕) - Micro-service used by NEAR Wallet to store & send.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/smash">smash</a></b> (🥉14 ·  ⭐ 35 · ➕) - Stakepool Metadata Aggregation Server. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/InjectiveLabs/injective-ts">injective-ts</a></b> (🥉14 ·  ⭐ 35 · ➕) - Collection of TypeScript packages that consume and interact.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/idexio/idex-sdk-js">idex-sdk-js</a></b> (🥉14 ·  ⭐ 35 · ➕) - IDEX v3 SDK built with TypeScript, supporting both web and Node.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/bech32">input-output-hk/bech32</a></b> (🥉14 ·  ⭐ 34 · 💤) - Haskell implementation of the Bech32 address format.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ConsenSys/quorum-key-manager">quorum-key-manager</a></b> (🥉14 ·  ⭐ 32 · ➕) - A universal Key & Account Management solution for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/near/borsh-go">borsh-go</a></b> (🥉14 ·  ⭐ 32 · 💤) - Go implementation of Binary Object Representation Serializer for.. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-shell">cardano-shell</a></b> (🥉14 ·  ⭐ 32 · 💀) - Node shell, a thin layer for running the node and its.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/hashgraph/hedera-protobufs-java">hedera-protobufs-java</a></b> (🥉14 ·  ⭐ 32 · ➕) - The protobuf message files defining the Hedera.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/kleros/kleros-v2">kleros-v2</a></b> (🥉14 ·  ⭐ 32 · ➕) - Kleros version 2. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/osmosis-labs/osmojs">osmojs</a></b> (🥉14 ·  ⭐ 31 · 🐣) - OsmosJS makes it easy to compose and broadcast Osmosis and Cosmos.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/nervosnetwork/molecule">molecule</a></b> (🥉14 ·  ⭐ 31 · ➕) - Another serialization system: minimalist and canonicalization. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Neos-Metaverse/NeosLocale">NeosLocale</a></b> (🥉14 ·  ⭐ 31 · ➕) - Locale assets for Neos VR. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/vertcoin-project/p2pool-vtc">p2pool-vtc</a></b> (🥉14 ·  ⭐ 31 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/pontem-network/liquidswap-sdk">liquidswap-sdk</a></b> (🥉14 ·  ⭐ 31 · 🐣) - Typescript SDK to work with Liquidswap contracts. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/github/copilot.vim">copilot.vim</a></b> (🥉13 ·  ⭐ 4K · ➕) - Neovim plugin for GitHub Copilot. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/github-elements">github-elements</a></b> (🥉13 ·  ⭐ 2.4K · ➕) - GitHubs Web Component collection. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/protofire/blockchain-learning-path">blockchain-learning-path</a></b> (🥉13 ·  ⭐ 2.3K · 💤) - A suggested learning path for blockchain development. <code>Unlicensed</code>
+- <b><a href="https://github.com/bnb-chain/whitepaper">bnb-chain/whitepaper</a></b> (🥉13 ·  ⭐ 1.5K · ➕) - BNB Smart Chain. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/hubot-sans">hubot-sans</a></b> (🥉13 ·  ⭐ 1.5K · 🐣) - Hubot Sans, a variable font from GitHub. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/plutus-pioneer-program">plutus-pioneer-program</a></b> (🥉13 ·  ⭐ 1.3K · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/github/haikus-for-codespaces">haikus-for-codespaces</a></b> (🥉13 ·  ⭐ 1.1K · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ShenaniganDApp/brightid-discord-bot">brightid-discord-bot</a></b> (🥉13 ·  ⭐ 820 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/makerdao/multicall">makerdao/multicall</a></b> (🥉13 ·  ⭐ 770 · 💀) - Multicall: Aggregate multiple constant function call.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/neptune-mutual-blue/protocol">neptune-mutual-blue/protocol</a></b> (🥉13 ·  ⭐ 580 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/solidity-examples">solidity-examples</a></b> (🥉13 ·  ⭐ 480 · ➕) - Loose collection of Solidity example code. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/vscode-solidity-auditor">vscode-solidity-auditor</a></b> (🥉13 ·  ⭐ 440 · ➕) - Solidity language support and visual security auditor.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ethereum-optimism/optimism-tutorial">optimism-tutorial</a></b> (🥉13 ·  ⭐ 390 · ➕) - Build your first app on Optimism!. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/serpent">serpent</a></b> (🥉13 ·  ⭐ 340 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/curvefi/curve-stablecoin">curve-stablecoin</a></b> (🥉13 ·  ⭐ 320 · ➕) - Stablecoin powered by LLAMMAs. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/ropsten">ropsten</a></b> (🥉13 ·  ⭐ 240 · ➕) - Ropsten public testnet PoW chain. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/DigixGlobal/doxity">doxity</a></b> (🥉13 ·  ⭐ 210 · 💀) - Documentation Generator for Solidity. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/Kucoin/kucoin-python-sdk">kucoin-python-sdk</a></b> (🥉13 ·  ⭐ 210 · 💤) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ton-blockchain/wallet-desktop">ton-blockchain/wallet-desktop</a></b> (🥉13 ·  ⭐ 200 · ➕) - Standard wallet for Windows/MacOS/Linux. <code>Unlicensed</code>
+- <b><a href="https://github.com/Blockstream/electrs">electrs</a></b> (🥉13 ·  ⭐ 200 · 💤) - An efficient re-implementation of Electrum Server in Rust. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ddnlink/ddn">ddn</a></b> (🥉13 ·  ⭐ 190 · ➕) - DDN, Data Delivery Network, a next generation blockchain system. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/parity-zcash">parity-zcash</a></b> (🥉13 ·  ⭐ 180 · 💀) - Rust implementation of Zcash protocol. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ethereum/trin">trin</a></b> (🥉13 ·  ⭐ 170 · ➕) - An Ethereum portal client: a json-rpc server with nearly instant.. <code>Unlicensed</code>
+- <b><a href="https://github.com/urbit/sigil-js">sigil-js</a></b> (🥉13 ·  ⭐ 140 · 💀) - ~4.2 billion default profile pics. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/py_ecc">py_ecc</a></b> (🥉13 ·  ⭐ 130 · 💀) - Python implementation of ECC pairing and bn_128 and bls12_381 curve.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/nimiq/qr-creator">qr-creator</a></b> (🥉13 ·  ⭐ 110 · 💀) - Lightweight library for stylish QR codes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/remix-plugin">remix-plugin</a></b> (🥉13 ·  ⭐ 110 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Blockstream/Jade">Jade</a></b> (🥉13 ·  ⭐ 100 · ➕) - Jade hardware wallet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/reserve-protocol/protocol">reserve-protocol/protocol</a></b> (🥉13 ·  ⭐ 87 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Blockstream/green_ios">green_ios</a></b> (🥉13 ·  ⭐ 80 · ➕) - Blockstream Green Wallet for iOS. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Developer-DAO/academy">academy</a></b> (🥉13 ·  ⭐ 80 · ➕) - Developer DAO Academy is an open-source education platform created by.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Bonfida/agnostic-orderbook">agnostic-orderbook</a></b> (🥉13 ·  ⭐ 76 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/celer-network/sgn-v2-contracts">sgn-v2-contracts</a></b> (🥉13 ·  ⭐ 75 · ➕) - Smart Contracts for Celer State Guardian Network (SGN).. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/smartcontractkit/blockchain-developer-hub">blockchain-developer-hub</a></b> (🥉13 ·  ⭐ 62 · ➕) - Dive into blockchain and smart contract development. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/traderjoe-xyz/joe-v2">joe-v2</a></b> (🥉13 ·  ⭐ 62 · ➕) - The Liquidity Book AMM. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/cardano-rt-view">cardano-rt-view</a></b> (🥉13 ·  ⭐ 60 · ➕) - RTView: real-time watching for Cardano nodes (ARCHIVED). <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/radicle-dev/radicle-interface">radicle-interface</a></b> (🥉13 ·  ⭐ 58 · ➕) - Radicle web interface. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ava-labs/subnet-cli">subnet-cli</a></b> (🥉13 ·  ⭐ 56 · ➕) -  <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/aleph-zero-foundation/aleph-node">aleph-node</a></b> (🥉13 ·  ⭐ 55 · ➕) - Mirror of development repo: https://github.com/Cardinal-.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/identity-com/credential-commons">credential-commons</a></b> (🥉13 ·  ⭐ 54 · 💤) - Verifiable Credential and Attestation Library for.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/eth2.0-dafny">eth2.0-dafny</a></b> (🥉13 ·  ⭐ 53 · 💀) - Eth2.0 spec in Dafny. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/capsule-corp-ternoa/ternoa-node">ternoa-node</a></b> (🥉13 ·  ⭐ 50 · ➕) - Ternoas Node Implementation. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/cardano-foundation/cardano-connect-with-wallet">cardano-connect-with-wallet</a></b> (🥉13 ·  ⭐ 49 · 🐣) - This repository aims to provide useful hooks and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/pixiechain/pixie-chain">pixie-chain</a></b> (🥉13 ·  ⭐ 49 · 💤) - Pixie Chain is a decentralized, high-efficiency and energy-.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/maticnetwork/avail">avail</a></b> (🥉13 ·  ⭐ 48 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Joystream/hydra">Joystream/hydra</a></b> (🥉13 ·  ⭐ 48 · ➕) - A Substrate query node framework. <code>Unlicensed</code>
+- <b><a href="https://github.com/metaplex-foundation/SolanaKT">SolanaKT</a></b> (🥉13 ·  ⭐ 48 · ➕) - This is a open source library on kotlin for Solana protocol. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/srtool">srtool</a></b> (🥉13 ·  ⭐ 47 · ➕) - A fork of chevdors srtool. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/pontem-network/intellij-move">intellij-move</a></b> (🥉13 ·  ⭐ 46 · ➕) - Support for Move, smart-contract language for Aptos and other.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/DePayFi/web3-wallets">web3-wallets</a></b> (🥉13 ·  ⭐ 44 · ➕) - One-Stop-Shop JavaScript library to integrate various web3.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/AssetMantle/node">AssetMantle/node</a></b> (🥉13 ·  ⭐ 44 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/renproject/send-crypto">send-crypto</a></b> (🥉13 ·  ⭐ 43 · ➕) - A minimal JavaScript library / wallet for sending crypto assets. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/offchain-metadata-tools">offchain-metadata-tools</a></b> (🥉13 ·  ⭐ 41 · ➕) - Tools for creating, submitting, and managing off-.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/decentraland/old-documentation">old-documentation</a></b> (🥉13 ·  ⭐ 40 · ➕) - What is Decentraland?. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/urbit/indigo-react">indigo-react</a></b> (🥉13 ·  ⭐ 40 · 💤) - React components that implement Tlons design language. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/OAK-Foundation/OAK-blockchain">OAK-blockchain</a></b> (🥉13 ·  ⭐ 40 · ➕) - OAK(Onchain Autonomous Framework) is a unique blockchain.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/maticnetwork/subgraphs">subgraphs</a></b> (🥉13 ·  ⭐ 38 · ➕) - Subgraph for Matic contracts. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/smartcontractkit/libocr">libocr</a></b> (🥉13 ·  ⭐ 38 · ➕) - libocr consists of a Go library and a set of Solidity smart contracts.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/harmony-one/staking-dashboard">staking-dashboard</a></b> (🥉13 ·  ⭐ 38 · ➕) - Repo for harmony staking dashboard. <code>Unlicensed</code>
+- <b><a href="https://github.com/identity-com/cryptid">cryptid</a></b> (🥉13 ·  ⭐ 38 · ➕) - Solana DID-aware on-chain signer and wallet integrations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum-optimism/ethereum-optimism.github.io">ethereum-optimism.github.io</a></b> (🥉13 ·  ⭐ 38 · ➕) - Optimism token list & other assets. <code>Unlicensed</code>
+- <b><a href="https://github.com/iotaledger/IOTA-2.0-DevNet-wallet">IOTA-2.0-DevNet-wallet</a></b> (🥉13 ·  ⭐ 37 · 💀) - GUI Wallet for use with the IOTA 2.0 DevNet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/PureStake/nimbus">nimbus</a></b> (🥉13 ·  ⭐ 37 · ➕) - Upgradeable consensus framework for Substrate blockchains and.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/crypto-org-chain/chain-docs">chain-docs</a></b> (🥉13 ·  ⭐ 36 · ➕) - Docs for http://github.com/crypto-com/chain-main/. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/ref-finance/ref-ui">ref-ui</a></b> (🥉13 ·  ⭐ 36 · ➕) - UI for Ref Finance. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/aionnetwork/Desktop-Wallet">Desktop-Wallet</a></b> (🥉13 ·  ⭐ 35 · 💤) - DEPRECATED A native Desktop Wallet client for AION on.. <code>Unlicensed</code>
+- <b><a href="https://github.com/stratosnet/stratos-chain">stratos-chain</a></b> (🥉13 ·  ⭐ 35 · ➕) - Stratos Blockchain. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/input-output-hk/chain-libs">chain-libs</a></b> (🥉13 ·  ⭐ 34 · ➕) - blockchain libs. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/consenlabs/tokenlon-mmsk">tokenlon-mmsk</a></b> (🥉13 ·  ⭐ 34 · ➕) - Tokenlon Market Maker Service Kit. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/simpleledger/SLPDB">SLPDB</a></b> (🥉13 ·  ⭐ 34 · 💀) - SLP Token Graph Indexer. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/metaplex-foundation/docs">metaplex-foundation/docs</a></b> (🥉13 ·  ⭐ 34 · ➕) - docs.metaplex.com source code. <code>Unlicensed</code>
+- <b><a href="https://github.com/CosmosContracts/testnets">CosmosContracts/testnets</a></b> (🥉13 ·  ⭐ 33 · ➕) - The testnets repo for the Juno Blockchain. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cosmos/amino-js">amino-js</a></b> (🥉13 ·  ⭐ 32 · 💀) - go-amino + GopherJS + TypeScript. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/decentraland/decentraland-ecs-utils">decentraland-ecs-utils</a></b> (🥉13 ·  ⭐ 32 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/helium/helium-ledger-app">helium-ledger-app</a></b> (🥉13 ·  ⭐ 32 · 💤) - The official Helium app for the Ledger Nano S. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ethersphere/helm">helm</a></b> (🥉13 ·  ⭐ 32 · ➕) - Ethersphere Helm Charts. <code>Unlicensed</code>
+- <b><a href="https://github.com/koinos/koinos">koinos</a></b> (🥉13 ·  ⭐ 32 · ➕) - Official home of the Koinos Blockchain. Use this umbrella repository to.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/FUSIONFoundation/efsn">efsn</a></b> (🥉13 ·  ⭐ 32 · ➕) - Official Go implementation of the FUSION Protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/solana-labs/rust">rust</a></b> (🥉13 ·  ⭐ 31 · ➕) - Empowering everyone to build reliable and efficient software. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/js-cardano-wasm">js-cardano-wasm</a></b> (🥉13 ·  ⭐ 31 · 💀) - various cardano javascript using wasm bindings. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/RavenProject/ravenproject.github.io">ravenproject.github.io</a></b> (🥉13 ·  ⭐ 31 · ➕) - Ravencoin.org project website. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/TempleDAO/temple">temple</a></b> (🥉13 ·  ⭐ 31 · ➕) - Temple Monorepo. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/pontem-network/dove">dove</a></b> (🥉13 ·  ⭐ 31 · 💤) - Diem/Pontem Move package manager. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/gov-takedowns">gov-takedowns</a></b> (🥉12 ·  ⭐ 2.9K · 💤) - Text of government takedown notices as received... <code>Unlicensed</code>
+- <b><a href="https://github.com/github/renaming">renaming</a></b> (🥉12 ·  ⭐ 2.3K · 💤) - Guidance for changing the default branch name for GitHub.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/Giveth/minime">minime</a></b> (🥉12 ·  ⭐ 640 · 💀) - Minimi Token. ERC20 compatible clonable token. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/github/.github">github/.github</a></b> (🥉12 ·  ⭐ 620 · ➕) - Community health files for the @GitHub organization. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/eth2.0-pm">eth2.0-pm</a></b> (🥉12 ·  ⭐ 260 · 💀) - ETH2.0 project management. <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/anonymous-zether">anonymous-zether</a></b> (🥉12 ·  ⭐ 240 · ➕) - A private payment system for Ethereum-based.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/beacon_chain">beacon_chain</a></b> (🥉12 ·  ⭐ 200 · 💀) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/smartcontractkit/chainlink-ruby">chainlink-ruby</a></b> (🥉12 ·  ⭐ 150 · 💀) - Easily connect your applications to blockchains. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/solana-labs/ecosystem">solana-labs/ecosystem</a></b> (🥉12 ·  ⭐ 150 · 💀) - Project files for Solana ecosystem members. <code>Unlicensed</code>
+- <b><a href="https://github.com/1inch/spot-price-aggregator">spot-price-aggregator</a></b> (🥉12 ·  ⭐ 140 · ➕) - Liquidity-weighted dex price oracle for offchain.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ton-blockchain/mytonctrl">mytonctrl</a></b> (🥉12 ·  ⭐ 130 · ➕) - A tool to run and maintain a TON node/validator. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/opencog/moses">moses</a></b> (🥉12 ·  ⭐ 130 · ➕) - MOSES Machine Learning: Meta-Optimizing Semantic Evolutionary.. <code>Unlicensed</code>
+- <b><a href="https://github.com/matter-labs/bellman">bellman</a></b> (🥉12 ·  ⭐ 120 · ➕) - Bellman zkSNARK library for community with Ethereums BN256.. <code>Unlicensed</code>
+- <b><a href="https://github.com/urbit/azimuth">azimuth</a></b> (🥉12 ·  ⭐ 120 · ➕) - General-purpose PKI on Ethereum. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/bitte">bitte</a></b> (🥉12 ·  ⭐ 120 · ➕) - Nix Ops for Terraform, Consul, Vault, Nomad. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/celo-org/optics-monorepo">optics-monorepo</a></b> (🥉12 ·  ⭐ 120 · ➕) - OPTimistic Interchain Communication. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/Alonzo-testnet">Alonzo-testnet</a></b> (🥉12 ·  ⭐ 110 · 💤) - repository for the Alonzo testnet. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ConsenSys/python-solidity-parser">python-solidity-parser</a></b> (🥉12 ·  ⭐ 99 · 💀) - An experimental Solidity parser for Python built on.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/builder-specs">builder-specs</a></b> (🥉12 ·  ⭐ 97 · ➕) - Specification for the external block builders. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/phoreproject/bls">phoreproject/bls</a></b> (🥉12 ·  ⭐ 87 · 💀) - Go implementation of the BLS12-381 pairing. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ExchangeUnion/market-maker-bot">market-maker-bot</a></b> (🥉12 ·  ⭐ 85 · 💀) - MM Bot for OpenDEX. Make profits via arbitrage between.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/1inch/solidity-utils">solidity-utils</a></b> (🥉12 ·  ⭐ 83 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/blockworks-foundation/mango-ui-v3">mango-ui-v3</a></b> (🥉12 ·  ⭐ 80 · ➕) - Mango Markets V3 UI. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/solidproof/projects">projects</a></b> (🥉12 ·  ⭐ 75 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/quorum-kubernetes">quorum-kubernetes</a></b> (🥉12 ·  ⭐ 74 · ➕) - Helm charts for Hyperledger Besu and GoQuorum. <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/goff">goff</a></b> (🥉12 ·  ⭐ 71 · ➕) - goff (go finite field) is a unix-like tool that generates fast field.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cennznet/cennznet">cennznet</a></b> (🥉12 ·  ⭐ 69 · ➕) - CENNZnet: EVM compatible L2 built on substrate. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ethereum-optimism/smock">smock</a></b> (🥉12 ·  ⭐ 69 · 💀) - [Optimism] Solidity mock contracts in JavaScript. <code>Unlicensed</code>
+- <b><a href="https://github.com/vision-consensus/vision-core">vision-core</a></b> (🥉12 ·  ⭐ 69 · ➕) - implementation of the Vision whitepaper. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/verynifty/RolodETH">RolodETH</a></b> (🥉12 ·  ⭐ 66 · 🐣) - A Rolodex for popular Ethereum chain address. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/uinb/galois">galois</a></b> (🥉12 ·  ⭐ 66 · ➕) - Fusotao proving client. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/matter-labs/eip1962">eip1962</a></b> (🥉12 ·  ⭐ 63 · 💀) - EIP1962 implementation effort. <code>Unlicensed</code>
+- <b><a href="https://github.com/terra-money/classic-fcd">classic-fcd</a></b> (🥉12 ·  ⭐ 60 · 💤) - Terra ETL + RestFul API Server. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/yieldyak/yak-aggregator">yak-aggregator</a></b> (🥉12 ·  ⭐ 59 · ➕) - On-chain dex aggregator. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ensdomains/ens-metadata-service">ens-metadata-service</a></b> (🥉12 ·  ⭐ 57 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/jet-lab/jet-v2">jet-v2</a></b> (🥉12 ·  ⭐ 57 · ➕) - Implementation of the Jet Protocol V2 programs for Solana. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/traderjoe-xyz/joe-lending">joe-lending</a></b> (🥉12 ·  ⭐ 56 · ➕) - Banker Joe protocol. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/kaspanet/rusty-kaspa">rusty-kaspa</a></b> (🥉12 ·  ⭐ 56 · 🐣) - Work in progress of implementing the Kaspa full-node and related.. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/Liqwid-Labs/plutus-extra">plutus-extra</a></b> (🥉12 ·  ⭐ 55 · ➕) - Helper libraries for Plutus. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/matter-labs/hardhat-zksync">hardhat-zksync</a></b> (🥉12 ·  ⭐ 55 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/filecoin-project/ec-gpu">ec-gpu</a></b> (🥉12 ·  ⭐ 52 · ➕) - OpenCL code generator for finite-field arithmetic over.. <code>Unlicensed</code>
+- <b><a href="https://github.com/starcoinorg/starcoin-cookbook">starcoin-cookbook</a></b> (🥉12 ·  ⭐ 50 · ➕) - The Cookbook for Starcoin & Move developer. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Premian-Labs/premia-contracts">premia-contracts</a></b> (🥉12 ·  ⭐ 50 · ➕) - Premia - Next-Generation Options AMM. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/iohk-nix">iohk-nix</a></b> (🥉12 ·  ⭐ 49 · ➕) - nix scripts shared across projects. <code>Unlicensed</code>
+- <b><a href="https://github.com/protofire/subgraph-toolkit">subgraph-toolkit</a></b> (🥉12 ·  ⭐ 48 · 💤) - A collection of utilities and helpers to support the.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/EOSIO/patroneos">patroneos</a></b> (🥉12 ·  ⭐ 47 · 💀) - RPC Checkpoint for EOS nodes. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/gnosis/evm-proxy-detection">evm-proxy-detection</a></b> (🥉12 ·  ⭐ 43 · ➕) - Detect proxy contracts and their target addresses using.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/nucypher/rust-umbral">rust-umbral</a></b> (🥉12 ·  ⭐ 43 · ➕) - Umbral implementation in Rust. <code>Unlicensed</code>
+- <b><a href="https://github.com/status-im/keycard-cli">keycard-cli</a></b> (🥉12 ·  ⭐ 42 · ➕) - A command line tool and shell to manage keycards. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/ConsenSys/besu-sample-networks">besu-sample-networks</a></b> (🥉12 ·  ⭐ 41 · 💀) - Hyperledger Besu Ethereum client quick-start makes.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/rmrk-team/evm">evm</a></b> (🥉12 ·  ⭐ 40 · ➕) - RMRK Solidity contracts. <code>Unlicensed</code>
+- <b><a href="https://github.com/JoinSEEDS/seeds_light_wallet">seeds_light_wallet</a></b> (🥉12 ·  ⭐ 40 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Ankr-network/game-unity-sdk">game-unity-sdk</a></b> (🥉12 ·  ⭐ 38 · ➕) - Provides an easy way to interact with Web3 and.. <code>Unlicensed</code>
+- <b><a href="https://github.com/kinecosystem/kin-android">kin-android</a></b> (🥉12 ·  ⭐ 37 · ➕) - DEPRECATED! Please use Kinetic:.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/desub">desub</a></b> (🥉12 ·  ⭐ 36 · ➕) - Decode Substrate with Backwards-Compatible Metadata. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/helium/gateway-config">gateway-config</a></b> (🥉12 ·  ⭐ 36 · 💤) - The Helium configuration application. Enables configuring.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/OctoFi/octofi-app-aquafarm">octofi-app-aquafarm</a></b> (🥉12 ·  ⭐ 36 · 💀) - OctoFi - Track your DeFi portfolio, find new.. <code>Unlicensed</code>
+- <b><a href="https://github.com/razor-network/oracle-contracts">oracle-contracts</a></b> (🥉12 ·  ⭐ 34 · ➕) - Core contracts for Razor network. <code>Unlicensed</code>
+- <b><a href="https://github.com/OpenZeppelin/defender-client">defender-client</a></b> (🥉12 ·  ⭐ 33 · ➕) - Monorepo for all defender-client npm packages. <code>Unlicensed</code>
+- <b><a href="https://github.com/maticnetwork/eth-decoder">eth-decoder</a></b> (🥉12 ·  ⭐ 33 · 💀) - Simple library to decode ethereum transaction and logs. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/dfinity/ic-hs">ic-hs</a></b> (🥉12 ·  ⭐ 33 · ➕) - A haskell toolbox for the Internet Computer. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/nknorg/nMobile">nMobile</a></b> (🥉12 ·  ⭐ 33 · 💤) - The worlds most secure private and group messenger. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/Nomidot">Nomidot</a></b> (🥉12 ·  ⭐ 32 · 💀) - Staking Portal for Polkadot and Kusama. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/holochain/elemental-chat-ui">elemental-chat-ui</a></b> (🥉12 ·  ⭐ 32 · ➕) - A Vue.js + Vuetify + Vuex web app for Elemental Chat.. <code>Unlicensed</code>
+- <b><a href="https://github.com/HorizenOfficial/zendoo-sc-cryptolib">zendoo-sc-cryptolib</a></b> (🥉12 ·  ⭐ 32 · 💤) - Exposes to Java, through JNI, the ginger-lib components.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/nervosnetwork/merkle-mountain-range">merkle-mountain-range</a></b> (🥉12 ·  ⭐ 32 · ➕) - A generalized merkle mountain range implementation. <code>Unlicensed</code>
+- <b><a href="https://github.com/CosmosContracts/juno-tools">juno-tools</a></b> (🥉12 ·  ⭐ 32 · ➕) - JunoTools is a multi purpose dApp for interacting with.. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/substrate-bip39">substrate-bip39</a></b> (🥉12 ·  ⭐ 31 · 💀) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/MixinNetwork/supergroup.mixin.one">supergroup.mixin.one</a></b> (🥉12 ·  ⭐ 31 · ➕) - Mixin Super Group Source Code. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/gnosis/dex-services">dex-services</a></b> (🥉12 ·  ⭐ 31 · 💀) - Off-chain services for the Gnosis Protocol v1. <code>Unlicensed</code>
+- <b><a href="https://github.com/KomodoPlatform/NotaryNodes">NotaryNodes</a></b> (🥉12 ·  ⭐ 31 · ➕) - Notary Nodes candidates proposals. <code>Unlicensed</code>
+- <b><a href="https://github.com/aleph-im/aleph-js">aleph-js</a></b> (🥉12 ·  ⭐ 31 · ➕) - Aleph.im Javascript API. <code>Unlicensed</code>
+- <b><a href="https://github.com/ApeSwapFinance/apeswap-frontend">apeswap-frontend</a></b> (🥉12 ·  ⭐ 31 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Ubeswap/ubeswap-interface">ubeswap-interface</a></b> (🥉12 ·  ⭐ 31 · ➕) - An open source interface for the Ubeswap protocol. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/github/covid-19-repo-data">covid-19-repo-data</a></b> (🥉11 ·  ⭐ 450 · 💀) - Data archive of identifiable COVID-19 related public.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/filecoin-project/community-china">community-china</a></b> (🥉11 ·  ⭐ 410 · ➕) - Resources and forum for the Chinese community,.. <code>Unlicensed</code>
+- <b><a href="https://github.com/dfinity/awesome-icp">awesome-icp</a></b> (🥉11 ·  ⭐ 400 · ➕) - A curated list of awesome projects and resources relating to.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/NEST-Protocol/NESTRedEnvelopesBot">NESTRedEnvelopesBot</a></b> (🥉11 ·  ⭐ 400 · 🐣) - The NEST Prize Bot is a tool for the activity of the.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/filecoin-project/community">filecoin-project/community</a></b> (🥉11 ·  ⭐ 360 · ➕) - Filecoin community and ecosystem channels, discussion.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Agoric/realms-shim">realms-shim</a></b> (🥉11 ·  ⭐ 320 · 💤) - Spec-compliant shim for Realms TC39 Proposal. <code>Unlicensed</code>
+- <b><a href="https://github.com/smartcontractkit/defi-minimal">defi-minimal</a></b> (🥉11 ·  ⭐ 300 · ➕) - This repo is dedicated to making minimal repos of existing defi.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/algorand/sandbox">algorand/sandbox</a></b> (🥉11 ·  ⭐ 210 · ➕) - Algorand node sandbox. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/plutus-starter">plutus-starter</a></b> (🥉11 ·  ⭐ 200 · ➕) - A starter project for Plutus apps. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/shasper">shasper</a></b> (🥉11 ·  ⭐ 200 · 💀) - Parity Shasper beacon chain implementation using the Substrate.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Bonfida/token-vesting">token-vesting</a></b> (🥉11 ·  ⭐ 190 · 💤) - A Vesting Contract for the Solana Blockchain. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/adrestia">adrestia</a></b> (🥉11 ·  ⭐ 170 · 💤) - APIs & SDK for interacting with Cardano. <code>Unlicensed</code>
+- <b><a href="https://github.com/vyperlang/titanoboa">titanoboa</a></b> (🥉11 ·  ⭐ 160 · ➕) - experimental vyper interpreter. <code>Unlicensed</code>
+- <b><a href="https://github.com/compound-finance/comet">comet</a></b> (🥉11 ·  ⭐ 140 · ➕) - An efficient money market protocol for Ethereum and compatible.. <code>Unlicensed</code>
+- <b><a href="https://github.com/connext/chaindata">chaindata</a></b> (🥉11 ·  ⭐ 140 · ➕) - Cross-chain EVM-based token data. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Developer-DAO/pixel-avatars">pixel-avatars</a></b> (🥉11 ·  ⭐ 130 · 💤) - A Polygon-based minting projects for Developer DAO members who.. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/paritytech/banana_split">banana_split</a></b> (🥉11 ·  ⭐ 120 · ➕) - Shamirs Secret Sharing for people with friends. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/immutable/imx-contracts">imx-contracts</a></b> (🥉11 ·  ⭐ 120 · ➕) - Smart contracts and smart contract utilities for use.. <code>Unlicensed</code>
+- <b><a href="https://github.com/beefyfinance/beefy-contracts">beefy-contracts</a></b> (🥉11 ·  ⭐ 110 · ➕) - Public repo for the community devs to advance the.. <code>Unlicensed</code>
+- <b><a href="https://github.com/pontem-network/liquidswap">liquidswap</a></b> (🥉11 ·  ⭐ 110 · ➕) - AMM core smart contracts. <code>Unlicensed</code>
+- <b><a href="https://github.com/nosana-ci/nosana-programs">nosana-programs</a></b> (🥉11 ·  ⭐ 110 · ➕) - Nosana Program Library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/gnosis/ido-contracts">ido-contracts</a></b> (🥉11 ·  ⭐ 110 · ➕) - Smart contracts for IDO usecase. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/grandpa-bridge-gadget">grandpa-bridge-gadget</a></b> (🥉11 ·  ⭐ 100 · ➕) - A Bridge Gadget to Grandpa Finality. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/filecoin-project/notary-governance">notary-governance</a></b> (🥉11 ·  ⭐ 95 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/near/stakewars-iii">stakewars-iii</a></b> (🥉11 ·  ⭐ 90 · 🐣) - Stake Wars: Episode 3 challenges and place to report.. <code>Unlicensed</code>
+- <b><a href="https://github.com/forta-network/forta-bot-examples">forta-bot-examples</a></b> (🥉11 ·  ⭐ 87 · ➕) - Example Forta Detection Bots. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/filecoin-project/filecoin-plus-large-datasets">filecoin-plus-large-datasets</a></b> (🥉11 ·  ⭐ 85 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/curvefi/curve-stablecoin-js">curve-stablecoin-js</a></b> (🥉11 ·  ⭐ 84 · 🐣) - JavaScript library for Curve Stablecoin. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/aleph-zero-foundation/AlephBFT">AlephBFT</a></b> (🥉11 ·  ⭐ 82 · ➕) - A rust implementation of Aleph Protocol. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/web3gamesofficial/web3games-blockchain">web3games-blockchain</a></b> (🥉11 ·  ⭐ 82 · ➕) - Web3Games blockchain network based on Substrate. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/radixdlt/community-scrypto-examples">community-scrypto-examples</a></b> (🥉11 ·  ⭐ 80 · ➕) - A place for the community to upload example Scrypto.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cowprotocol/contracts">cowprotocol/contracts</a></b> (🥉11 ·  ⭐ 80 · ➕) - Smart contracts for the Gnosis Protocol v2. <code>Unlicensed</code>
+- <b><a href="https://github.com/Bonfida/dex-v4">dex-v4</a></b> (🥉11 ·  ⭐ 80 · ➕) - Orderbook-based on-chain SPL token swap market. <code>Unlicensed</code>
+- <b><a href="https://github.com/internxt/drive-web">drive-web</a></b> (🥉11 ·  ⭐ 79 · ➕) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/1inch/farming">farming</a></b> (🥉11 ·  ⭐ 76 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/iotaledger/tips">iotaledger/tips</a></b> (🥉11 ·  ⭐ 74 · ➕) - Tangle Improvement Proposals for the IOTA technology.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ethereum/kzg-ceremony-sequencer">kzg-ceremony-sequencer</a></b> (🥉11 ·  ⭐ 71 · 🐣) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/citycoins/contracts">citycoins/contracts</a></b> (🥉11 ·  ⭐ 70 · ➕) - CityCoins give communities the power to improve and.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/makerdao/spells-mainnet">spells-mainnet</a></b> (🥉11 ·  ⭐ 67 · ➕) - Staging repo for MakerDAO weekly executive spells. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/lukso-network/LIPs">lukso-network/LIPs</a></b> (🥉11 ·  ⭐ 65 · ➕) - LUKSO Improvement Proposals. Repository for the LUKSO.. <code>Unlicensed</code>
+- <b><a href="https://github.com/bnb-chain/bnb-chain.github.io">bnb-chain.github.io</a></b> (🥉11 ·  ⭐ 60 · ➕) - The official documentation for BNB Chain. <code>Unlicensed</code>
+- <b><a href="https://github.com/internxt/drive-server">drive-server</a></b> (🥉11 ·  ⭐ 59 · ➕) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/UniqueNetwork/marketplace-docker">marketplace-docker</a></b> (🥉11 ·  ⭐ 59 · ➕) - Whitelabel NFT marketplace by Unique Network. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/filecoin-project/rust-gpu-tools">rust-gpu-tools</a></b> (🥉11 ·  ⭐ 57 · ➕) - Rust tools for OpenCL and GPU management. <code>Unlicensed</code>
+- <b><a href="https://github.com/NaturalSelectionLabs/Cheers">Cheers</a></b> (🥉11 ·  ⭐ 56 · ➕) - Your Web3 in one shot. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/Kucoin/kucoin-futures-python-sdk">kucoin-futures-python-sdk</a></b> (🥉11 ·  ⭐ 55 · 💤) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/qubernetes">qubernetes</a></b> (🥉11 ·  ⭐ 52 · 💤) - Quorum on Kubernetes. <code>Unlicensed</code>
+- <b><a href="https://github.com/terra-money/cosmwasm-contracts">cosmwasm-contracts</a></b> (🥉11 ·  ⭐ 52 · 💤) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/maticnetwork/polygon-token-list">polygon-token-list</a></b> (🥉11 ·  ⭐ 52 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/metaplex-foundation/js-examples">js-examples</a></b> (🥉11 ·  ⭐ 52 · ➕) - Examples and Starter Kits using the new JS SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/handel">handel</a></b> (🥉11 ·  ⭐ 51 · 💀) - Multi-Signature Aggregation in a Large Byzantine Committees. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/terra-money/finder">finder</a></b> (🥉11 ·  ⭐ 50 · ➕) - The Terra Finder is a tool to search through blocks, transactions, and.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/osmosis-labs/assetlists">assetlists</a></b> (🥉11 ·  ⭐ 50 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/dfinity/motoko-playground">motoko-playground</a></b> (🥉11 ·  ⭐ 49 · ➕) - Motoko playground. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/team-exor/eiquidus">eiquidus</a></b> (🥉11 ·  ⭐ 49 · ➕) - Feature-rich open-source altcoin block explorer. Regular Updates ~.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/metaplex-foundation/amman">amman</a></b> (🥉11 ·  ⭐ 49 · ➕) - A modern mandatory toolbelt to help test solana SDK libraries and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/okcashpro/ok-blockchain">ok-blockchain</a></b> (🥉11 ·  ⭐ 47 · ➕) - 1 Click Instant Sync | Latest copy of the OK Blockchain Okcash. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/LooksRare/contracts-exchange-v1">contracts-exchange-v1</a></b> (🥉11 ·  ⭐ 47 · ➕) - LooksRare exchange contracts (v1). <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/etclabscore/go-ethereum">etclabscore/go-ethereum</a></b> (🥉11 ·  ⭐ 46 · 💀) - DEPRECATED Classic-Geth implementation. Please see.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/metaplex-foundation/shank">shank</a></b> (🥉11 ·  ⭐ 46 · ➕) - Extracts IDL from Solana Rust contracts. <code>Unlicensed</code>
+- <b><a href="https://github.com/graphprotocol/ipfs-sync">ipfs-sync</a></b> (🥉11 ·  ⭐ 45 · 💀) - Script to sync files from one IPFS node to another. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/fuseio/fuse-network">fuse-network</a></b> (🥉11 ·  ⭐ 44 · ➕) - Fuse network engine; Contains instructions to connect as a node. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/AstarNetwork/astar-frame">astar-frame</a></b> (🥉11 ·  ⭐ 44 · ➕) - Core frame modules for Astar & Shiden network. <code>Unlicensed</code>
+- <b><a href="https://github.com/pooltogether/pooltogether-community-ui">pooltogether-community-ui</a></b> (🥉11 ·  ⭐ 44 · ➕) - UI to use when creating your own custom pools, prize.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/aptos-labs/explorer">aptos-labs/explorer</a></b> (🥉11 ·  ⭐ 44 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/dfinity/ICRC-1">ICRC-1</a></b> (🥉11 ·  ⭐ 43 · ➕) - A fungible token standard developed by the Ledger & Tokenization.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/rigelprotocol/SmartswapDappV2">SmartswapDappV2</a></b> (🥉11 ·  ⭐ 43 · ➕) - Smartswap is a multinetwork decentralized exchange (DEX).. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/yieldprotocol/yieldspace-v2-DEPRECATED">yieldspace-v2-DEPRECATED</a></b> (🥉11 ·  ⭐ 42 · 💤) - YieldSpace v2. <code>Unlicensed</code>
+- <b><a href="https://github.com/identity-com/on-chain-identity-gateway">on-chain-identity-gateway</a></b> (🥉11 ·  ⭐ 42 · ➕) - Identity.coms on-chain gateway framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/CosmosContracts/docs">CosmosContracts/docs</a></b> (🥉11 ·  ⭐ 41 · ➕) - Documentation - Juno. <code>Unlicensed</code>
+- <b><a href="https://github.com/tronprotocol/grpc-gateway">grpc-gateway</a></b> (🥉11 ·  ⭐ 40 · 💀) - gRPC to JSON proxy generator following the gRPC HTTP spec. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/axelarnetwork/axelarate-community">axelarate-community</a></b> (🥉11 ·  ⭐ 40 · ➕) - Tools to join the axelar network. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/near/near-lake-framework-rs">near-lake-framework-rs</a></b> (🥉11 ·  ⭐ 39 · ➕) - Library to connect to the NEAR Lake S3 and stream the.. <code>Unlicensed</code>
+- <b><a href="https://github.com/OpenZeppelin/docs.openzeppelin.com">docs.openzeppelin.com</a></b> (🥉11 ·  ⭐ 38 · ➕) - Source for the OpenZeppelin documentation site. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/contracts-ui">contracts-ui</a></b> (🥉11 ·  ⭐ 38 · ➕) - Web application for deploying wasm smart contracts on.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/poanetwork/blockscout-terraform">blockscout-terraform</a></b> (🥉11 ·  ⭐ 38 · 💀) - An automation framework for spinning up cloud.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/thales-markets/contracts">thales-markets/contracts</a></b> (🥉11 ·  ⭐ 38 · ➕) - Solidity contracts for Thales Markets. <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/kubernetes-action">kubernetes-action</a></b> (🥉11 ·  ⭐ 37 · 💀) - GitHub Action to run kubectl. <code>Unlicensed</code>
+- <b><a href="https://github.com/oxen-io/session-pysogs">session-pysogs</a></b> (🥉11 ·  ⭐ 37 · ➕) - Python implementation of the Session open group server. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/energywebfoundation/ew-did-registry">ew-did-registry</a></b> (🥉11 ·  ⭐ 36 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Idle-Labs/idle-tranches">idle-tranches</a></b> (🥉11 ·  ⭐ 36 · ➕) - Idle Perpertual Yield Tranches contract implementation. <code>Unlicensed</code>
+- <b><a href="https://github.com/rsksmart/mock-web3-provider">mock-web3-provider</a></b> (🥉11 ·  ⭐ 36 · ➕) - A mock web3 provider for Cypress built in Cyprus. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ajuna-network/SubstrateNetApi">SubstrateNetApi</a></b> (🥉11 ·  ⭐ 36 · 💀) - Just another Substrate .NET API. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/dfinity/certified-assets">certified-assets</a></b> (🥉11 ·  ⭐ 35 · ➕) - A certified assets canister written in Rust. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/kadena-io/kadenaswap">kadenaswap</a></b> (🥉11 ·  ⭐ 35 · 💀) - Kadenaswap, a multi-protocol, scalable DEX. <code>Unlicensed</code>
+- <b><a href="https://github.com/radicle-dev/drips-contracts">drips-contracts</a></b> (🥉11 ·  ⭐ 35 · ➕) - Drips hub smart contracts. <code>Unlicensed</code>
+- <b><a href="https://github.com/XinFinOrg/XinFin-Node">XinFin-Node</a></b> (🥉11 ·  ⭐ 34 · ➕) - Setup XinFin Masternode using Docker. <code>Unlicensed</code>
+- <b><a href="https://github.com/gnosis/verify-on-etherscan">verify-on-etherscan</a></b> (🥉11 ·  ⭐ 34 · 💀) - Automates verification on etherscan.io of ethereum.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/letheanVPN/lthn-app-vpn">lthn-app-vpn</a></b> (🥉11 ·  ⭐ 34 · ➕) - Client/Server dVPN. <code><a href="https://tldrlegal.com/search?q=EUPL-1.2">EUPL-1.2</a></code>
+- <b><a href="https://github.com/ConsenSys/rimble-app-demo">rimble-app-demo</a></b> (🥉11 ·  ⭐ 33 · 💀) - React Ethereum dApp demonstrating onboarding and transaction.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/makerdao/dss-interfaces">dss-interfaces</a></b> (🥉11 ·  ⭐ 33 · ➕) - Abstract developer interfaces to the Dai Stablecoin.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/CosmosContracts/junoswap-asset-list">junoswap-asset-list</a></b> (🥉11 ·  ⭐ 33 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/sushiswap/miso">miso</a></b> (🥉11 ·  ⭐ 32 · 💤) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ava-labs/avalanche-postman-collection">avalanche-postman-collection</a></b> (🥉11 ·  ⭐ 31 · 💤) - Postman collection for Avalanche. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/kadena-io/chainweb-miner">chainweb-miner</a></b> (🥉11 ·  ⭐ 31 · 💀) - Official mining software for the Kadena Public Blockchain. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/anyswap/Anyswap-MPCNode">Anyswap-MPCNode</a></b> (🥉11 ·  ⭐ 31 · 💤) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/radicle-dev/radicle-client-services">radicle-client-services</a></b> (🥉11 ·  ⭐ 31 · ➕) - Services backing the Radicle client interfaces. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/numbersprotocol/nit">nit</a></b> (🥉10 ·  ⭐ 4.7K · ➕) - Git of Web3 assets. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/dethcrypto/dethcode">dethcode</a></b> (🥉10 ·  ⭐ 1.2K · ➕) - View source of deployed Ethereum contracts in VSCode. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/blockies">blockies</a></b> (🥉10 ·  ⭐ 370 · 💀) - 1k library that generates blocky identicons. <code>Unlicensed</code>
+- <b><a href="https://github.com/sudoswap/lssvm">lssvm</a></b> (🥉10 ·  ⭐ 250 · ➕) - sudoAMM Protocol. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/Quillhash/QuillAudit_Reports">QuillAudit_Reports</a></b> (🥉10 ·  ⭐ 230 · ➕) - QuillAudits Smart Contracts, deFi, NFT, tokens,Dao ,.. <code>Unlicensed</code>
+- <b><a href="https://github.com/hop-protocol/contracts">hop-protocol/contracts</a></b> (🥉10 ·  ⭐ 190 · 💤) - Hop Protocol v1 smart contracts. <code>Unlicensed</code>
+- <b><a href="https://github.com/UniqueNetwork/substrapunks">substrapunks</a></b> (🥉10 ·  ⭐ 180 · 💀) - Substrate based remake of CryptoPunks game. <code>Unlicensed</code>
+- <b><a href="https://github.com/smartcontractkit/foundry-starter-kit">foundry-starter-kit</a></b> (🥉10 ·  ⭐ 180 · 🐣) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/FairCrypto/XEN-crypto">XEN-crypto</a></b> (🥉10 ·  ⭐ 170 · 🐣) - XEN Crypto. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/solendprotocol/liquidator">solendprotocol/liquidator</a></b> (🥉10 ·  ⭐ 170 · ➕) - open source version of a liquidation bot running.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/maple-labs/revenue-distribution-token">revenue-distribution-token</a></b> (🥉10 ·  ⭐ 150 · 💤) - Token to distribute aggregated vested earnings of any.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/portto/aptos-go-sdk">aptos-go-sdk</a></b> (🥉10 ·  ⭐ 130 · 🐣) - Aptos (@aptos-labs) Golang SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/XRPLF/XRPL-Standards">XRPL-Standards</a></b> (🥉10 ·  ⭐ 130 · 💀) - XRP(L) community defined Standards / Drafts & discussions, to.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/xcm-format">xcm-format</a></b> (🥉10 ·  ⭐ 130 · ➕) - Polkadot Cross Consensus-system Message format. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/DODOEX/contractV2">contractV2</a></b> (🥉10 ·  ⭐ 120 · ➕) - Smart contracts for DODOEX V2. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/status-im/nim-stew">nim-stew</a></b> (🥉10 ·  ⭐ 110 · ➕) - stew is collection of utilities, std library extensions and.. <code>Unlicensed</code>
+- <b><a href="https://github.com/abyssfinance/abyss-daico">abyss-daico</a></b> (🥉10 ·  ⭐ 100 · 💀) - DAICO is an innovative fundraising model that merges some of the.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Sukhavati-Labs/sukhavati-blockchain">sukhavati-blockchain</a></b> (🥉10 ·  ⭐ 97 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Concordium/Testnet4-Challenges">Testnet4-Challenges</a></b> (🥉10 ·  ⭐ 95 · 💀) -  <code><a href="http://bit.ly/3mSooSG">CC-BY-SA-4.0</a></code>
+- <b><a href="https://github.com/status-im/nim-faststreams">nim-faststreams</a></b> (🥉10 ·  ⭐ 93 · ➕) - Nearly zero-overhead input/output streams for Nim. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/terra-money/classic-mainnet">classic-mainnet</a></b> (🥉10 ·  ⭐ 89 · 💤) - Resources and instructions for Terra & Columbus.. <code>Unlicensed</code>
+- <b><a href="https://github.com/solana-labs/explorer">solana-labs/explorer</a></b> (🥉10 ·  ⭐ 86 · 💀) - Explorer for Solana clusters. <code>Unlicensed</code>
+- <b><a href="https://github.com/Developer-DAO/DAO-job-board">DAO-job-board</a></b> (🥉10 ·  ⭐ 81 · 💤) - A job board connecting DAOs with talent. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/high-assurance-legacy">high-assurance-legacy</a></b> (🥉10 ·  ⭐ 80 · 💤) - Legacy code connected to the high-assurance.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethereum/kzg-ceremony-specs">kzg-ceremony-specs</a></b> (🥉10 ·  ⭐ 74 · ➕) - Specs for Ethereums KZG Powers of Tau Ceremony. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/BendDAO/bend-lending-protocol">bend-lending-protocol</a></b> (🥉10 ·  ⭐ 74 · ➕) - BendDAO Lending Protocol for Web3 Data Liquidity. <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/docs">ton-blockchain/docs</a></b> (🥉10 ·  ⭐ 72 · ➕) - TON documentation. <code>Unlicensed</code>
+- <b><a href="https://github.com/Uniswap/routing-api">routing-api</a></b> (🥉10 ·  ⭐ 71 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/solendprotocol/solana-program-library">solendprotocol/solana-program-library</a></b> (🥉10 ·  ⭐ 69 · ➕) - Solend main lending program. <code>Unlicensed</code>
+- <b><a href="https://github.com/Kucoin/kucoin-java-sdk">kucoin-java-sdk</a></b> (🥉10 ·  ⭐ 69 · 💤) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/UniqueNetwork/nft-workshop">nft-workshop</a></b> (🥉10 ·  ⭐ 68 · ➕) - Create NFT collection in under one hour. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/synapsecns/synapse-contracts">synapse-contracts</a></b> (🥉10 ·  ⭐ 66 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/maticnetwork/launch">launch</a></b> (🥉10 ·  ⭐ 63 · ➕) - Matic network mainnet v1 launch. <code>Unlicensed</code>
+- <b><a href="https://github.com/harmony-one/bounties">harmony-one/bounties</a></b> (🥉10 ·  ⭐ 62 · 💤) - Bounty program is to help the community take part in.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/maple-labs/erc20">erc20</a></b> (🥉10 ·  ⭐ 61 · ➕) - Maple implementation of the ERC-20 standard. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/nymtech/sphinx">sphinx</a></b> (🥉10 ·  ⭐ 61 · ➕) - A Sphinx implementation in Rust. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/metaplex-foundation/candy-machine-ui">candy-machine-ui</a></b> (🥉10 ·  ⭐ 61 · ➕) - Reference minting UI implementation for the Metaplex.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/thundercore/referral-solidity">referral-solidity</a></b> (🥉10 ·  ⭐ 60 · 💀) - A Solidity libraries for building multiple-level.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Shardeum/shardeum-website">shardeum-website</a></b> (🥉10 ·  ⭐ 60 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/anyswap/CrossChain-Router">CrossChain-Router</a></b> (🥉10 ·  ⭐ 58 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Internet-of-People/mercury-rust">mercury-rust</a></b> (🥉10 ·  ⭐ 57 · 💀) - A distributed network with a unique identity and networking.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Gravity-Bridge/Gravity-Docs">Gravity-Docs</a></b> (🥉10 ·  ⭐ 54 · ➕) - Genesis files and Documentation for the Gravity Bridge.. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/cargo-unleash">cargo-unleash</a></b> (🥉10 ·  ⭐ 51 · ➕) - cargo release automatisation tooling for massiv mono-.. <code>Unlicensed</code>
+- <b><a href="https://github.com/iotaledger/one-click-tangle">one-click-tangle</a></b> (🥉10 ·  ⭐ 50 · 💤) - One Click Tangle intends to make lives easier to IOTA.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/helium/mappers">mappers</a></b> (🥉10 ·  ⭐ 49 · ➕) - Mappers Frontend and API. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/terra-money/classic-testnet">classic-testnet</a></b> (🥉10 ·  ⭐ 46 · 💤) - Configuration files for Terra testnet releases. <code>Unlicensed</code>
+- <b><a href="https://github.com/0xProject/0x-api-starter-guide-code">0x-api-starter-guide-code</a></b> (🥉10 ·  ⭐ 46 · ➕) - Filling 0x orders via a contract with 0x api. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/uinb/fusotao">fusotao</a></b> (🥉10 ·  ⭐ 46 · ➕) - Fusotao Protocol over substrate & octopus. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/Instadapp/flashloan-aggregator">flashloan-aggregator</a></b> (🥉10 ·  ⭐ 45 · ➕) - Flashloan Aggregator on all major chains. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/tonlabs/sdk-samples">sdk-samples</a></b> (🥉10 ·  ⭐ 44 · ➕) - EVER SDK samples. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/iotaledger/cli-wallet">cli-wallet</a></b> (🥉10 ·  ⭐ 41 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/tetu-io/tetu-contracts">tetu-contracts</a></b> (🥉10 ·  ⭐ 41 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/1inch/limit-order-protocol-utils">limit-order-protocol-utils</a></b> (🥉10 ·  ⭐ 39 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Lamden/clove">clove</a></b> (🥉10 ·  ⭐ 39 · 💀) - Exchange cryptocurrencies in a trustless manner using atomic swaps and.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/saber-hq/anchor-gen">anchor-gen</a></b> (🥉10 ·  ⭐ 38 · ➕) - Generates an Anchor CPI crate from a JSON IDL. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/makerdao/spells-goerli">spells-goerli</a></b> (🥉10 ·  ⭐ 37 · ➕) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/deso-protocol/deso-workspace">deso-workspace</a></b> (🥉10 ·  ⭐ 37 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/CosmosContracts/mainnet">CosmosContracts/mainnet</a></b> (🥉10 ·  ⭐ 37 · ➕) - Juno mainnet information. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ApeSwapFinance/apeswap-dex">apeswap-dex</a></b> (🥉10 ·  ⭐ 37 · 💀) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/raid-guild/quiver">quiver</a></b> (🥉10 ·  ⭐ 37 · 💤) - React Hooks for integrating Smart Contracts on Ethereum. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ethersphere/bzzaar-contracts">bzzaar-contracts</a></b> (🥉10 ·  ⭐ 36 · 💀) -  <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/ApeSwapFinance/apeswap-api">apeswap-api</a></b> (🥉10 ·  ⭐ 36 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/akropolisio/web3-wallets-kit">web3-wallets-kit</a></b> (🥉10 ·  ⭐ 36 · 💤) - Package for connecting with Ethereum wallets for dApp. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/overview/mime-types">mime-types</a></b> (🥉10 ·  ⭐ 36 · ➕) - Java library to detect files MIME types. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/harmony-one/horizon">horizon</a></b> (🥉10 ·  ⭐ 35 · 💤) - Horizon - a trustless harmony to ethereum bridge. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Fantom-foundation/Fantom_ClientJS_Utils">Fantom_ClientJS_Utils</a></b> (🥉10 ·  ⭐ 35 · 💀) - JS library for simplified work with specific tools.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/makerdao/dss-exec-lib">dss-exec-lib</a></b> (🥉10 ·  ⭐ 35 · ➕) - DSS Executive Spellcrafting Library Contracts. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/stellar/starlight">starlight</a></b> (🥉10 ·  ⭐ 34 · 💤) - Layer 2 payment channel protocol for the Stellar network. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/pantos-io/ethrelay">ethrelay</a></b> (🥉10 ·  ⭐ 34 · 💤) - Ethereum smart contracts that enable the verification of transactions.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/hypersign-protocol/networks">networks</a></b> (🥉10 ·  ⭐ 34 · 🐣) - Genesis and Peers information of Testnet and Mainnet chains. <code>Unlicensed</code>
+- <b><a href="https://github.com/pooltogether/pooltogether-pool-builder-ui">pooltogether-pool-builder-ui</a></b> (🥉10 ·  ⭐ 34 · 💀) - UI to easily build new PoolTogether pools. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/PeggyJV/ocular">ocular</a></b> (🥉10 ·  ⭐ 34 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/near/near-lake-indexer">near-lake-indexer</a></b> (🥉10 ·  ⭐ 33 · ➕) - Watch NEAR network and store all the events as JSON.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/filecoin-project/blstrs">blstrs</a></b> (🥉10 ·  ⭐ 33 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Chia-Network/chips">chips</a></b> (🥉10 ·  ⭐ 33 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/vitelabs/vite.org">vite.org</a></b> (🥉10 ·  ⭐ 33 · ➕) - The Official Website of Vite - https://vite.org. <code>Unlicensed</code>
+- <b><a href="https://github.com/harmony-one/onebtc">onebtc</a></b> (🥉10 ·  ⭐ 32 · ➕) - Trustless Bitcoin on Harmony. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/aionnetwork/aionr">aionr</a></b> (🥉10 ·  ⭐ 32 · 💀) - Aion Network - Rust Implementation. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Decentr-net/decentr">decentr</a></b> (🥉10 ·  ⭐ 32 · ➕) - Decentr blockchain. <code>Unlicensed</code>
+- <b><a href="https://github.com/nation3/app">nation3/app</a></b> (🥉10 ·  ⭐ 32 · ➕) - Nation3 citizen app. <code>Unlicensed</code>
+- <b><a href="https://github.com/Hector-Network/hector-contracts">hector-contracts</a></b> (🥉10 ·  ⭐ 32 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/iost-official/iost-extension">iost-extension</a></b> (🥉10 ·  ⭐ 31 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/aragon/staking">aragon/staking</a></b> (🥉10 ·  ⭐ 31 · 💀) - Staking app. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/anyswap/anyswap-crosschain">anyswap-crosschain</a></b> (🥉10 ·  ⭐ 31 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ProtonProtocol/hyperion-api">hyperion-api</a></b> (🥉10 ·  ⭐ 31 · ➕) - Hyperion History HTTP API. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/CreamFi/compound-protocol">CreamFi/compound-protocol</a></b> (🥉10 ·  ⭐ 31 · 💤) - The Compound On-Chain Protocol. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/tezos/tezos">tezos</a></b> (🥉9 ·  ⭐ 1.5K · 💤) - Mirror of the release branches for Tezos, a self-amending.. <code>Unlicensed</code>
+- <b><a href="https://github.com/github/dev">github/dev</a></b> (🥉9 ·  ⭐ 820 · 💤) - Press the . key on any repo. <code>Unlicensed</code>
+- <b><a href="https://github.com/Developer-DAO/resources">Developer-DAO/resources</a></b> (🥉9 ·  ⭐ 420 · ➕) - A collection of useful resources for Developer DAO.. <code>Unlicensed</code>
+- <b><a href="https://github.com/JoinColony/awesome-web3">awesome-web3</a></b> (🥉9 ·  ⭐ 340 · ➕) - A curated list of tools, libs and resources to help you build.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/github/MVG">MVG</a></b> (🥉9 ·  ⭐ 340 · ➕) - MVG = Minimum Viable Governance. <code><a href="https://tldrlegal.com/search?q=CC-BY-4.0">CC-BY-4.0</a></code>
+- <b><a href="https://github.com/ethereum/kzg-ceremony">kzg-ceremony</a></b> (🥉9 ·  ⭐ 340 · ➕) - Resources and documentation related to the planned.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/defi-score">defi-score</a></b> (🥉9 ·  ⭐ 260 · 💀) - DeFi Score: An open framework for evaluating DeFi protocols. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/annotated-spec">annotated-spec</a></b> (🥉9 ·  ⭐ 250 · 💤) - Vitaliks annotated eth2 spec. Not intended to be the.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Wonderland-Money/wonderland-frontend">wonderland-frontend</a></b> (🥉9 ·  ⭐ 220 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/lobster-challenge">lobster-challenge</a></b> (🥉9 ·  ⭐ 180 · 💀) - Simple Plutus contract to help give Charles stuffed.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/filecoin-project/fvm-specs">fvm-specs</a></b> (🥉9 ·  ⭐ 170 · ➕) - home of the FVM (Filecoin Virtual Machine) project. <code>Unlicensed</code>
+- <b><a href="https://github.com/ZigZagExchange/market-maker">market-maker</a></b> (🥉9 ·  ⭐ 160 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/axieinfinity/ronin-smart-contracts">ronin-smart-contracts</a></b> (🥉9 ·  ⭐ 150 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/act">act</a></b> (🥉9 ·  ⭐ 140 · ➕) - Smart contract specification language. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/IPILabs/shorter-v1">shorter-v1</a></b> (🥉9 ·  ⭐ 130 · ➕) - Shorter Finance is a truly 100% decentralized.. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/symphony-2">symphony-2</a></b> (🥉9 ·  ⭐ 120 · 💀) - Immersive 3D Blockchain Explorer. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/smartcontractkit/chainlink-brownie-contracts">chainlink-brownie-contracts</a></b> (🥉9 ·  ⭐ 120 · ➕) - A repository for automatically using the latest.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Adamant-im/adamant-tradebot">adamant-tradebot</a></b> (🥉9 ·  ⭐ 110 · ➕) - Free market-making software for cryptocurrency.. <code>Unlicensed</code>
+- <b><a href="https://github.com/HashEx/abiencoder">abiencoder</a></b> (🥉9 ·  ⭐ 100 · ➕) - HashEx ABI Encoder. <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/wallet-android">wallet-android</a></b> (🥉9 ·  ⭐ 99 · ➕) - Standard wallet for Android. <code><a href="http://bit.ly/2KucAZR">GPL-2.0</a></code>
+- <b><a href="https://github.com/IBAX-io/documentation">IBAX-io/documentation</a></b> (🥉9 ·  ⭐ 99 · ➕) - IBAX Documentation. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/substrate-debug-kit">substrate-debug-kit</a></b> (🥉9 ·  ⭐ 96 · 💀) - A collection of debug tools, scripts and libraries on.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/axelarnetwork/tofn">tofn</a></b> (🥉9 ·  ⭐ 94 · 💀) - A threshold cryptography library in Rust. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/makerdao/starknet-dai-bridge">starknet-dai-bridge</a></b> (🥉9 ·  ⭐ 92 · ➕) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/Fantom-foundation/Artion-Contracts">Artion-Contracts</a></b> (🥉9 ·  ⭐ 91 · 💀) - Smart contracts for Fantom Artion Marketplace. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ensdomains/offchain-resolver">offchain-resolver</a></b> (🥉9 ·  ⭐ 89 · 💤) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/bancorprotocol/contracts-v3">contracts-v3</a></b> (🥉9 ·  ⭐ 87 · ➕) - Bancor is a decentralized trading and yield protocol... <code>Unlicensed</code>
+- <b><a href="https://github.com/euler-xyz/euler-contracts">euler-contracts</a></b> (🥉9 ·  ⭐ 87 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/hop-protocol/hop-airdrop">hop-airdrop</a></b> (🥉9 ·  ⭐ 87 · 💤) - Hop Airdrop distribution. <code>Unlicensed</code>
+- <b><a href="https://github.com/filecoin-project/fevm-hardhat-kit">fevm-hardhat-kit</a></b> (🥉9 ·  ⭐ 86 · 🐣) - A starter hardhat project for developing, deploying,.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Uniswap/governance-seatbelt">governance-seatbelt</a></b> (🥉9 ·  ⭐ 82 · ➕) - Make governance safer. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/TP-Lab/networklist-org">networklist-org</a></b> (🥉9 ·  ⭐ 82 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/balancer-labs/frontend-v1">frontend-v1</a></b> (🥉9 ·  ⭐ 74 · ➕) - V1 Pool Management. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Fantom-foundation/Artion-Client">Artion-Client</a></b> (🥉9 ·  ⭐ 73 · 💤) - Client app for Artion, a global NFT marketplace on Fantom.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/fei-protocol/tribe-turbo">tribe-turbo</a></b> (🥉9 ·  ⭐ 73 · 💤) - Fuse liquidity accelerator for friends of the Tribe. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/ConsenSys/gpact">gpact</a></b> (🥉9 ·  ⭐ 71 · ➕) - General Purpose Atomic Crosschain Transaction Protocol. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/aave/protocol-subgraphs">protocol-subgraphs</a></b> (🥉9 ·  ⭐ 70 · ➕) - The code of Aave protocol subgraphs. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/canvas">canvas</a></b> (🥉9 ·  ⭐ 69 · 💤) - Node implementation for Canvas a Substrate parachain for smart.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/OpenLeverageDev/openleverage-contracts">openleverage-contracts</a></b> (🥉9 ·  ⭐ 68 · ➕) - OpenLeverage Smart Contracts, including lending.. <code>Unlicensed</code>
+- <b><a href="https://github.com/EOSIO/eosio-reference-ios-authenticator-app">eosio-reference-ios-authenticator-app</a></b> (🥉9 ·  ⭐ 67 · 💀) - iOS reference app demonstrating inter-application.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/w3f/staking-rewards-collector">staking-rewards-collector</a></b> (🥉9 ·  ⭐ 66 · ➕) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/iotaledger/IOTA-2.0-Research-Specifications">IOTA-2.0-Research-Specifications</a></b> (🥉9 ·  ⭐ 61 · ➕) - This is the repository of the IOTA 2.0 Research.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Uniswap/hardhat-v3-deploy">hardhat-v3-deploy</a></b> (🥉9 ·  ⭐ 60 · 💤) - Hardhat plugin for Uniswap V3 deployment. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Shard-Labs/starknet-hardhat-example">starknet-hardhat-example</a></b> (🥉9 ·  ⭐ 60 · ➕) - Examples of how Starknet Hardhat plugin can be used. <code>Unlicensed</code>
+- <b><a href="https://github.com/celestiaorg/networks">celestiaorg/networks</a></b> (🥉9 ·  ⭐ 59 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/terra-money/mantlemint">mantlemint</a></b> (🥉9 ·  ⭐ 58 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/helium/longfi-arduino">longfi-arduino</a></b> (🥉9 ·  ⭐ 58 · 💀) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/iotaledger/spark-wallet">spark-wallet</a></b> (🥉9 ·  ⭐ 56 · 💀) - A low-security wallet intended for short-term use and to.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereumjs/ultralight">ultralight</a></b> (🥉9 ·  ⭐ 55 · ➕) - Ethereum Portal Network TypeScript implementation. <code>Unlicensed</code>
+- <b><a href="https://github.com/curvefi/curve-factory">curve-factory</a></b> (🥉9 ·  ⭐ 55 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/status-im/nim-graphql">nim-graphql</a></b> (🥉9 ·  ⭐ 55 · ➕) - Nim implementation of GraphQL with sugar and steroids. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/vision-consensus/visionweb">visionweb</a></b> (🥉9 ·  ⭐ 54 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/helium/console-decoders">console-decoders</a></b> (🥉9 ·  ⭐ 53 · ➕) - Payload decoder functions for console. <code>Unlicensed</code>
+- <b><a href="https://github.com/tornadocash/tornado-classic-ui">tornado-classic-ui</a></b> (🥉9 ·  ⭐ 52 · ➕) - Tornado Cash Classic UI. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/quorum-tools">quorum-tools</a></b> (🥉9 ·  ⭐ 51 · 💤) - Tools for running Quorum clusters and integration tests. <code>Unlicensed</code>
+- <b><a href="https://github.com/etclabscore/open-etc-pool">open-etc-pool</a></b> (🥉9 ·  ⭐ 51 · 💀) - Open Ethereum Mining Pool. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Railgun-Privacy/contract">Railgun-Privacy/contract</a></b> (🥉9 ·  ⭐ 51 · ➕) - Railgun Contracts. <code>Unlicensed</code>
+- <b><a href="https://github.com/bnb-chain/python-sdk">python-sdk</a></b> (🥉9 ·  ⭐ 50 · 💤) - BNB Beacon Chain DEX API python implementation for automated trading. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/paritytech/diener">diener</a></b> (🥉9 ·  ⭐ 49 · ➕) - Diener - dependency diener is a tool for easily changing.. <code>Unlicensed</code>
+- <b><a href="https://github.com/NaturalSelectionLabs/RSS3-SDK-for-JavaScript">RSS3-SDK-for-JavaScript</a></b> (🥉9 ·  ⭐ 49 · 💤) - DEPRECATED. <code>Unlicensed</code>
+- <b><a href="https://github.com/hermeznetwork/circuits">circuits</a></b> (🥉9 ·  ⭐ 48 · 💀) - Implements hermez network zk-Snarks circuits. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/near/near-api-py">near-api-py</a></b> (🥉9 ·  ⭐ 47 · ➕) - Python API to interact with NEAR via RPC API. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/gitcoinco/passport-sdk">passport-sdk</a></b> (🥉9 ·  ⭐ 47 · ➕) - The Gitcoin Passport SDK is comprised of a set of.. <code>Unlicensed</code>
+- <b><a href="https://github.com/balancer-labs/balpy">balpy</a></b> (🥉9 ·  ⭐ 47 · ➕) - Tools for interacting with Balancer Protocol V2 in Python. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ensdomains/docs">ensdomains/docs</a></b> (🥉9 ·  ⭐ 45 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/connext/xapp-starter">xapp-starter</a></b> (🥉9 ·  ⭐ 45 · ➕) - Short and sweet examples of xapps (crosschain applications).. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/loomnetwork/EthDeploy">EthDeploy</a></b> (🥉9 ·  ⭐ 44 · 💀) - Ethdeploy is a platform for spinning up cloud based blockchains... <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/tempus-finance/fixed-income-protocol">fixed-income-protocol</a></b> (🥉9 ·  ⭐ 44 · ➕) - Smart contracts of Tempus Fixed Income protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/celestiaorg/celestia-specs">celestia-specs</a></b> (🥉9 ·  ⭐ 44 · ➕) - Celestia Specifications. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/vechain/token-registry">token-registry</a></b> (🥉9 ·  ⭐ 43 · ➕) - Platform where you can submit the token. <code>Unlicensed</code>
+- <b><a href="https://github.com/MixinNetwork/tip">tip</a></b> (🥉9 ·  ⭐ 43 · ➕) - A decentralized key derivation protocol for simple passphrase. <code>Unlicensed</code>
+- <b><a href="https://github.com/holochain/syn">syn</a></b> (🥉9 ·  ⭐ 41 · ➕) - Generalized Holochain DNA and UI library for building real-time.. <code>Unlicensed</code>
+- <b><a href="https://github.com/identity-com/smart-contracts">identity-com/smart-contracts</a></b> (🥉9 ·  ⭐ 41 · 💀) - Smart Contracts for Identity.com. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/input-output-hk/nothunks">nothunks</a></b> (🥉9 ·  ⭐ 40 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/EOSIO/spec-repo">spec-repo</a></b> (🥉9 ·  ⭐ 40 · 💀) - EOSIO Specifications Repository. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/SaitoTech/saito-rust">saito-rust</a></b> (🥉9 ·  ⭐ 40 · 💤) - A high-performance (reference) implementation of Saito in.. <code>Unlicensed</code>
+- <b><a href="https://github.com/axelarnetwork/axelar-local-gmp-examples">axelar-local-gmp-examples</a></b> (🥉9 ·  ⭐ 40 · ➕) - Sample cross-chain dapps & contracts using the Axelar.. <code>Unlicensed</code>
+- <b><a href="https://github.com/alpaca-finance/alpaca-stablecoin">alpaca-stablecoin</a></b> (🥉9 ·  ⭐ 39 · ➕) - Smart Contracts for Alpaca Stablecoin. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/dfinity/bitcoin-developer-preview">bitcoin-developer-preview</a></b> (🥉9 ·  ⭐ 38 · 💤) - A preview of the integration between Bitcoin and the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ton-blockchain/minter-contract">minter-contract</a></b> (🥉9 ·  ⭐ 38 · ➕) - Jetton Deployer FunC Smart Contracts. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/pancakeswap/pancake-lottery-scheduler">pancake-lottery-scheduler</a></b> (🥉9 ·  ⭐ 37 · 💤) - Pancake Lottery scheduler. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/dfinity/invoice-canister">invoice-canister</a></b> (🥉9 ·  ⭐ 36 · ➕) - Providing an example and simplified experience for.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/gnosis/canonical-weth">canonical-weth</a></b> (🥉9 ·  ⭐ 36 · 💀) - Canonical WETH package (see.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/hermeznetwork/contracts">hermeznetwork/contracts</a></b> (🥉9 ·  ⭐ 36 · 💀) - Hermez network protocol smart contracts. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/hummingbot/streamlit-apps">streamlit-apps</a></b> (🥉9 ·  ⭐ 36 · ➕) - Market analysis for High Frequency Trading. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ConsenSys/quorum-cloud">quorum-cloud</a></b> (🥉9 ·  ⭐ 35 · 💤) - Deploy Quorum network in a cloud provider of choice. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/keep3r-network/keep3r-network-v2">keep3r-network-v2</a></b> (🥉9 ·  ⭐ 35 · ➕) - Core smart contracts for Keep3r Network v2. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/pancakeswap/token-list">pancakeswap/token-list</a></b> (🥉9 ·  ⭐ 34 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/celo-org/gitcoin">gitcoin</a></b> (🥉9 ·  ⭐ 34 · 💤) - A place to track gitcoin related issues, bounties and quests. <code>Unlicensed</code>
+- <b><a href="https://github.com/gnosis/cow-dex-solver">cow-dex-solver</a></b> (🥉9 ·  ⭐ 34 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ensdomains/name-wrapper">name-wrapper</a></b> (🥉9 ·  ⭐ 34 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/1Hive/xpollinate">xpollinate</a></b> (🥉9 ·  ⭐ 34 · 💀) - A bridge interface for seamless cross-chain swaps using Connext. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/urbit/urbit-webrtc">urbit-webrtc</a></b> (🥉9 ·  ⭐ 34 · 💤) - WebRTC integration for Urbit:.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/EtherOrcsOfficial/etherOrcs-contracts">etherOrcs-contracts</a></b> (🥉9 ·  ⭐ 34 · ➕) - The smart contract suite for EtherOrcs. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/zeta-chain/zetachain">zetachain</a></b> (🥉9 ·  ⭐ 34 · ➕) - ZetaChain monorepo. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Cryptodemonz-Github/cdz-staking">cdz-staking</a></b> (🥉9 ·  ⭐ 34 · 💤) - Cryptodemonz NFT Staking Contract. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/near/awesome-near">awesome-near</a></b> (🥉9 ·  ⭐ 33 · ➕) - Curated list of resources: examples, libraries, projects. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/smartcontractkit/ccip-read">ccip-read</a></b> (🥉9 ·  ⭐ 33 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/klaytn/kaikas-tutorial">kaikas-tutorial</a></b> (🥉9 ·  ⭐ 33 · ➕) - Kaikas tutorial repository to send Klaytns various types of.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/medibloc/nestjs-request-context">nestjs-request-context</a></b> (🥉9 ·  ⭐ 33 · 💤) - NestJS Request Context using AsyncLocalStorage. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/BarnBridge/BarnBridge-YieldFarming">BarnBridge-YieldFarming</a></b> (🥉9 ·  ⭐ 33 · 💀) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/AstarNetwork/plasmdocs">plasmdocs</a></b> (🥉9 ·  ⭐ 33 · 💀) - The general user documentation for Astar Network. <code>Unlicensed</code>
+- <b><a href="https://github.com/DemocracyEarth/old_dapp">old_dapp</a></b> (🥉9 ·  ⭐ 33 · 💀) - Liquid democracy smart contract implementation. <code>Unlicensed</code>
+- <b><a href="https://github.com/Dawn-Protocol/dawn-erc20-erc777">dawn-erc20-erc777</a></b> (🥉9 ·  ⭐ 33 · 💀) - Dawn token, staking and token swap smart contracts. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/tronprotocol/event-plugin">event-plugin</a></b> (🥉9 ·  ⭐ 32 · 💀) - Tron eventsubscribe plugin. <code>Unlicensed</code>
+- <b><a href="https://github.com/yearn/budget">budget</a></b> (🥉9 ·  ⭐ 32 · ➕) - yearn budget requests and audits. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/nervosnetwork/force-bridge-eth">force-bridge-eth</a></b> (🥉9 ·  ⭐ 32 · 💀) - Decentralized, trustless bridge between Ethereum and Nervos. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/immutable/imx-examples">imx-examples</a></b> (🥉9 ·  ⭐ 32 · ➕) - Open source ImmutableX Examples. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cartesi/descartes">descartes</a></b> (🥉9 ·  ⭐ 31 · 💀) - Descartes SDK. <code>Unlicensed</code>
+- <b><a href="https://github.com/enjin/enjin-csharp-sdk">enjin-csharp-sdk</a></b> (🥉9 ·  ⭐ 31 · ➕) - Enjin Platform SDK for C#. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/XinFinOrg/BlockDegree">BlockDegree</a></b> (🥉9 ·  ⭐ 31 · 💀) - Free Blockchain Course with Online Certification.. This.. <code>Unlicensed</code>
+- <b><a href="https://github.com/electroneum/electroneum-blockchain-explorer">electroneum-blockchain-explorer</a></b> (🥉9 ·  ⭐ 31 · ➕) -  <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/Arianee/ArianeeMaster">ArianeeMaster</a></b> (🥉9 ·  ⭐ 31 · ➕) - Smart contracts & tools for Arianee Protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/NEST-Protocol/NEST-PVM-V1.0">NEST-PVM-V1.0</a></b> (🥉9 ·  ⭐ 31 · 🐣) - Probability Virtual Machine (PVM) for NEST. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Banksea-Finance/banksea-finance-exchange">banksea-finance-exchange</a></b> (🥉9 ·  ⭐ 31 · 💀) - Banksea Finance Dapp. A decentralized NFT financial.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/NEST-Protocol/NEST-Oracle-V4.0">NEST-Oracle-V4.0</a></b> (🥉8 ·  ⭐ 390 · ➕) - The NEST Oracle Smart Contract 4.0 is a solidity smart.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/github/entitlements-app">entitlements-app</a></b> (🥉8 ·  ⭐ 360 · ➕) - The Ruby Gem that Powers Entitlements - GitHubs Identity.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/smartcontractkit/foundry-starter-kit-old">foundry-starter-kit-old</a></b> (🥉8 ·  ⭐ 210 · ➕) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/Sparkleloyalty/Sparkle-Token">Sparkle-Token</a></b> (🥉8 ·  ⭐ 160 · 💀) - Sparkle Peer to Peer Ecosystem Built on Ethereum. <code>Unlicensed</code>
+- <b><a href="https://github.com/golemfactory/awesome-golem">awesome-golem</a></b> (🥉8 ·  ⭐ 140 · 💤) - A community-curated list of awesome projects and resources.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/thematters/developer-resource">developer-resource</a></b> (🥉8 ·  ⭐ 130 · ➕) - Developer resource for Matters community. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/solana-labs/octane">octane</a></b> (🥉8 ·  ⭐ 120 · ➕) - Octane is a gasless transaction relayer for Solana. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/fei-protocol/ERC4626">ERC4626</a></b> (🥉8 ·  ⭐ 120 · 💤) - A repo for ERC4626 Interfaces and Utilities. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/smartcontractkit/solana-starter-kit">solana-starter-kit</a></b> (🥉8 ·  ⭐ 120 · ➕) - Example code for using Chainlink on Solana. <code>Unlicensed</code>
+- <b><a href="https://github.com/NFTX-project/nftx-protocol-v2">nftx-protocol-v2</a></b> (🥉8 ·  ⭐ 120 · ➕) - The new and improved NFTX v2 Protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/Blockstream/contracthashtool">contracthashtool</a></b> (🥉8 ·  ⭐ 91 · 💀) - A simple implementation of Pay-to-Contract-Hash. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/manifoldfinance/awesome-ethereum-finance">awesome-ethereum-finance</a></b> (🥉8 ·  ⭐ 83 · 💤) - Ethereum cutting edge applications, protocols,.. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/urbit/create-landscape-app">create-landscape-app</a></b> (🥉8 ·  ⭐ 81 · ➕) - Get started making a simple app for Landscape with a.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/token-contract">token-contract</a></b> (🥉8 ·  ⭐ 79 · ➕) - Fungible, Non-Fungible, Semi-Fungible Tokens Smart.. <code>Unlicensed</code>
+- <b><a href="https://github.com/cosmos/interchain-accounts-demo">interchain-accounts-demo</a></b> (🥉8 ·  ⭐ 77 · ➕) - ICA. <code>Unlicensed</code>
+- <b><a href="https://github.com/Nethereum/Nethereum.Templates.Metamask.Blazor">Nethereum.Templates.Metamask.Blazor</a></b> (🥉8 ·  ⭐ 73 · ➕) - Metamask + Nethereum + Blazor interop. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/status-im/nim-taskpools">nim-taskpools</a></b> (🥉8 ·  ⭐ 72 · ➕) - Lightweight, energy-efficient, easily auditable.. <code>Unlicensed</code>
+- <b><a href="https://github.com/yearn/itoken">itoken</a></b> (🥉8 ·  ⭐ 71 · 💀) - yToken wrappers for automated investment strategy tokenization. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Nethereum/Unity3dSampleTemplate">Unity3dSampleTemplate</a></b> (🥉8 ·  ⭐ 70 · ➕) - Unity3d sample template ti work with Nethereum. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/yieldprotocol/yield-liquidator-v2">yield-liquidator-v2</a></b> (🥉8 ·  ⭐ 69 · 💤) - Smart contract that allows to buy collateral from.. <code>Unlicensed</code>
+- <b><a href="https://github.com/matter-labs/hodor">hodor</a></b> (🥉8 ·  ⭐ 68 · 💀) - Open source implementation of zkSTARKs in pure Rust. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/KYVENetwork/kyve">kyve</a></b> (🥉8 ·  ⭐ 68 · 💀) - KYVE - A protocol for verified data-streams. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/plutus-use-cases">plutus-use-cases</a></b> (🥉8 ·  ⭐ 67 · 💀) - Plutus Use Cases. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/vechain/grant-program">vechain/grant-program</a></b> (🥉8 ·  ⭐ 66 · ➕) - VeChain Foundation General Grant Program. <code>Unlicensed</code>
+- <b><a href="https://github.com/holochain/happ-build-tutorial">happ-build-tutorial</a></b> (🥉8 ·  ⭐ 66 · ➕) - Tutorial on how to build hApp DNAs for Holochain RSM. <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/solidity-metrics">solidity-metrics</a></b> (🥉8 ·  ⭐ 65 · ➕) - Solidity Code Metrics. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/subport">subport</a></b> (🥉8 ·  ⭐ 65 · ➕) - Parity Substrate(-based) chains usage and development support. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/substrate-up">substrate-up</a></b> (🥉8 ·  ⭐ 65 · 💀) - Scripts for working with new Substrate projects. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/immutable/imx-starknet">imx-starknet</a></b> (🥉8 ·  ⭐ 65 · ➕) - Immutable X on StarkNet. <code>Unlicensed</code>
+- <b><a href="https://github.com/yearn/veYFI">veYFI</a></b> (🥉8 ·  ⭐ 64 · ➕) - Voting YFI. <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/wallet-ios">wallet-ios</a></b> (🥉8 ·  ⭐ 63 · ➕) - Standard wallet for iOS. <code><a href="http://bit.ly/2KucAZR">GPL-2.0</a></code>
+- <b><a href="https://github.com/pooltogether/etherplex">etherplex</a></b> (🥉8 ·  ⭐ 60 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/btcsuite/btcjson">btcjson</a></b> (🥉8 ·  ⭐ 59 · 💀) - Implements the bitcoin JSON-RPC API - a package from btcd. <code>Unlicensed</code>
+- <b><a href="https://github.com/step-finance/reward-pool">reward-pool</a></b> (🥉8 ·  ⭐ 59 · ➕) - Staking Program. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/IBAX-io/whitepaper">IBAX-io/whitepaper</a></b> (🥉8 ·  ⭐ 59 · ➕) - IBAX Public Network Whitepaper. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/stateless-blockchain">stateless-blockchain</a></b> (🥉8 ·  ⭐ 57 · 💀) - Stateless Blockchain on Substrate using RSA.. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/DemocracyEarth/community.">community.</a></b> (🥉8 ·  ⭐ 57 · 💀) - Be an Ambassador or Student Ambassador anywhere in the world. <code>Unlicensed</code>
+- <b><a href="https://github.com/notional-finance/contracts-v2">contracts-v2</a></b> (🥉8 ·  ⭐ 57 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Stride-Labs/mainnet">Stride-Labs/mainnet</a></b> (🥉8 ·  ⭐ 57 · 🐣) - Instructions to connect to Strides mainnet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/fei-protocol/flywheel-v2">flywheel-v2</a></b> (🥉8 ·  ⭐ 55 · 💤) - General Token Incentives Infrastructure. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/matter-labs/franklin-crypto">franklin-crypto</a></b> (🥉8 ·  ⭐ 55 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/republicprotocol/zksnark-rs">zksnark-rs</a></b> (🥉8 ·  ⭐ 54 · 💀) - Zero knowledge succinct arguments of knowledge, written in Rust. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/solana-labs/solana-accountsdb-plugin-postgres">solana-accountsdb-plugin-postgres</a></b> (🥉8 ·  ⭐ 53 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/radicle-dev/radicle.xyz-old">radicle.xyz-old</a></b> (🥉8 ·  ⭐ 53 · ➕) - The website. <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/TEPs">TEPs</a></b> (🥉8 ·  ⭐ 53 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/curvefi/multi-rewards">multi-rewards</a></b> (🥉8 ·  ⭐ 51 · 💀) - A modified version of the SNX staking rewards contract, allowing.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/alchemix-finance/v2-foundry">v2-foundry</a></b> (🥉8 ·  ⭐ 51 · ➕) - Foundry-based repo for V2 tools, expansions, new vaults,.. <code>Unlicensed</code>
+- <b><a href="https://github.com/status-im/nim-confutils">nim-confutils</a></b> (🥉8 ·  ⭐ 51 · ➕) - Simplified handling of command line options and config files. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/streamr-dev/marketplace-contracts">streamr-dev/marketplace-contracts</a></b> (🥉8 ·  ⭐ 51 · ➕) - Ethereum smart contracts (truffle) for marketplace. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/kadena-io/masala">masala</a></b> (🥉8 ·  ⭐ 50 · 💤) - Standalone Ethereum Virtual Machine. <code><a href="http://bit.ly/3rqEWVr">BSD-2</a></code>
+- <b><a href="https://github.com/sunflower-land/contracts">sunflower-land/contracts</a></b> (🥉8 ·  ⭐ 50 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/HashEx/public_audits">public_audits</a></b> (🥉8 ·  ⭐ 49 · ➕) - List of public audit reports. <code>Unlicensed</code>
+- <b><a href="https://github.com/1inch/merkle-distribution">merkle-distribution</a></b> (🥉8 ·  ⭐ 48 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/GridPlus/phonon-protocol">phonon-protocol</a></b> (🥉8 ·  ⭐ 48 · ➕) - Specification for the Phonon Network. <code>Unlicensed</code>
+- <b><a href="https://github.com/potcoin/Potcoin">Potcoin</a></b> (🥉8 ·  ⭐ 47 · 💀) - potcoinPOSv Source Code. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Uniswap/token-list-bridge-utils">token-list-bridge-utils</a></b> (🥉8 ·  ⭐ 46 · ➕) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ribbon-finance/rvol">rvol</a></b> (🥉8 ·  ⭐ 46 · 💤) - RVOL makes on-chain volatility data accessible. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/makerdao/dss-flash">dss-flash</a></b> (🥉8 ·  ⭐ 45 · 💤) - MakerDAO Flash Mint Module. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/solana-labs/dexterity">dexterity</a></b> (🥉8 ·  ⭐ 44 · ➕) - Reference implementation of a decentralized exchange for custom.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/CosmosContracts/hack-juno">hack-juno</a></b> (🥉8 ·  ⭐ 43 · ➕) - JunoHack - Incentivized smart contract challenge on the Juno.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/NaturalSelectionLabs/Re-ID">Re-ID</a></b> (🥉8 ·  ⭐ 43 · 💤) - Browser extension for synchronizing social media with your own RSS3.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/paxosglobal/paxos-gold-contract">paxos-gold-contract</a></b> (🥉8 ·  ⭐ 42 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/helium/angry-purple-tiger">angry-purple-tiger</a></b> (🥉8 ·  ⭐ 42 · 💀) - animal-based hash digests for humans. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/dapphub/k-dss">k-dss</a></b> (🥉8 ·  ⭐ 41 · 💀) - formal verification of multicollateral dai in the K framework. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/ethereum-push-notification-service/push-mobile-app">push-mobile-app</a></b> (🥉8 ·  ⭐ 40 · ➕) - React Native App of PUSH. <code>Unlicensed</code>
+- <b><a href="https://github.com/cosmos/cosmos-multisig-ui">cosmos-multisig-ui</a></b> (🥉8 ·  ⭐ 39 · ➕) - Create multisigs and multisig transactions on the.. <code>Unlicensed</code>
+- <b><a href="https://github.com/stellar/starbridge">starbridge</a></b> (🥉8 ·  ⭐ 38 · ➕) - Software that facilitates bridge builders who are connecting.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/starcoinorg/xtor">xtor</a></b> (🥉8 ·  ⭐ 38 · 💤) - async actor framework. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/solendprotocol/solend-sdk">solend-sdk</a></b> (🥉8 ·  ⭐ 37 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/mobilecoinfoundation/mc-oblivious">mc-oblivious</a></b> (🥉8 ·  ⭐ 37 · ➕) - ORAM and related for Intel SGX enclaves. <code>Unlicensed</code>
+- <b><a href="https://github.com/bnb-chain/canonical-upgradeable-bep20">canonical-upgradeable-bep20</a></b> (🥉8 ·  ⭐ 37 · 💀) - Implement upgradeable bep20 contract. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/status-im/nim-web3">nim-web3</a></b> (🥉8 ·  ⭐ 36 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/status-im/nim-json-serialization">nim-json-serialization</a></b> (🥉8 ·  ⭐ 36 · ➕) - Flexible JSON serialization not relying on run-time.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/nknorg/encrypted-stream">encrypted-stream</a></b> (🥉8 ·  ⭐ 36 · 💀) - A Golang library that transforms any net.Conn or.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cryptotwenty/c20-withdraw-dapp">c20-withdraw-dapp</a></b> (🥉8 ·  ⭐ 36 · 💀) - Front end application that allows easy withdrawal.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Concordium/Concordium-Free-Open-Grants-Program">Concordium-Free-Open-Grants-Program</a></b> (🥉8 ·  ⭐ 36 · ➕) - Concordium Free & Open Grants Program aims to power.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/bnb-chain/csharp-sdk">csharp-sdk</a></b> (🥉8 ·  ⭐ 36 · 💀) - Binance DEX C# SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ElementsProject/rust-simplicity">rust-simplicity</a></b> (🥉8 ·  ⭐ 35 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/cicero">cicero</a></b> (🥉8 ·  ⭐ 35 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/cardano-foundation/dab">dab</a></b> (🥉8 ·  ⭐ 35 · 💤) - Decentralized applicaton backend for Cardano. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/immutable/platform-contracts">immutable/platform-contracts</a></b> (🥉8 ·  ⭐ 34 · 💀) - Smart Contracts for Gods Unchained. <code>Unlicensed</code>
+- <b><a href="https://github.com/BOHRweb/BoHr">BoHr</a></b> (🥉8 ·  ⭐ 34 · 💤) - Bohr open source code. <code>Unlicensed</code>
+- <b><a href="https://github.com/IBAX-io/ibax.iov2">ibax.iov2</a></b> (🥉8 ·  ⭐ 34 · ➕) - IBAX official website. <code>Unlicensed</code>
+- <b><a href="https://github.com/sushiswap/bentobox-strategies">bentobox-strategies</a></b> (🥉8 ·  ⭐ 33 · 💤) - Repository for BentoBox strategy implementations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/blockworks-foundation/market-maker-ts">market-maker-ts</a></b> (🥉8 ·  ⭐ 33 · ➕) - Mango Markets V3 Market Maker Bot. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/mcdexio/mai-protocol-v3">mai-protocol-v3</a></b> (🥉8 ·  ⭐ 33 · 💀) - Smart contracts of MCDEX v3 Perpetual. <code>Unlicensed</code>
+- <b><a href="https://github.com/poanetwork/poa-chain-spec">poa-chain-spec</a></b> (🥉8 ·  ⭐ 33 · 💀) - Spec files, bootnodes, governance contracts addresses for.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/input-output-hk/mallet">mallet</a></b> (🥉8 ·  ⭐ 32 · 💀) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/vechain/docs">vechain/docs</a></b> (🥉8 ·  ⭐ 32 · ➕) - Everything you need to know about VeChainThor. <code>Unlicensed</code>
+- <b><a href="https://github.com/klaytn/awesome-klaytn">awesome-klaytn</a></b> (🥉8 ·  ⭐ 32 · ➕) - This page introduces all links related to Klaytns core.. <code>Unlicensed</code>
+- <b><a href="https://github.com/onflow/developer-grants">developer-grants</a></b> (🥉8 ·  ⭐ 32 · ➕) - Grants for developers that contribute to the broader.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/bnb-chain/peg-token-stats">peg-token-stats</a></b> (🥉8 ·  ⭐ 32 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum-optimism/OPerating-manual">OPerating-manual</a></b> (🥉8 ·  ⭐ 32 · ➕) - OPerating Manual of the Optimism Collective... <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/awesome-ink">awesome-ink</a></b> (🥉8 ·  ⭐ 31 · ➕) - A curated list of awesome projects related to Paritys ink!. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/wavesplatform/waves-browser-bus">waves-browser-bus</a></b> (🥉8 ·  ⭐ 31 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/MinaProtocol/snark-challenge">snark-challenge</a></b> (🥉8 ·  ⭐ 31 · 💀) - Coda + Dekrypt: The SNARK Challenge - Reference.. <code>Unlicensed</code>
+- <b><a href="https://github.com/XYOracleNetwork/papers-xyonetwork">papers-xyonetwork</a></b> (🥉8 ·  ⭐ 31 · 💀) -  <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/provable-things/dapp-proof-of-identity">dapp-proof-of-identity</a></b> (🥉8 ·  ⭐ 31 · 💀) - Porvables Proof-of-Identity Dapp + eWallet. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/NaturalSelectionLabs/RSS3-Protocol">RSS3-Protocol</a></b> (🥉7 ·  ⭐ 260 · 💤) - RSS3 is a next-generation feed standard that aims to.. <code>Unlicensed</code>
+- <b><a href="https://github.com/solidproof/smart-contract-audits">smart-contract-audits</a></b> (🥉7 ·  ⭐ 190 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/solana-labs/obsolete-spl-zk-token">obsolete-spl-zk-token</a></b> (🥉7 ·  ⭐ 140 · 💤) - Obsolete - dont use. <code>Unlicensed</code>
+- <b><a href="https://github.com/1inch/profanity2">profanity2</a></b> (🥉7 ·  ⭐ 140 · ➕) - Vanity address generator for Ethereum. <code>Unlicensed</code>
+- <b><a href="https://github.com/nervosnetwork/muta-minits">muta-minits</a></b> (🥉7 ·  ⭐ 130 · 💀) - TypeScript to LLVM compiler. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/DODOEX/dodo-smart-contract">dodo-smart-contract</a></b> (🥉7 ·  ⭐ 110 · 💀) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/ConsenSys/ethereum-dissectors">ethereum-dissectors</a></b> (🥉7 ·  ⭐ 100 · 💀) - Wireshark dissectors for Ethereum devp2p protocols. <code><a href="http://bit.ly/2KucAZR">GPL-2.0</a></code>
+- <b><a href="https://github.com/Uniswap/v3-market-depth-study">v3-market-depth-study</a></b> (🥉7 ·  ⭐ 100 · 💤) - Market depth calculation for Uniswap v3. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ethereum/rig">rig</a></b> (🥉7 ·  ⭐ 100 · ➕) - Robust Incentives Group. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/snake-charmers-tactical-manual">snake-charmers-tactical-manual</a></b> (🥉7 ·  ⭐ 98 · 💤) - Development *stuff* for the Snake Charmers EF team. <code>Unlicensed</code>
+- <b><a href="https://github.com/Developer-DAO/community">Developer-DAO/community</a></b> (🥉7 ·  ⭐ 98 · 💀) - A repository for storing community-related.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Developer-DAO/create-dao">create-dao</a></b> (🥉7 ·  ⭐ 94 · 💤) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/polkadot-js/dotapps.io">dotapps.io</a></b> (🥉7 ·  ⭐ 93 · 💤) - IPNS with dnslink for the apps UI to interact with Polkadot and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/cybercongress/launch-kit">launch-kit</a></b> (🥉7 ·  ⭐ 90 · 💤) - An awesome tool-kit for genesis preparation of Cosmos-SDK.. <code>Unlicensed</code>
+- <b><a href="https://github.com/OilerNetwork/fossil">fossil</a></b> (🥉7 ·  ⭐ 89 · 💤) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/CRE8RDAO/amplifi.js">amplifi.js</a></b> (🥉7 ·  ⭐ 84 · ➕) - A Simple and Isomorphic GraphQL Client for JavaScript. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/blockchainSecurityDB">blockchainSecurityDB</a></b> (🥉7 ·  ⭐ 80 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/remix-workshops">remix-workshops</a></b> (🥉7 ·  ⭐ 78 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/near/bounties">bounties</a></b> (🥉7 ·  ⭐ 76 · 💀) - Specs for technical and non-technical work that earns NEAR.. <code>Unlicensed</code>
+- <b><a href="https://github.com/klaytn/klaytn-contracts-old">klaytn-contracts-old</a></b> (🥉7 ·  ⭐ 73 · 💤) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/gnosis/cow-token">cow-token</a></b> (🥉7 ·  ⭐ 70 · 💤) - Repository containing the CowSwap Governance Token smart contract. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/makerdao/optimism-dai-bridge">optimism-dai-bridge</a></b> (🥉7 ·  ⭐ 68 · 💀) - Optimism Dai and upgradable token bridge. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/status-im/questionable">questionable</a></b> (🥉7 ·  ⭐ 65 · ➕) - Elegant optional types for Nim. <code>Unlicensed</code>
+- <b><a href="https://github.com/status-im/nim-websock">nim-websock</a></b> (🥉7 ·  ⭐ 62 · ➕) - Websocket for Nim. <code>Unlicensed</code>
+- <b><a href="https://github.com/wavesplatform/demo-python-trading-bot">demo-python-trading-bot</a></b> (🥉7 ·  ⭐ 60 · 💤) - Demo bot for scalping strategy on Waves based DEXes.. <code>Unlicensed</code>
+- <b><a href="https://github.com/smartcontractkit/dapptools-starter-kit">dapptools-starter-kit</a></b> (🥉7 ·  ⭐ 56 · ➕) -  <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/videocoin/vivid-open">vivid-open</a></b> (🥉7 ·  ⭐ 51 · 💀) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/goldfinch-eng/goldfinch-contracts">goldfinch-contracts</a></b> (🥉7 ·  ⭐ 51 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/solana-labs/solana-bigtable">solana-bigtable</a></b> (🥉7 ·  ⭐ 50 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/makerdao/dss-direct-deposit">dss-direct-deposit</a></b> (🥉7 ·  ⭐ 50 · ➕) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/status-im/nim-serialization">nim-serialization</a></b> (🥉7 ·  ⭐ 50 · ➕) - A modern and extensible serialization framework for.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Charged-Particles/charged-particles-universe">charged-particles-universe</a></b> (🥉7 ·  ⭐ 50 · ➕) - Solidity Contracts for the Charged Particles Universe. <code>Unlicensed</code>
+- <b><a href="https://github.com/MetisProtocol/metis">metis</a></b> (🥉7 ·  ⭐ 49 · 💤) - Repository for Stone Age and Bronze Age of MetisDAO project. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/ergoplatform/ergoscript-by-example">ergoscript-by-example</a></b> (🥉7 ·  ⭐ 49 · 💤) - Learn ErgoScript by reading example smart contracts.. <code>Unlicensed</code>
+- <b><a href="https://github.com/maple-labs/maple-core-v2">maple-core-v2</a></b> (🥉7 ·  ⭐ 49 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/project-serum/stake">stake</a></b> (🥉7 ·  ⭐ 47 · 💤) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Blockstream/liquid-swap">liquid-swap</a></b> (🥉7 ·  ⭐ 47 · ➕) - Swap Issued Assets on the Liquid Network using Confidential.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/yearn/serpentor">serpentor</a></b> (🥉7 ·  ⭐ 46 · 🐣) - A set of smart contracts tools for governance written in vyper. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/decentraland/proposals">decentraland/proposals</a></b> (🥉7 ·  ⭐ 45 · ➕) - Review of community proposals for Decentralands art.. <code>Unlicensed</code>
+- <b><a href="https://github.com/sirin-labs/crowdsale-smart-contract">crowdsale-smart-contract</a></b> (🥉7 ·  ⭐ 45 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/coinscope-co/audits">audits</a></b> (🥉7 ·  ⭐ 44 · ➕) - Smart Contract Audits Reports. <code>Unlicensed</code>
+- <b><a href="https://github.com/ribbon-finance/governance">ribbon-finance/governance</a></b> (🥉7 ·  ⭐ 43 · ➕) - RBN is Ribbons governance token. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/risedle/etfs">etfs</a></b> (🥉7 ·  ⭐ 43 · 💤) - Decentralized Leveraged Token Market Protocol. Built on Ethereum. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/DemocracyEarth/self">self</a></b> (🥉7 ·  ⭐ 42 · 💀) - Cryptgraphic peer authentication. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/dypfinance/Buyback-Farm-Stake-Governance-V2">Buyback-Farm-Stake-Governance-V2</a></b> (🥉7 ·  ⭐ 42 · 💀) - Buyback, farm, stake, and governance revised.. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
+- <b><a href="https://github.com/ArweaveTeam/docs.arweave.org-developers">docs.arweave.org-developers</a></b> (🥉7 ·  ⭐ 41 · 💤) - GitBook: docs.arweave.org. <code>Unlicensed</code>
+- <b><a href="https://github.com/MixinNetwork/kraken.fm">kraken.fm</a></b> (🥉7 ·  ⭐ 41 · ➕) - Kraken is an instant and anonymous audio conferencing service. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/immutable/imx-reactjs-integration-example">imx-reactjs-integration-example</a></b> (🥉7 ·  ⭐ 41 · ➕) - React app to demonstrate basic Immutable X.. <code>Unlicensed</code>
+- <b><a href="https://github.com/mxcdevelop/mexc-api-sdk">mexc-api-sdk</a></b> (🥉7 ·  ⭐ 41 · 💤) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Narwallets/meta-pool">meta-pool</a></b> (🥉7 ·  ⭐ 41 · ➕) - NEAR protocol Meta Staking Pool, tokenized stake, liquid.. <code>Unlicensed</code>
+- <b><a href="https://github.com/input-output-hk/spongix">spongix</a></b> (🥉7 ·  ⭐ 40 · 💤) - Proxy for Nix Caching. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/zcash/pasta">pasta</a></b> (🥉7 ·  ⭐ 40 · 💀) - Generator and supporting evidence for security of the Pallas/Vesta pair of.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/awesome-quorum">awesome-quorum</a></b> (🥉7 ·  ⭐ 39 · 💀) - A curated list of awesome softwares, libraries, tools,.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/osmosis-labs/awesome">osmosis-labs/awesome</a></b> (🥉7 ·  ⭐ 39 · ➕) - List of public resources, documents, and tools for.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/handshake-org/HIPs">HIPs</a></b> (🥉7 ·  ⭐ 39 · ➕) - Handshake Improvement Proposals. <code>Unlicensed</code>
+- <b><a href="https://github.com/Loopring/hello_loopring">hello_loopring</a></b> (🥉7 ·  ⭐ 38 · 💀) - hello_loopring. <code>Unlicensed</code>
+- <b><a href="https://github.com/spectrumprotocol/contracts">spectrumprotocol/contracts</a></b> (🥉7 ·  ⭐ 38 · ➕) - Smart contracts powering Spectrum Protocol on Terra.. <code>Unlicensed</code>
+- <b><a href="https://github.com/gnosis/ethers-multisend">ethers-multisend</a></b> (🥉7 ·  ⭐ 37 · ➕) - An npm package for crafting multi-send transaction from.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/thesandboxgame/thesandbox-contracts">thesandbox-contracts</a></b> (🥉7 ·  ⭐ 36 · 💀) - Smart-Contracts of The Sandbox decentralized gaming.. <code>Unlicensed</code>
+- <b><a href="https://github.com/opynfinance/Gamma-Liquidator">Gamma-Liquidator</a></b> (🥉7 ·  ⭐ 36 · 💀) - A liquidation bot for undercollateralized Opyn naked margin.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/DODOEX/dodoex_v2_subgraph">dodoex_v2_subgraph</a></b> (🥉7 ·  ⭐ 36 · ➕) - Subgraphs to index data for DODOEX V2. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/icon-project/IIPs">IIPs</a></b> (🥉7 ·  ⭐ 35 · ➕) - ICON Improvement Proposals. <code>Unlicensed</code>
+- <b><a href="https://github.com/gnosis/1155-to-20">1155-to-20</a></b> (🥉7 ·  ⭐ 35 · 💀) - ERC 1155 to ERC 20 converter. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/status-im/nim-metrics">nim-metrics</a></b> (🥉7 ·  ⭐ 35 · ➕) - Nim metrics client library supporting the Prometheus.. <code>Unlicensed</code>
+- <b><a href="https://github.com/vitelabs/soliditypp">soliditypp</a></b> (🥉7 ·  ⭐ 35 · 💤) - Solidity++, a smart contract programming language that extends.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/matter-labs/v2-testnet-contracts">v2-testnet-contracts</a></b> (🥉7 ·  ⭐ 35 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/SpookySwap/spookyswap-core">spookyswap-core</a></b> (🥉7 ·  ⭐ 34 · 💤) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/euler-xyz/euler-liquidation-bot">euler-liquidation-bot</a></b> (🥉7 ·  ⭐ 34 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ApeX-Protocol/core">ApeX-Protocol/core</a></b> (🥉7 ·  ⭐ 34 · 💤) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/livepeer/Grant-Program">Grant-Program</a></b> (🥉7 ·  ⭐ 33 · ➕) - Livepeer Grants. <code>Unlicensed</code>
+- <b><a href="https://github.com/makerdao/market-maker-stats">market-maker-stats</a></b> (🥉7 ·  ⭐ 33 · 💀) - Maker Keeper Framework: Set of tools to analyze.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/Conflux-Chain/java-conflux-sdk">java-conflux-sdk</a></b> (🥉7 ·  ⭐ 33 · ➕) - Conflux Java SDK. <code>Unlicensed</code>
+- <b><a href="https://github.com/rmrk-team/substra-hooks">substra-hooks</a></b> (🥉7 ·  ⭐ 33 · ➕) - Substrate Polkadot.js React Hooks. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/tomochain/dex-smart-contract">dex-smart-contract</a></b> (🥉7 ·  ⭐ 33 · 💀) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/daoventures/dao-protocol">dao-protocol</a></b> (🥉7 ·  ⭐ 33 · 💀) - Smart Contracts Repository consists of most yield farming.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/react-metamask">react-metamask</a></b> (🥉7 ·  ⭐ 32 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/district0x/district0x-landing-page">district0x-landing-page</a></b> (🥉7 ·  ⭐ 32 · ➕) - A network of decentralized markets and communities... <code>Unlicensed</code>
+- <b><a href="https://github.com/AmbireTech/adex-protocol-substrate">adex-protocol-substrate</a></b> (🥉7 ·  ⭐ 32 · 💀) - Substrate implementation of the AdEx Protocol v4:.. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/dapphub/dpack">dpack</a></b> (🥉7 ·  ⭐ 32 · ➕) - simple lockfile for your dapps addresses and artifacts. <code>Unlicensed</code>
+- <b><a href="https://github.com/handshake-org/faucet-tool">faucet-tool</a></b> (🥉7 ·  ⭐ 31 · 💤) - A tool to generate mnemonic seeds, keys and addresses for.. <code>Unlicensed</code>
+- <b><a href="https://github.com/thundercore/token-list">thundercore/token-list</a></b> (🥉7 ·  ⭐ 31 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/vesperfi/vesper-pools-v2">vesper-pools-v2</a></b> (🥉7 ·  ⭐ 31 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/provable-things/ethereum-keys-sgx">ethereum-keys-sgx</a></b> (🥉7 ·  ⭐ 31 · 💀) - An ethereum key pair generator & transaction signer/sender.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/mvs-org/metaverse-vm">metaverse-vm</a></b> (🥉7 ·  ⭐ 31 · 💀) - Metaverse Hyperspace Chain, Hybrid PoW/PoS consensus.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/dns-contract">dns-contract</a></b> (🥉7 ·  ⭐ 31 · ➕) - TON DNS Smart Contracts. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/urbit/hoon-language-server">hoon-language-server</a></b> (🥉7 ·  ⭐ 31 · 💤) - Language Server for Hoon. Middleware to translate.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Quillhash/QuillAudit_Auditor_Roadmap">QuillAudit_Auditor_Roadmap</a></b> (🥉6 ·  ⭐ 200 · 🐣) - This repository contains a mindmap and stepwise.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/remix-live">remix-live</a></b> (🥉6 ·  ⭐ 190 · ➕) - Live deployment of the remix IDE. <code>Unlicensed</code>
+- <b><a href="https://github.com/urbit/awesome-urbit">awesome-urbit</a></b> (🥉6 ·  ⭐ 190 · 💤) - A curated collection of projects and tools in the.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Developer-DAO/developer-dao-nft-contract">developer-dao-nft-contract</a></b> (🥉6 ·  ⭐ 160 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/smartcontractkit/starter-kits">starter-kits</a></b> (🥉6 ·  ⭐ 150 · 🐣) - A repo of starter kits for working with various.. <code>Unlicensed</code>
+- <b><a href="https://github.com/aurora-is-near/evm2near">evm2near</a></b> (🥉6 ·  ⭐ 130 · 🐣) - evm2near compiles Solidity contracts into NEAR WebAssembly.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/metaplex-foundation/python-api">python-api</a></b> (🥉6 ·  ⭐ 120 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Quillhash/Web3-Security-Tools">Web3-Security-Tools</a></b> (🥉6 ·  ⭐ 120 · 🐣) - This repository contains a list of the most popular.. <code>Unlicensed</code>
+- <b><a href="https://github.com/f-o-a-m/cliquebait">cliquebait</a></b> (🥉6 ·  ⭐ 100 · 💀) - Scientists are SHOCKED by how easy it is to disrupt a.. <code>Unlicensed</code>
+- <b><a href="https://github.com/smartcontractkit/smart-contract-examples">smart-contract-examples</a></b> (🥉6 ·  ⭐ 91 · ➕) - Example and sample projects. <code>Unlicensed</code>
+- <b><a href="https://github.com/ArweaveTeam/Bounties">ArweaveTeam/Bounties</a></b> (🥉6 ·  ⭐ 89 · ➕) - Arweave sponsored Gitcoin bounties. <code>Unlicensed</code>
+- <b><a href="https://github.com/covalenthq/web3-resources">web3-resources</a></b> (🥉6 ·  ⭐ 82 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/makerdao/dss-teleport">dss-teleport</a></b> (🥉6 ·  ⭐ 76 · ➕) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/OpenZeppelin/sample-crowdsale-starter">sample-crowdsale-starter</a></b> (🥉6 ·  ⭐ 68 · 💀) - Empty sample starter truffle project for using.. <code>Unlicensed</code>
+- <b><a href="https://github.com/district0x/graphql-query">graphql-query</a></b> (🥉6 ·  ⭐ 67 · 💤) - Clojure(Script) graphql query generation. <code><a href="https://tldrlegal.com/search?q=EPL-1.0">EPL-1.0</a></code>
+- <b><a href="https://github.com/ton-blockchain/TIPs">ton-blockchain/TIPs</a></b> (🥉6 ·  ⭐ 66 · ➕) - Improvement Proposal repository. <code>Unlicensed</code>
+- <b><a href="https://github.com/smartcontractkit/apeworx-starter-kit">apeworx-starter-kit</a></b> (🥉6 ·  ⭐ 61 · 🐣) - A repo dedicated to showing how to make smart.. <code>Unlicensed</code>
+- <b><a href="https://github.com/step-finance/step-staking">step-staking</a></b> (🥉6 ·  ⭐ 56 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/dapphub/dmap">dmap</a></b> (🥉6 ·  ⭐ 56 · ➕) - registry contract with no time to argue. <code>Unlicensed</code>
+- <b><a href="https://github.com/immutable/gods-unchained-api">gods-unchained-api</a></b> (🥉6 ·  ⭐ 51 · 💀) - Public developer API documentation for Gods Unchained. <code>Unlicensed</code>
+- <b><a href="https://github.com/IBAX-io/weaver">weaver</a></b> (🥉6 ·  ⭐ 51 · 💤) - Weaver IBAX IDE. IBAX Network offers a polished development tool Weaver.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Developer-DAO/Lens-Graph-Subgraph">Lens-Graph-Subgraph</a></b> (🥉6 ·  ⭐ 50 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/terra-money/terra-cosmwasm">terra-cosmwasm</a></b> (🥉6 ·  ⭐ 49 · 💀) - Terra bindings for CosmWasm. <code>Unlicensed</code>
+- <b><a href="https://github.com/ArweaveTeam/arweave-standards">arweave-standards</a></b> (🥉6 ·  ⭐ 49 · ➕) - Arweave standards, specifications and best practices. <code>Unlicensed</code>
+- <b><a href="https://github.com/ChorusOne/tendermint-sol">tendermint-sol</a></b> (🥉6 ·  ⭐ 49 · 💀) - Tendermint in Solidity. <code>Unlicensed</code>
+- <b><a href="https://github.com/anyswap/Anyswap-Audit">Anyswap-Audit</a></b> (🥉6 ·  ⭐ 47 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Uniswap/deploy-v3">deploy-v3</a></b> (🥉6 ·  ⭐ 46 · 💤) - CLI to deploy Uniswap V3 to any Ethereum compatible network. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/tornadocash-community/tornado-verified-forks">tornado-verified-forks</a></b> (🥉6 ·  ⭐ 46 · 🐣) - List of verified forks from tornadocash official repos. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/terra-money/research">terra-money/research</a></b> (🥉6 ·  ⭐ 44 · 💀) - Models and simulations. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/harmony-one/ethhmy-bridge">ethhmy-bridge</a></b> (🥉6 ·  ⭐ 44 · 💀) - EthereumHarmony two way bridge (trusted version). <code>Unlicensed</code>
+- <b><a href="https://github.com/stellar/sorobanathon">sorobanathon</a></b> (🥉6 ·  ⭐ 43 · 🐣) - Sorobanathon: First Light. <code>Unlicensed</code>
+- <b><a href="https://github.com/makerdao/mips-best-practices">mips-best-practices</a></b> (🥉6 ·  ⭐ 43 · 💤) - A collection of best practices and code samples for.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/marinade-finance/liquid-staking-program">liquid-staking-program</a></b> (🥉6 ·  ⭐ 42 · ➕) - Marinde Anchor-Based, first on mainnet, liquid-.. <code>Unlicensed</code>
+- <b><a href="https://github.com/bnb-chain/awesome">bnb-chain/awesome</a></b> (🥉6 ·  ⭐ 40 · 💤) - A curated list of awesome projects in BNB Chain.. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
+- <b><a href="https://github.com/MtPelerin/bridge-v2">MtPelerin/bridge-v2</a></b> (🥉6 ·  ⭐ 40 · ➕) - New version of Mt Pelerin DeFi middleware. <code>Unlicensed</code>
+- <b><a href="https://github.com/urbit/hoon.vim">hoon.vim</a></b> (🥉6 ·  ⭐ 39 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/liquity/liqbot">liqbot</a></b> (🥉6 ·  ⭐ 38 · 💤) - Simple liquidation bot for Liquity. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ConsenSys/vscode-ethover">vscode-ethover</a></b> (🥉6 ·  ⭐ 35 · 💀) - Ethereum Account Address Hover Info and Actions. <code>Unlicensed</code>
+- <b><a href="https://github.com/ElementsProject/cross-input-aggregation">cross-input-aggregation</a></b> (🥉6 ·  ⭐ 35 · ➕) - Thoughts on cross-input (signature) aggregation for.. <code>Unlicensed</code>
+- <b><a href="https://github.com/maticnetwork/data-availability">data-availability</a></b> (🥉6 ·  ⭐ 35 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/graphprotocol/compound-v2-subgraph">graphprotocol/compound-v2-subgraph</a></b> (🥉6 ·  ⭐ 35 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/yearn/ycredit.finance">ycredit.finance</a></b> (🥉6 ·  ⭐ 35 · 💀) - StableCreditProtocol, decentralized lending and AMM.. <code>Unlicensed</code>
+- <b><a href="https://github.com/paritytech/substrate-open-working-groups">substrate-open-working-groups</a></b> (🥉6 ·  ⭐ 34 · 💀) - The Susbstrate Open Working Groups (SOWG) are.. <code>Unlicensed</code>
+- <b><a href="https://github.com/compound-finance/compound-v2-subgraph">compound-v2-subgraph</a></b> (🥉6 ·  ⭐ 34 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/0xmons/0xmons">0xmons</a></b> (🥉6 ·  ⭐ 34 · ➕) - neural net generated pixel monsters. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/CreamFi/cream-docs">cream-docs</a></b> (🥉6 ·  ⭐ 34 · 💤) - C.R.E.A.M. Finance Documentation. <code>Unlicensed</code>
+- <b><a href="https://github.com/0xGuard-com/audit-reports">audit-reports</a></b> (🥉6 ·  ⭐ 34 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/helium/sx1302_hal">sx1302_hal</a></b> (🥉6 ·  ⭐ 33 · ➕) - SX1302 Hardware Abstraction Layer and Tools (packet.. <code>Unlicensed</code>
+- <b><a href="https://github.com/fei-protocol/fuse-flywheel">fuse-flywheel</a></b> (🥉6 ·  ⭐ 33 · ➕) - A flywheel repo specifically for Fuse compatibility. <code>Unlicensed</code>
+- <b><a href="https://github.com/sol-farm/serum-crank">serum-crank</a></b> (🥉6 ·  ⭐ 33 · 💀) - multi-market crank for openbook-dex. <code>Unlicensed</code>
+- <b><a href="https://github.com/octopus-network/solana-flux-aggregator">solana-flux-aggregator</a></b> (🥉6 ·  ⭐ 33 · 💀) - Solana Flux Aggregator. <code>Unlicensed</code>
+- <b><a href="https://github.com/trusttoken/truefi-spec">truefi-spec</a></b> (🥉6 ·  ⭐ 32 · 💀) - Under-collateralized lending and defi smart contracts. <code>Unlicensed</code>
+- <b><a href="https://github.com/newton-blockchain/wallet-desktop">wallet-desktop</a></b> (🥉6 ·  ⭐ 32 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum-optimism/brand-kit">brand-kit</a></b> (🥉6 ·  ⭐ 32 · ➕) - Brand assets for Optimism. <code>Unlicensed</code>
+- <b><a href="https://github.com/celestiaorg/awesome-celestia">awesome-celestia</a></b> (🥉6 ·  ⭐ 32 · ➕) - An Awesome List of Celestia Resources. <code>Unlicensed</code>
+- <b><a href="https://github.com/Bonfida/bonfida-utils">bonfida-utils</a></b> (🥉6 ·  ⭐ 32 · ➕) - Collection of different utilities in use across various.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ConsenSys/quorum-aws">quorum-aws</a></b> (🥉6 ·  ⭐ 31 · 💤) - Tools for deploying Quorum clusters to AWS. <code>Unlicensed</code>
+- <b><a href="https://github.com/rocket-pool/rocketpool-research">rocketpool-research</a></b> (🥉6 ·  ⭐ 31 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/PureStake/api-examples">api-examples</a></b> (🥉6 ·  ⭐ 31 · 💀) - code samples for API. <code>Unlicensed</code>
+- <b><a href="https://github.com/Idle-Labs/idle-contracts">idle-contracts</a></b> (🥉6 ·  ⭐ 31 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/NaturalSelectionLabs/Web3-Name-Service">Web3-Name-Service</a></b> (🥉6 ·  ⭐ 31 · ➕) - A compatible and inclusive name service for the web3.. <code>Unlicensed</code>
+- <b><a href="https://github.com/NearDeFi/burrowland">burrowland</a></b> (🥉6 ·  ⭐ 31 · ➕) - Some tokens can be landed and some burrowed. <code><a href="http://bit.ly/3rvuUlR">Unlicense</a></code>
+- <b><a href="https://github.com/Team-Kujira/core">Team-Kujira/core</a></b> (🥉6 ·  ⭐ 31 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/pos-evolution">pos-evolution</a></b> (🥉5 ·  ⭐ 150 · 🐣) - Evolution of the Ethereum Proof-of-Stake Consensus.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/solidity-underhanded-contest">solidity-underhanded-contest</a></b> (🥉5 ·  ⭐ 130 · ➕) - Website for the Underhanded Solidity Contest. <code>Unlicensed</code>
+- <b><a href="https://github.com/w3f/unbounded">unbounded</a></b> (🥉5 ·  ⭐ 130 · 🐣) - Open source, freely available and on-chain funded font. <code><a href="https://tldrlegal.com/search?q=OFL-1.1">OFL-1.1</a></code>
+- <b><a href="https://github.com/pancakeswap/pancake-smart-contracts">pancake-smart-contracts</a></b> (🥉5 ·  ⭐ 110 · 💤) - PancakeSwap Smart Contracts. <code>Unlicensed</code>
+- <b><a href="https://github.com/NEST-Protocol/NEST-Prize-WebApp">NEST-Prize-WebApp</a></b> (🥉5 ·  ⭐ 110 · 🐣) - WebApp for Telegram Bot. <code>Unlicensed</code>
+- <b><a href="https://github.com/compound-finance/compound-money-market">compound-money-market</a></b> (🥉5 ·  ⭐ 100 · 💀) - Compound v1 Protocol [Copyright 2018 Compound]. <code>Unlicensed</code>
+- <b><a href="https://github.com/lidofinance/curve-merkle-oracle">curve-merkle-oracle</a></b> (🥉5 ·  ⭐ 74 · 💀) - Trustless oracle for a Curve ETH/stETH pool using MPT.. <code>Unlicensed</code>
+- <b><a href="https://github.com/MinaProtocol/gpu-groth16-prover-3x">gpu-groth16-prover-3x</a></b> (🥉5 ·  ⭐ 70 · 💀) - On O(1) Labs reference machine, this SNARK prover is.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ZigZagExchange/starknet-contracts">starknet-contracts</a></b> (🥉5 ·  ⭐ 67 · 💤) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/smartcontractkit/huff-starter-kit">huff-starter-kit</a></b> (🥉5 ·  ⭐ 66 · 🐣) - A template repo to work with huff smart contracts and.. <code>Unlicensed</code>
+- <b><a href="https://github.com/scrtlabs/SecretJS-Templates">SecretJS-Templates</a></b> (🥉5 ·  ⭐ 63 · ➕) - Templates for working with SecretJS. <code>Unlicensed</code>
+- <b><a href="https://github.com/monero-project/mininero">mininero</a></b> (🥉5 ·  ⭐ 61 · 💀) - A Python reimplementation of the one-time ring signatures as.. <code>Unlicensed</code>
+- <b><a href="https://github.com/OpenZeppelin/contract-bots-gang">contract-bots-gang</a></b> (🥉5 ·  ⭐ 59 · 🐣) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Developer-DAO/web3cheatsheet">web3cheatsheet</a></b> (🥉5 ·  ⭐ 59 · 💤) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/status-im/nim-drchaos">nim-drchaos</a></b> (🥉5 ·  ⭐ 56 · 🐣) - A powerful and easy-to-use fuzzing framework in Nim for.. <code>Unlicensed</code>
+- <b><a href="https://github.com/algorand/auction-demo">auction-demo</a></b> (🥉5 ·  ⭐ 55 · 💀) - An example smart contract NFT auction on Algorand. <code>Unlicensed</code>
+- <b><a href="https://github.com/daostack/web3-transaction-batcher">web3-transaction-batcher</a></b> (🥉5 ·  ⭐ 55 · 💀) - Send many ethereum transactions as a single.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/sushiswap/furo">furo</a></b> (🥉5 ·  ⭐ 52 · ➕) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/HausDAO/Molochv2.1">Molochv2.1</a></b> (🥉5 ·  ⭐ 48 · 💀) - Moloch DAO v2 with multi-summoner capabilities, plus.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum-optimism/optimism-project-ideas">optimism-project-ideas</a></b> (🥉5 ·  ⭐ 48 · ➕) - Ideas for projects to build on Optimism. <code>Unlicensed</code>
+- <b><a href="https://github.com/naboxwallet/nabox">nabox</a></b> (🥉5 ·  ⭐ 47 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/AleoHQ/workshop">workshop</a></b> (🥉5 ·  ⭐ 46 · 🐣) - A Starter Guide to Build ZK Applications. <code>Unlicensed</code>
+- <b><a href="https://github.com/CreamFi/flashloan-playground">flashloan-playground</a></b> (🥉5 ·  ⭐ 46 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/intellij-ton">intellij-ton</a></b> (🥉5 ·  ⭐ 44 · ➕) - TON Development plugin for the IntelliJ Platform. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/Charged-Particles/erc721i">erc721i</a></b> (🥉5 ·  ⭐ 44 · 🐣) - Infinite (ERC721i) - Gas-efficient NFT contracts for Pre-Minting.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/protofire/lens-protocol-subgraph">lens-protocol-subgraph</a></b> (🥉5 ·  ⭐ 43 · 💤) - Subgraph for lens protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/0xmons/0xmons-contracts-new">0xmons-contracts-new</a></b> (🥉5 ·  ⭐ 40 · 💀) - Smart contracts for 0xmons.xyz. <code>Unlicensed</code>
+- <b><a href="https://github.com/SkynetLabs/Awesome-Homescreen">Awesome-Homescreen</a></b> (🥉5 ·  ⭐ 38 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/celo-org/make-crypto-mobile-hackathon">make-crypto-mobile-hackathon</a></b> (🥉5 ·  ⭐ 38 · 💀) - Build the next generation of Defi accessibility with.. <code>Unlicensed</code>
+- <b><a href="https://github.com/DexKit/open-nft-marketplace">open-nft-marketplace</a></b> (🥉5 ·  ⭐ 38 · 🐣) - An NFT Marketplace running on ethereum, binance smart.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Nethereum/Nethereum.Flappy">Nethereum.Flappy</a></b> (🥉5 ·  ⭐ 37 · 💤) - Flappy Bird example. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/worldwide-asset-exchange/whitepaper">worldwide-asset-exchange/whitepaper</a></b> (🥉5 ·  ⭐ 36 · 💀) - WAX Protocol White Paper. <code>Unlicensed</code>
+- <b><a href="https://github.com/Bonfida/solana-name-service-guide">solana-name-service-guide</a></b> (🥉5 ·  ⭐ 36 · ➕) - Small guide to the Solana name service. <code>Unlicensed</code>
+- <b><a href="https://github.com/0xmons/sudoswap-public">sudoswap-public</a></b> (🥉5 ·  ⭐ 35 · 💀) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/urbit/new-mars">new-mars</a></b> (🥉5 ·  ⭐ 34 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/func-contest1">func-contest1</a></b> (🥉5 ·  ⭐ 33 · 💤) - TON Smart Challenge 1 Tasks - FunC contest for beginners. <code>Unlicensed</code>
+- <b><a href="https://github.com/status-im/nim-quic">nim-quic</a></b> (🥉5 ·  ⭐ 32 · ➕) - QUIC for Nim. <code>Unlicensed</code>
+- <b><a href="https://github.com/Bonfida/messaging-app">messaging-app</a></b> (🥉5 ·  ⭐ 32 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/solidproof/kyc-certificates">kyc-certificates</a></b> (🥉5 ·  ⭐ 32 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/xdao-app/xdao-contracts">xdao-contracts</a></b> (🥉5 ·  ⭐ 32 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/risedle/flt">flt</a></b> (🥉5 ·  ⭐ 32 · ➕) - Fuse Leveraged Tokens. Leveraged tokens powered by Rari Fuse. <code>Unlicensed</code>
+- <b><a href="https://github.com/Rari-Capital/fuse-leverage-contracts">fuse-leverage-contracts</a></b> (🥉5 ·  ⭐ 31 · 💤) - rough draft of cloneable univ3 swap receiver for.. <code>Unlicensed</code>
+- <b><a href="https://github.com/nimiq/nimiq-demo">nimiq-demo</a></b> (🥉5 ·  ⭐ 31 · 💀) - Getting started with the Nimiq API. <code>Unlicensed</code>
+- <b><a href="https://github.com/perlin-network/decentralized-chat">decentralized-chat</a></b> (🥉5 ·  ⭐ 31 · 💀) - A decentralized chat written in JavaScript and Rust.. <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/wallet-contract">wallet-contract</a></b> (🥉5 ·  ⭐ 31 · ➕) - Wallet V4 and subscription smart contracts. <code>Unlicensed</code>
+- <b><a href="https://github.com/linkpoolio/example-chainlinks">example-chainlinks</a></b> (🥉5 ·  ⭐ 31 · 💀) - Example Chainlinks for the decentralised oracle.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Developer-DAO/devie-bot">devie-bot</a></b> (🥉5 ·  ⭐ 31 · 💀) - This bot will allow users to use /commands in discord to add.. <code>Unlicensed</code>
+- <b><a href="https://github.com/Titano-finance/Titano-contract">Titano-contract</a></b> (🥉5 ·  ⭐ 31 · 💀) - Official Smart Contract of Titano Finance. <code>Unlicensed</code>
+- <b><a href="https://github.com/Wonderland-Money/contracts">Wonderland-Money/contracts</a></b> (🥉4 ·  ⭐ 120 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Quillhash/Smart-contract-Auditing-Methodology-mindmap">Smart-contract-Auditing-Methodology-mindmap</a></b> (🥉4 ·  ⭐ 91 · 🐣) - This repository contains a mindmap on smart contract.. <code>Unlicensed</code>
+- <b><a href="https://github.com/IPILabs/shorter-v1-periphery">shorter-v1-periphery</a></b> (🥉4 ·  ⭐ 74 · ➕) - Peripheral smart contracts for interacting with.. <code>Unlicensed</code>
+- <b><a href="https://github.com/solidproof/audit-certificates">audit-certificates</a></b> (🥉4 ·  ⭐ 55 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/curvefi/vyper-tutorial">vyper-tutorial</a></b> (🥉4 ·  ⭐ 49 · 🐣) - Curve Vyper Tutorial : How to Build a $CRV-stablecoin. <code>Unlicensed</code>
+- <b><a href="https://github.com/axieinfinity/festival">festival</a></b> (🥉4 ·  ⭐ 43 · 💀) - Design principles of a front-end system. <code>Unlicensed</code>
+- <b><a href="https://github.com/hummingbot/awesome-hummingbot">awesome-hummingbot</a></b> (🥉4 ·  ⭐ 40 · ➕) - A collection of awesome stuff related to Hummingbot.. <code>Unlicensed</code>
+- <b><a href="https://github.com/smartcontractkit/chainlink-solana-demo">chainlink-solana-demo</a></b> (🥉4 ·  ⭐ 36 · 💤) - Showing how to deploy a Solana program using.. <code>Unlicensed</code>
+- <b><a href="https://github.com/scrtlabs/Grants">Grants</a></b> (🥉4 ·  ⭐ 36 · 💤) - Repository for grant proposal submissions. <code>Unlicensed</code>
+- <b><a href="https://github.com/indexed-finance/dividends">dividends</a></b> (🥉4 ·  ⭐ 36 · 💀) - Solidity contracts for distribution of dividends. <code>Unlicensed</code>
+- <b><a href="https://github.com/IBAX-io/weaver.ibax.network">weaver.ibax.network</a></b> (🥉4 ·  ⭐ 35 · ➕) - Weaver IBAX IDE https://weaver.ibax.network. <code>Unlicensed</code>
+- <b><a href="https://github.com/bnb-chain/bsc-docker">bsc-docker</a></b> (🥉4 ·  ⭐ 35 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/0xcap/protocol">0xcap/protocol</a></b> (🥉4 ·  ⭐ 35 · 💀) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/AudiusProject/web3-provider-proxy">web3-provider-proxy</a></b> (🥉4 ·  ⭐ 32 · ➕) - Proxying and caching web3 requests with Cloudflare.. <code>Unlicensed</code>
+- <b><a href="https://github.com/IBAX-io/.github">.github</a></b> (🥉4 ·  ⭐ 32 · ➕) - IBAX Network github profile. <code>Unlicensed</code>
+- <b><a href="https://github.com/celestiaorg/community-calls">community-calls</a></b> (🥉4 ·  ⭐ 32 · ➕) - Community Call repo, schedule, and notes and videos.. <code>Unlicensed</code>
+- <b><a href="https://github.com/GETProtocol/GETProtocolCoreV1.0-DEPRECIATED">GETProtocolCoreV1.0-DEPRECIATED</a></b> (🥉4 ·  ⭐ 31 · 💤) - Contract overview and definition of GET Protocols NFTs. <code>Unlicensed</code>
+- <b><a href="https://github.com/metacartel/mission">mission</a></b> (🥉3 ·  ⭐ 64 · 💀) - MetaCartels vision of Web 3, our mission, our values we stand.. <code>Unlicensed</code>
+- <b><a href="https://github.com/euler-xyz/median-oracle">median-oracle</a></b> (🥉3 ·  ⭐ 57 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/f-o-a-m/public-research">public-research</a></b> (🥉3 ·  ⭐ 54 · 💤) - Public Repository for Documents related to FOAM.. <code>Unlicensed</code>
+- <b><a href="https://github.com/FraxFinance/fraxlend">fraxlend</a></b> (🥉3 ·  ⭐ 46 · ➕) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/pancakeswap/pancake-contracts-move">pancake-contracts-move</a></b> (🥉3 ·  ⭐ 43 · 🐣) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ton-blockchain/bug-bounty">bug-bounty</a></b> (🥉3 ·  ⭐ 43 · 💤) - TON security bug bounty description. <code>Unlicensed</code>
+- <b><a href="https://github.com/worldwide-asset-exchange/defi">defi</a></b> (🥉3 ·  ⭐ 39 · 💀) - WAX has created a new tokenomic model that marries the explosive.. <code>Unlicensed</code>
+- <b><a href="https://github.com/mathwallet/whitepaper">mathwallet/whitepaper</a></b> (🥉3 ·  ⭐ 35 · 💤) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/iotaledger/engineering-updates">engineering-updates</a></b> (🥉3 ·  ⭐ 32 · 💀) - Periodical updates from the Engineering teams. <code>Unlicensed</code>
+- <b><a href="https://github.com/traderjoe-xyz/LB-Whitepaper">LB-Whitepaper</a></b> ( ⭐ 38 · 🐣) -  <code>Unlicensed</code>
 
