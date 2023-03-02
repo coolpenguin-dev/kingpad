@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/ttceco">MARO</a></b> (🥉11 ·  ⭐ 120 · 📈) - Maro provides an efficient easy-to-use platform for value exchange and.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/OpenZeppelin/openzeppelin-upgrades">openzeppelin-upgrades</a></b> (🥇23 ·  ⭐ 500 · 📈) - Plugins for Hardhat and Truffle to deploy and manage.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/multiversx/mx-chain-vm-go">mx-chain-vm-go</a></b> (🥈19 ·  ⭐ 66 · 📈) - The Virtual Machine for executing WASM Smart Contracts on.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/internxt/drive-web">drive-web</a></b> (🥈15 ·  ⭐ 81 · 📈) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
-- <b><a href="https://github.com/TTCECO/gttc">gttc</a></b> (🥉14 ·  ⭐ 120 · 📈) - Official Go implementation of MARO, Maro builds an open.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/poanetwork">POA - POA Network</a></b> (🥈28 ·  ⭐ 1.7K · 📈) - Cryptocurrency launched in 2017. POA Network has a.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/tetu-io">TETU</a></b> (🥉13 ·  ⭐ 40 · 📈) - DeFi application built on Polygon that implements automated yield farming.. <code><img src="https://git.io/J9cOx" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/poanetwork/solidity-flattener">solidity-flattener</a></b> (🥈20 ·  ⭐ 260 · 📈) - Utility to combine Solidity project to a flat file. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/tetu-io/tetu-contracts">tetu-contracts</a></b> (🥉14 ·  ⭐ 40 · 📈) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum-optimism/optimism-project-ideas">optimism-project-ideas</a></b> (🥉7 ·  ⭐ 73 · 📈) - Ideas for projects to build on Optimism. <code>Unlicensed</code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/aptos-labs/aptos-core">aptos-core</a></b> (🥇34 ·  ⭐ 5K · 📉) - Aptos is a layer 1 blockchain built to support the.. <code>Unlicensed</code>
-- <b><a href="https://github.com/cosmos/ibc-go">ibc-go</a></b> (🥇23 ·  ⭐ 330 · 📉) - Interblockchain Communication Protocol (IBC) implementation in Golang. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/ava-labs/avalanchejs">avalanchejs</a></b> (🥈19 ·  ⭐ 280 · 📉) - The Avalanche Platform JavaScript Library. <code><a href="http://bit.ly/3aKzpTv">BSD-3</a></code>
-- <b><a href="https://github.com/celo-org/react-celo">react-celo</a></b> (🥈17 ·  ⭐ 49 · 📉) - Connect your react dApp to Celo. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/radixdlt/scrypto-challenges">scrypto-challenges</a></b> (🥉12 ·  ⭐ 38 · 📉) - Compete with other Scrypto devs and claim your place.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/bitshares">BTS - BitShares</a></b> (🥇31 ·  ⭐ 2.1K · 📉) - Cryptocurrency . BitShares has a current supply of..
+- <b><a href="https://github.com/graphprotocol/graph-ts">graph-ts</a></b> (🥉14 ·  ⭐ 210 · 📉) - TypeScript/AssemblyScript library for writing mappings for.. <code>Unlicensed</code>
+- <b><a href="https://github.com/balancer-labs/balancer-sor">balancer-sor</a></b> (🥉11 ·  ⭐ 150 · 📉) - Smart order router: off-chain linear optimization of.. <code>Unlicensed</code>
+- <b><a href="https://github.com/EOSIO/eosjs-keygen">eosjs-keygen</a></b> (🥉9 ·  ⭐ 72 · 💀) - Javascript keys generator for EOS. <code>Unlicensed</code>
+- <b><a href="https://github.com/0xmons/0xmons">0xmons</a></b> (🥉4 ·  ⭐ 6 · 💀) - neural net generated pixel monsters. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
 
