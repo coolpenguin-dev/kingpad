@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/celestiaorg">CELESTIA</a></b> (🥇30 ·  ⭐ 1.5K · 📈) - Modular consensus and data availability layer that allows anyone to build..
-- <b><a href="https://github.com/agoric">IST - ST Project</a></b> (🥇27 ·  ⭐ 600 · 📈) - No description.
-- <b><a href="https://github.com/syscoin/syscoin">syscoin</a></b> (🥇26 ·  ⭐ 160 · 📈) - Syscoin is a crypto currency that is universally merge-mineable with a.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/ethereum/staking-deposit-cli">staking-deposit-cli</a></b> (🥇23 ·  ⭐ 400 · 📈) - Secure key generation for deposits. <code><a href="https://tldrlegal.com/search?q=CC0-1.0">CC0-1.0</a></code>
-- <b><a href="https://github.com/DigiByte-Core/digibyte">digibyte</a></b> (🥇23 ·  ⭐ 78 · 📈) - DigiByte Core 7.17.3 - CURRENT (5-12-2021) - 8.19.0 Development. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/ton-blockchain">TON - Toncoin</a></b> (🥇24 ·  ⭐ 3K · 📈) - The next gen network to unite all blockchains and the existing.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/NexusMutual">NXM</a></b> (🥈17 ·  ⭐ 120 · 📈) - Decentralized insurance protocol built on Ethereum that currently offers.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/NexusMutual/smart-contracts">NexusMutual/smart-contracts</a></b> (🥈19 ·  ⭐ 120 · 📈) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/nimiq/wallet">nimiq/wallet</a></b> (🥉14 ·  ⭐ 40 · 📈) - Browser Wallet for the Nimiq cryptocurrency. <code>Unlicensed</code>
+- <b><a href="https://github.com/anyswap/anyswap-crosschain">anyswap-crosschain</a></b> (🥉11 ·  ⭐ 33 · 📈) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/turtlecoin">TRTL - TurtleCoin</a></b> (🥉11 ·  ⭐ 860 · 💀) - Privacy coin that is forked from Bytecoin. Because of this,..
-- <b><a href="https://github.com/turtlecoin/violetminer">violetminer</a></b> (🥉7 ·  ⭐ 45 · 💀) - An argon2id miner. Supports TurtleCoin and WrkzCoin, among.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/turtlecoin/turtlecoin-docs">turtlecoin-docs</a></b> (🥉7 ·  ⭐ 31 · 💀) - Documentation for all things TurtleCoin. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/turtlecoin/turtlecoin-mobile-wallet">turtlecoin-mobile-wallet</a></b> (🥉7 ·  ⭐ 30 · 💀) - A mobile wallet where you own the keys, using.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
-- <b><a href="https://github.com/turtlecoin/turtle-wallet-proton">turtle-wallet-proton</a></b> (🥉7 ·  ⭐ 28 · 💀) - a TurtleCoin wallet inspired by Electrums QT Client. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/XDagger">XDAG - Dagger</a></b> (🥉6 ·  ⭐ 160 · 📉) - Novel application of Directed Acyclic Graph (DAG) technology that..
+- <b><a href="https://github.com/ethereumjs/ethereumjs-monorepo">ethereumjs-monorepo</a></b> (🥇24 ·  ⭐ 2.2K · 📉) - Monorepo for the Ethereum VM TypeScript Implementation. <code><a href="http://bit.ly/3postzC">MPL-2.0</a></code>
+- <b><a href="https://github.com/ethereumjs/ethereumjs-wallet">ethereumjs-wallet</a></b> (🥈17 ·  ⭐ 920 · 📉) - Utilities for handling Ethereum keys. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/XDagger/xdagj">xdagj</a></b> (🥉8 ·  ⭐ 88 · 📉) - XDAGJ is an implementation of XDAG in Java. https://xdag.io. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/XDagger/xdag">xdag</a></b> (🥉8 ·  ⭐ 77 · 💀) - Official XDag repository. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 
