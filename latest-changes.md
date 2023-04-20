@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/aelfProject">ELF - aelf</a></b> (🥈25 ·  ⭐ 790 · 📈) - Versatile business blockchain platform powered by cloud computing.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/AElfProject/AElf">AElf</a></b> (🥇29 ·  ⭐ 790 · 📈) - A scalable cloud computing blockchain platform. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/bitcoinj/bitcoinj">bitcoinj</a></b> (🥇27 ·  ⭐ 4.6K · 📈) - A library for working with Bitcoin. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/ethereum/py-evm">py-evm</a></b> (🥇25 ·  ⭐ 2K · 📈) - A Python implementation of the Ethereum Virtual Machine. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/mobilecoinofficial/desktop-wallet">mobilecoinofficial/desktop-wallet</a></b> (🥈16 ·  ⭐ 39 · 📈) - A user-friendly desktop wallet. <code>Unlicensed</code>
+- <b><a href="https://github.com/etclabscore/core-geth">core-geth</a></b> (🥇26 ·  ⭐ 220 · 📈) - A highly configurable Go implementation of the Ethereum.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
+- <b><a href="https://github.com/kaspanet/rusty-kaspa">rusty-kaspa</a></b> (🥈19 ·  ⭐ 120 · 📈) - Kaspa full-node and related libraries in the Rust programming.. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/dydxprotocol/dydx-v3-python">dydx-v3-python</a></b> (🥈17 ·  ⭐ 230 · 📈) - Python client for dYdX (API v3). <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Blockstream/green_ios">green_ios</a></b> (🥈16 ·  ⭐ 80 · 📈) - Blockstream Green Wallet for iOS. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/bnb-chain/bsc-relayer">bsc-relayer</a></b> (🥉13 ·  ⭐ 91 · 📈) - An implementation of relay service to relay cross chain.. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/aave">AAVE</a></b> (🥇31 ·  ⭐ 4K · 📉) - Decentralized money market protocol where users can lend and borrow.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/bitcoin/bitcoin">bitcoin</a></b> (🥇34 ·  ⭐ 69K · 📉) - Bitcoin Core integration/staging tree. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/LiskHQ/lisk-sdk">lisk-sdk</a></b> (🥇30 ·  ⭐ 2.8K · 📉) - Lisk software development kit. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/stacks-network/clarity-js-sdk">clarity-js-sdk</a></b> (🥈17 ·  ⭐ 61 · 💀) - Javascript SDK for interacting with Clarity smart contracts. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/dydxprotocol/dydx-v3-python">dydx-v3-python</a></b> (🥉13 ·  ⭐ 230 · 📉) - Python client for dYdX (API v3). <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/iotaledger/wallet.rs">wallet.rs</a></b> (🥇22 ·  ⭐ 160 · 📉) - Build wallets and other applications involving IOTA value.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/filecoin-project/slate">slate</a></b> (🥈15 ·  ⭐ 520 · 📉) - WIP - Were building the place you go to discover, share, and sell files.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/makerdao/multicall.js">multicall.js</a></b> (🥉11 ·  ⭐ 410 · 💀) - Multicall.js: A JavaScript blockchain state management library.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/maidsafe/safe_network">safe_network</a></b> (🥉8 ·  ⭐ 4 · 🐣) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/Banksea-Finance/banksea-finance-exchange">banksea-finance-exchange</a></b> (🥉7 ·  ⭐ 21 · 💀) - Banksea Finance Dapp. A decentralized NFT financial.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 
