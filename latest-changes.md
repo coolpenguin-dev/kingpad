@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/zenprotocol">ZP - Zen Protocol</a></b> (🥉11 ·  ⭐ 55 · 📈) - Cryptocurrency . Users are able to generate ZP through the..
-- <b><a href="https://github.com/osmosis-labs/osmosis-frontend">osmosis-frontend</a></b> (🥇24 ·  ⭐ 180 · 📈) - Web interface for Osmosis Zone. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/Adamant-im/adamant-tradebot">adamant-tradebot</a></b> (🥉13 ·  ⭐ 180 · 📈) - Free self-hosted market-making software for.. <code>Unlicensed</code>
-- <b><a href="https://github.com/zenprotocol/zenprotocol">zenprotocol</a></b> (🥉13 ·  ⭐ 55 · 📈) - The default client for the Zen Protocol. Mirrored from.. <code>Unlicensed</code>
-- <b><a href="https://github.com/hegic/cryptoanonsense">cryptoanonsense</a></b> (🥉3 ·  ⭐ 3 · 💀) - [BOOK] Crypto Anonsense: The Story Behind Hegic. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/AleoHQ/leo">leo</a></b> (🥇29 ·  ⭐ 1.1K · 📈) - The Leo Programming Language. A Programming Language for Formally.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/celo-org/celo-monorepo">celo-monorepo</a></b> (🥇28 ·  ⭐ 660 · 📈) - Official repository for core projects comprising the Celo.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/InjectiveLabs/sdk-go">sdk-go</a></b> (🥈20 ·  ⭐ 61 · 📈) - Tools to work with the Injective Chain, Injective EVM and EIP712. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Adamant-im/adamant">adamant</a></b> (🥈17 ·  ⭐ 490 · 📈) - ADAMANT Blockchain Node. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/scryinfo/scryg">scryg</a></b> (🥉13 ·  ⭐ 59 · 📈) - Scry lib of go. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/mydexchain">DXC - Dex-Trade Coin</a></b> (🥉5 ·  ⭐ 230 · 💀) - DXC is not just a coin, it is a backbone payment unit.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/near/nearcore">nearcore</a></b> (🥇27 ·  ⭐ 2.1K · 📉) - Reference client for NEAR Protocol. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/planetarium/9c-launcher">9c-launcher</a></b> (🥈16 ·  ⭐ 43 · 📉) - Nine Chronicles Launcher. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/immutable/imx-contracts">imx-contracts</a></b> (🥉9 ·  ⭐ 130 · 📉) - Smart contracts and smart contract utilities for use.. <code>Unlicensed</code>
-- <b><a href="https://github.com/mydexchain/mydexchain">mydexchain</a></b> (🥉7 ·  ⭐ 230 · 💀) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Chia-Network">XCH - Chia</a></b> (🥇36 ·  ⭐ 13K · 📉) - Founded by Bram Cohen, the inventor of the BitTorrent network, Chia..
+- <b><a href="https://github.com/Phala-Network">PHA - Phala Network</a></b> (🥇23 ·  ⭐ 350 · 📉) - Cryptocurrency . Phala Network has a current supply of.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/Phala-Network/phala-blockchain">phala-blockchain</a></b> (🥇25 ·  ⭐ 320 · 📉) - The Phala Network Blockchain, pRuntime and the bridge. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Blockstream/satellite">satellite</a></b> (🥈16 ·  ⭐ 950 · 📉) - Blockstream Satellite. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/CosmWasm/ts-codegen">ts-codegen</a></b> (🥈15 ·  ⭐ 90 · 📉) - Convert your CosmWasm smart contracts into dev-friendly.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 
