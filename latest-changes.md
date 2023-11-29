@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/NexusMutual">NXM</a></b> (🥈17 ·  ⭐ 150 · 📈) - Decentralized insurance protocol built on Ethereum that currently offers.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/paritytech/polkadot">polkadot</a></b> (🥇32 ·  ⭐ 7K · 📈) - Polkadot Node Implementation. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/decred/dcrlnd">dcrlnd</a></b> (🥇23 ·  ⭐ 33 · 📈) - Decred Lightning Network Daemon. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/input-output-hk/marlowe">marlowe</a></b> (🥈20 ·  ⭐ 170 · 📈) - Prototype implementation of domain-specific language for the.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/NexusMutual/smart-contracts">NexusMutual/smart-contracts</a></b> (🥈19 ·  ⭐ 150 · 📈) -  <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/LiskHQ/lisk-mobile">lisk-mobile</a></b> (🥇22 ·  ⭐ 100 · 📈) - Lisk graphical user interface for mobile. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/near/borsh">borsh</a></b> (🥈18 ·  ⭐ 400 · 💤) - Binary Object Representation Serializer for Hashing. <code>Unlicensed</code>
+- <b><a href="https://github.com/streamr-dev/core-frontend">core-frontend</a></b> (🥈18 ·  ⭐ 33 · 📈) - Streamr Hub frontend. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/ref-finance/ref-ui">ref-ui</a></b> (🥈17 ·  ⭐ 41 · 📈) - UI for Ref Finance. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/gelatodigital/automate">ops</a></b> (🥉13 ·  ⭐ 150 · 📈) - Automate arbitrary smart contracts with Gelato Automate. <code>Unlicensed</code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/xdao-app">XDAO</a></b> (🥉5 ·  ⭐ 37 · 📉) - What is XDAO? XDAO was created with the idea to make DAOs the place for.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/paritytech/cumulus">cumulus</a></b> (🥇24 ·  ⭐ 620 · 📉) - Write Parachains on Substrate. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/neo-project/neo-vm">neo-vm</a></b> (🥈19 ·  ⭐ 190 · 📉) - NEO Virtual Machine. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/CosmWasm/CosmWasmJS">CosmWasmJS</a></b> (🥉10 ·  ⭐ 47 · 💀) - Source of the cosmwasm npm package. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/xdao-app/xdao-contracts">xdao-contracts</a></b> (🥉5 ·  ⭐ 37 · 📉) -  <code>Unlicensed</code>
+- <b><a href="https://github.com/XDagger">XDAG - Dagger</a></b> (🥉16 ·  ⭐ 420 · 📉) - Novel application of Directed Acyclic Graph (DAG) technology that..
+- <b><a href="https://github.com/Chia-Network/chia-docker">chia-docker</a></b> (🥈15 ·  ⭐ 210 · 📉) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/XDagger/xdagj">xdagj</a></b> (🥈15 ·  ⭐ 98 · 📉) - XDAGJ is an implementation of XDAG in Java. https://xdag.io. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/near/borsh-js">borsh-js</a></b> (🥈15 ·  ⭐ 92 · 📉) - TypeScript/JavaScript implementation of Binary Object.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/paritytech/wasm-utils">wasm-utils</a></b> (🥉12 ·  ⭐ 82 · 💀) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 
