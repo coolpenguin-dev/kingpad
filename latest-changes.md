@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/maidsafe">MAID - MaidSafeCoin</a></b> (🥇34 ·  ⭐ 1.3K · 📈) - Cryptocurrency launched in 2014. MaidSafeCoin has a..
-- <b><a href="https://github.com/nucypher/nucypher">nucypher</a></b> (🥇25 ·  ⭐ 690 · 📈) - Threshold Access Control (TACo) runtimes for the Threshold.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
-- <b><a href="https://github.com/keep-network/keep-core">keep-core</a></b> (🥇25 ·  ⭐ 110 · 📈) - The smart contracts and reference client behind the Keep network. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/casper-ecosystem/casper-js-sdk">casper-js-sdk</a></b> (🥈21 ·  ⭐ 67 · 📈) - TypeScript Casper Client SDK. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/vertcoin-project/one-click-miner-vnext">one-click-miner-vnext</a></b> (🥈20 ·  ⭐ 180 · 📈) - One Click Miner for Vertcoin. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/litecoin-project">LTC - Litecoin</a></b> (🥈25 ·  ⭐ 4.4K · 📈) - The Future of Money.
+- <b><a href="https://github.com/bitcoin-sv">BSV - Bitcoin SV</a></b> (🥈21 ·  ⭐ 620 · 📈) - Bitcoin SV (BSV) emerged following a hard fork of the Bitcoin..
+- <b><a href="https://github.com/litecoin-project/litecoin">litecoin</a></b> (🥇26 ·  ⭐ 4.3K · 📈) - Litecoin source tree. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/bitcoin-sv/bitcoin-sv">bitcoin-sv</a></b> (🥇23 ·  ⭐ 620 · 📈) - Bitcoin SV (Satoshi Vision) is the original Bitcoin. This.. <code>Unlicensed</code>
+- <b><a href="https://github.com/cowprotocol/ethcontract-rs">ethcontract-rs</a></b> (🥈19 ·  ⭐ 290 · 📈) - Generate type-safe bindings for interacting with.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/tronprotocol">TRX - TRON</a></b> (🥈33 ·  ⭐ 6.4K · 📉) - What is Tron? Trons mission is to build a truly decentralized internet..
-- <b><a href="https://github.com/scrtlabs">SCRT - Secret</a></b> (🥇31 ·  ⭐ 3.4K · 📉) - PRIVACY FOR BLOCKCHAINS.
-- <b><a href="https://github.com/polkadot-js/apps">apps</a></b> (🥇32 ·  ⭐ 1.6K · 📉) - Basic Polkadot/Substrate UI for interacting with a Polkadot and.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/solana-labs/solana-web3.js">solana-web3.js</a></b> (🥇32 ·  ⭐ 1.6K · 📉) - Solana JavaScript SDK. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/Kucoin/kucoin-python-sdk">kucoin-python-sdk</a></b> (🥉10 ·  ⭐ 22 · 📉) -  <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/filecoin-project">FIL - Filecoin</a></b> (🥇40 ·  ⭐ 11K · 📉) - The Filecoin network achieves staggering economies of scale by..
+- <b><a href="https://github.com/near">NEAR - NEAR Protocol</a></b> (🥇37 ·  ⭐ 6.8K · 📉) - Infrastructure for innovation. <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/decred/dcrlnd">dcrlnd</a></b> (🥈21 ·  ⭐ 34 · 📉) - Decred Lightning Network Daemon. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/Adamant-im/adamant-tradebot">adamant-tradebot</a></b> (🥉13 ·  ⭐ 430 · 📉) - Free self-hosted market-making software for.. <code>Unlicensed</code>
+- <b><a href="https://github.com/nervosnetwork/faster-hex">faster-hex</a></b> (🥉13 ·  ⭐ 63 · 📉) - fast hex. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 
