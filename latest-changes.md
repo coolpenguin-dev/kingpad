@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/particl">PART - Particl</a></b> (🥈27 ·  ⭐ 350 · 📈) - Open-source and decentralized privacy platform built on the..
-- <b><a href="https://github.com/PlatONnetwork">LAT - PlatON Network</a></b> (🥈23 ·  ⭐ 640 · 📈) - Cryptocurrency launched in 2021. PlatON has a current..
-- <b><a href="https://github.com/PlatONnetwork/PlatON-Go">PlatON-Go</a></b> (🥇26 ·  ⭐ 440 · 📈) - Golang implementation of the PlatON protocol. <code><a href="http://bit.ly/37RvQcA">LGPL-3.0</a></code>
-- <b><a href="https://github.com/particl/particl-core">particl-core</a></b> (🥇25 ·  ⭐ 120 · 📈) - Particl Core integration/staging tree. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/poanetwork/vdf">vdf</a></b> (🥈16 ·  ⭐ 160 · 💀) - An implementation of Verifiable Delay Functions in Rust. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/rocket-pool">RPL - Rocket Pool</a></b> (🥈29 ·  ⭐ 1.2K · 📈) - Rocket Pool is Ethereums most decentralised liquid.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/cybercongress/go-cyber">go-cyber</a></b> (🥇22 ·  ⭐ 340 · 📈) - Your Superintelligence. <code>Unlicensed</code>
+- <b><a href="https://github.com/metaplex-foundation/sugar">sugar</a></b> (🥇22 ·  ⭐ 190 · 📈) - Candy Machine Rust CLI. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/terra-money/core">terra-money/core</a></b> (🥈20 ·  ⭐ 380 · 📈) - GO implementation of the Terra Protocol. <code>Unlicensed</code>
+- <b><a href="https://github.com/ethereum/pyrlp">pyrlp</a></b> (🥈19 ·  ⭐ 96 · 📈) - The python RLP serialization library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/phantasma-io">SOUL - Phantasma</a></b> (🥉5 · 💀) - Fully interoperable, decentralized feature rich blockchain. With its.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
-- <b><a href="https://github.com/solana-labs/solana">solana</a></b> (🥇35 ·  ⭐ 12K · 📉) - Web-Scale Blockchain for fast, secure, scalable, decentralized.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/solana-labs/token-list">token-list</a></b> (🥇28 ·  ⭐ 1.4K · 💀) - The community maintained Solana token registry. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/ethereum/pyrlp">pyrlp</a></b> (🥉14 ·  ⭐ 96 · 📉) - The python RLP serialization library. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/phantasma-io/PhantasmaChain">PhantasmaChain</a></b> (🥉8 · 💀) - Blockchain with native storage and smart contract integration. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/skycoin">SKY - Skycoin</a></b> (🥈25 ·  ⭐ 980 · 📉) - Most advanced blockchain platform in the world. Developed by early..
+- <b><a href="https://github.com/byteball">GBYTE - Obyte</a></b> (🥉20 ·  ⭐ 570 · 📉) - Launched on Dec 25, 2016, Obyte is a distributed ledger.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code> <code><img src="https://git.io/J9cOd" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/LiskHQ/lisk-desktop">lisk-desktop</a></b> (🥇24 ·  ⭐ 590 · 📉) - Lisk graphical user interface for desktop. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
+- <b><a href="https://github.com/paritytech/substrate-bip39">substrate-bip39</a></b> (🥉7 ·  ⭐ 37 · 📉) -  <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="{}">zksync-docs</a></b> (📉) -  <code>Unlicensed</code>
 
