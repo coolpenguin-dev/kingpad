@@ -2,19 +2,19 @@
 
 _Projects that have a higher project-quality score compared to the last update. There might be a variety of reasons, such as increased downloads or code activity._
 
-- <b><a href="https://github.com/litecoin-project">LTC - Litecoin</a></b> (🥈27 ·  ⭐ 4.4K · 📈) - The Future of Money.
-- <b><a href="https://github.com/litecoin-project/litecoin">litecoin</a></b> (🥇29 ·  ⭐ 4.3K · 📈) - Litecoin source tree. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
-- <b><a href="https://github.com/input-output-hk/haskell.nix">haskell.nix</a></b> (🥇24 ·  ⭐ 520 · 📈) - Alternative Haskell Infrastructure for Nixpkgs. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/decentraland/cli">cli</a></b> (🥈20 ·  ⭐ 67 · 📈) - Decentraland command-line interface. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/filecoin-project/ec-gpu">ec-gpu</a></b> (🥉11 ·  ⭐ 83 · 💤) - OpenCL code generator for finite-field arithmetic over.. <code>Unlicensed</code>
+- <b><a href="https://github.com/connext">CNXT - Connext</a></b> (🥇27 ·  ⭐ 730 · 📈) - No description.
+- <b><a href="https://github.com/bitcoinj/bitcoinj">bitcoinj</a></b> (🥇29 ·  ⭐ 4.9K · 📈) - A library for working with Bitcoin. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/connext/monorepo">monorepo</a></b> (🥇27 ·  ⭐ 270 · 📈) - Connext is a modular stack for trust-minimized, generalized.. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
+- <b><a href="https://github.com/bnb-chain/javascript-sdk">javascript-sdk</a></b> (🥇23 ·  ⭐ 370 · 📈) - Javascript SDK to communicate with BNB Beacon Chain. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/traderjoe-xyz/joe-v2">joe-v2</a></b> (🥈16 ·  ⭐ 120 · 📈) - The Liquidity Book AMM. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 
 ## 📉 Trending Down
 
 _Projects that have a lower project-quality score compared to the last update. There might be a variety of reasons such as decreased downloads or code activity._
 
-- <b><a href="https://github.com/polkadot-js/extension">extension</a></b> (🥇23 ·  ⭐ 940 · 📉) - Simple browser extension for managing Polkadot and Substrate.. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
-- <b><a href="https://github.com/ethereumjs/ethereumjs-monorepo">ethereumjs-monorepo</a></b> (🥇22 ·  ⭐ 2.5K · 📉) - Monorepo for the Ethereum VM TypeScript Implementation. <code>Unlicensed</code>
-- <b><a href="https://github.com/scrtlabs/secret-toolkit">secret-toolkit</a></b> (🥈15 ·  ⭐ 73 · 📉) - A collection of Rust packages that contain common tools.. <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
-- <b><a href="https://github.com/ampleforth/ampleforth-contracts">ampleforth-contracts</a></b> (🥉12 ·  ⭐ 280 · 📉) - Smart contracts for Ampleforth Protocol (working name.. <code><a href="http://bit.ly/2M0xdwT">GPL-3.0</a></code>
-- <b><a href="https://github.com/internxt/drive-mobile">drive-mobile</a></b> (🥉9 ·  ⭐ 84 · 📉) -  <code><a href="http://bit.ly/3pwmjO5">AGPL-3.0</a></code>
+- <b><a href="https://github.com/snowfork">BTRST - Braintrust</a></b> (🥉14 ·  ⭐ 270 · 📉) - First decentralized talent network that connects.. <code><img src="https://git.io/J9cO9" style="display:inline;" width="13" height="13"></code>
+- <b><a href="https://github.com/XRPLF/xrpl.js">xrpl.js</a></b> (🥇24 ·  ⭐ 1.2K · 📉) - A JavaScript/TypeScript API for interacting with the XRP Ledger in.. <code><a href="http://bit.ly/3hkKRql">ISC</a></code>
+- <b><a href="https://github.com/Snowfork/snowbridge">snowbridge</a></b> (🥈17 ·  ⭐ 270 · 📉) - A trustless bridge between Polkadot and Ethereum. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/Consensys/surya">surya</a></b> (🥉13 ·  ⭐ 1K · 📉) - A set of utilities for exploring Solidity contracts. <code><a href="http://bit.ly/3nYMfla">Apache-2</a></code>
+- <b><a href="https://github.com/tryvium-travels/memongo">memongo</a></b> (🥉10 ·  ⭐ 57 · 📉) - Easily run an in-memory MongoDB server for your Go unit tests. <code><a href="http://bit.ly/34MBwT8">MIT</a></code>
 
